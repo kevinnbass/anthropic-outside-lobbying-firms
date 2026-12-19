@@ -1,0 +1,88 @@
+card	element	kind	text	fmt	table	key	column	cell	quotation	saved_source	start	end	font	size	color	x0	y0	x1	y1
+card_1_dated_line	card_1e1	kicker	ANTHROPIC'S OUTSIDE LOBBYING FIRMS, FROM THE FILINGS										b	70	#77736a	135	111	2158	172
+card_1_dated_line	card_1e2	kicker	1 / 3										b	70	#77736a	2739	109	2865	170
+card_1_dated_line	card_1e3	headline	March 9, 2026: Anthropic sues the Pentagon.	long date	tables/dated_line.tsv	saved_file=suit_3.pdf	date	Mar. 9, 2026					h	112	#141413	135	272	2566	383
+card_1_dated_line	card_1e4	headline	The same date is on its registration with Ballard Partners.										h	112	#9a3e20	135	271	2806	599
+card_1_dated_line	card_1e5	deck	Susie Wiles, White House chief of staff at the time, had been a registered lobbyist at Ballard Partners from										r	74	#4a4843	135	655	2814	800
+card_1_dated_line	card_1e6	year	2017			BALLARD PARTNERS	first posted	2017		sources/lake_extract__susan_wiles_by_registrant.txt			r	74	#4a4843	827	744	979	800
+card_1_dated_line	card_1e7	deck	to										r	74	#4a4843	997	750	1060	800
+card_1_dated_line	card_1e8	year	2022.			BALLARD PARTNERS	last posted	2022		sources/lake_extract__susan_wiles_by_registrant.txt			r	74	#4a4843	1079	744	1265	800
+card_1_dated_line	card_1e9	deck	Another of Anthropic's outside firms, Continental Strategy, employs her daughter.										r	74	#4a4843	135	745	2837	903
+card_1_dated_line	card_1e10	date	Nov. 7, 2024	as is	tables/dated_line.tsv	saved_file=EXCERPT__AP_via_PBS__2024-11-07.md	date	Nov. 7, 2024					x	72	#141413	135	964	534	1027
+card_1_dated_line	card_1e11	plain	Trump names Susie Wiles White House chief of staff.										r	72	#141413	635	963	2282	1031
+card_1_dated_line	card_1e12	source label	AP, Nov. 7, 2024	as is	tables/dated_line.tsv	saved_file=EXCERPT__AP_via_PBS__2024-11-07.md	source_label	AP, Nov. 7, 2024					b	70	#77736a	635	1052	1139	1113
+card_1_dated_line	card_1e13	date	Nov. 8, 2024	as is	tables/dated_line.tsv	saved_file=EXCERPT__Wall_Street_Journal_via_To_Vima__2026-12-10.md; continental_2024, continental_2025, continental_2026 (27 lobbyist names, none Wiles)	date	Nov. 8, 2024					x	72	#141413	135	1157	546	1220
+card_1_dated_line	card_1e14	plain	Continental Strategy announces her daughter's promotion:										r	72	#141413	635	1156	2461	1224
+card_1_dated_line	card_1e15	quotation	"taking on lobbying and business development responsibilities".						release	sources/EXCERPT__Wall_Street_Journal_via_To_Vima__2026-12-10.md	928	988	r	72	#141413	635	1157	2797	1310
+card_1_dated_line	card_1e16	plain	The firm, later:										r	72	#141413	2289	1243	2735	1305
+card_1_dated_line	card_1e17	quotation	"it was decided that Katie would not lobby".						spokes	sources/EXCERPT__Wall_Street_Journal_via_To_Vima__2026-12-10.md	1177	1218	r	72	#141413	635	1243	2819	1396
+card_1_dated_line	card_1e18	plain	None of the firm's lobbying filings names her.										r	72	#141413	635	1329	2753	1483
+card_1_dated_line	card_1e19	source label	The firm's release and spokeswoman, as quoted by the Wall Street Journal, Dec. 10, 2026	as is	tables/dated_line.tsv	saved_file=EXCERPT__Wall_Street_Journal_via_To_Vima__2026-12-10.md; continental_2024, continental_2025, continental_2026 (27 lobbyist names, none Wiles)	source_label	The firm's release and spokeswoman, as quoted by the Wall Street Journal, Dec. 10, 2026					b	70	#77736a	635	1503	2726	1646
+card_1_dated_line	card_1e20	date	Apr. 24, 2025	as is	tables/dated_line.tsv	saved_file=prints/bcba8bc2-f110-44eb-b076-b49bedea9a7c.html	date	Apr. 24, 2025					x	72	#141413	135	1690	577	1757
+card_1_dated_line	card_1e21	plain	Anthropic's registration with Continental Strategy takes effect. Issue as filed:										r	72	#141413	635	1689	2832	1829
+card_1_dated_line	card_1e22	quotation	"AI development and national security".						cont_issue	sources/prints/bcba8bc2-f110-44eb-b076-b49bedea9a7c.html	2285	2321	r	72	#141413	800	1776	2018	1843
+card_1_dated_line	card_1e23	source label	Form LD-1, filed May 7, 2025	as is	tables/dated_line.tsv	saved_file=prints/bcba8bc2-f110-44eb-b076-b49bedea9a7c.html	source_label	Form LD-1, filed May 7, 2025					b	70	#77736a	635	1864	1524	1929
+card_1_dated_line	card_1e24	date	Mar. 4, 2026	as is	tables/dated_line.tsv	saved_file=EXCERPT__Anthropic__2026-03-05.md	date	Mar. 4, 2026					x	72	#141413	135	1969	546	2032
+card_1_dated_line	card_1e25	plain	A Department of War letter confirms Anthropic's designation as a supply chain risk.										r	72	#141413	635	1969	2653	2122
+card_1_dated_line	card_1e26	source label	Anthropic's statement of Mar. 5, 2026	as is	tables/dated_line.tsv	saved_file=EXCERPT__Anthropic__2026-03-05.md	source_label	Anthropic's statement of Mar. 5, 2026					b	70	#77736a	635	2143	1826	2208
+card_1_dated_line	card_1e27	date	Mar. 9, 2026	as is	tables/dated_line.tsv	saved_file=suit_3.pdf	date	Mar. 9, 2026					x	72	#9a3e20	135	2255	543	2318
+card_1_dated_line	card_1e28	plain	Anthropic sues the Department of War.										x	72	#141413	635	2255	1928	2322
+card_1_dated_line	card_1e29	source label	Complaint, N.D. Cal. No. 3:26-cv-01996	as is	tables/dated_line.tsv	saved_file=suit_3.pdf	source_label	Complaint, N.D. Cal. No. 3:26-cv-01996					b	70	#77736a	635	2343	1871	2408
+card_1_dated_line	card_1e30	date	Mar. 9, 2026	as is	tables/dated_line.tsv	saved_file=prints/bed8a620-9864-40dc-b2f7-ad2983a33d9b.html	date	Mar. 9, 2026					x	72	#9a3e20	135	2448	543	2511
+card_1_dated_line	card_1e31	plain	Anthropic's registration with Ballard Partners takes effect. Issue as filed:										x	72	#141413	635	2448	2839	2587
+card_1_dated_line	card_1e32	quotation	"Advocacy regarding DOW procurement."						ball_issue	sources/prints/bed8a620-9864-40dc-b2f7-ad2983a33d9b.html	2404	2439	x	72	#141413	814	2534	2195	2601
+card_1_dated_line	card_1e33	source label	Form LD-1, filed Apr. 10, 2026	as is	tables/dated_line.tsv	saved_file=prints/bed8a620-9864-40dc-b2f7-ad2983a33d9b.html	source_label	Form LD-1, filed Apr. 10, 2026					b	70	#77736a	635	2622	1555	2687
+card_1_dated_line	card_1e34	crop label	Complaint, Anthropic PBC v. U.S. Department of War, N.D. Cal. No. 3:26-cv-01996, page 1										b	70	#4a4843	135	2929	2704	3075
+card_1_dated_line	card_1e35	crop label	Ballard Partners, Form LD-1 for Anthropic, PBC, filed Apr. 10, 2026, line 1										b	70	#4a4843	135	3317	2377	3382
+card_1_dated_line	card_1e36	foot	Dates and issues as the firms filed them under the Lobbying Disclosure Act; registrations read Dec. 18, 2026. Susie Wiles is listed as a lobbyist on										r	70	#77736a	135	3450	2807	3599
+card_1_dated_line	card_1e37	number	167 Ballard Partners filings, 2017 to 2022.			BALLARD PARTNERS	filings; first posted; last posted	167; 2017; 2022		sources/lake_extract__susan_wiles_by_registrant.txt			r	70	#77736a	135	3533	2803	3670
+card_2_two_firms_by_quarter	card_2e1	kicker	ANTHROPIC'S OUTSIDE LOBBYING FIRMS, FROM THE FILINGS										b	70	#77736a	135	111	2158	172
+card_2_two_firms_by_quarter	card_2e2	kicker	2 / 3										b	70	#77736a	2725	109	2865	170
+card_2_two_firms_by_quarter	card_2e3	headline	Two of Anthropic's outside lobbying firms reported receiving										h	112	#141413	135	271	2385	503
+card_2_two_firms_by_quarter	card_2e4	headline	$1.63 million from Anthropic through Sept. 30, 2026.	musd2	tables/two_firms_sums.tsv	what=Continental Strategy and Ballard Partners together, through Sept. 30, 2026	computed	1630000					h	112	#141413	135	383	2752	623
+card_2_two_firms_by_quarter	card_2e5	big number	$1.63 million	musd2	tables/two_firms_sums.tsv	what=Continental Strategy and Ballard Partners together, through Sept. 30, 2026	computed	1630000					h	230	#141413	175	679	1670	892
+card_2_two_firms_by_quarter	card_2e6	number	Continental Strategy $740,000	usd	tables/two_firms_sums.tsv	what=Continental Strategy, 2025 Q2 to 2026 Q3	computed	740000					b	72	#4a4843	175	928	1192	1003
+card_2_two_firms_by_quarter	card_2e7	plain	+										b	72	#4a4843	1208	949	1255	988
+card_2_two_firms_by_quarter	card_2e8	number	Ballard Partners $890,000	usd	tables/two_firms_sums.tsv	what=Ballard Partners, 2026 Q1 to Q3	computed	890000					b	72	#9a3e20	1271	928	2136	999
+card_2_two_firms_by_quarter	card_2e9	firm	Continental Strategy										x	72	#4a4843	135	1098	830	1165
+card_2_two_firms_by_quarter	card_2e10	number	$90,000	usd	tables/two_firms_by_quarter.tsv	firm=CONTINENTAL STRATEGY, LLC || year=2025 || quarter=Q2	reported_income	90000					b	80	#141413	203	1293	521	1372
+card_2_two_firms_by_quarter	card_2e11	quarter	2025 Q2	as is	tables/two_firms_by_quarter.tsv	firm=CONTINENTAL STRATEGY, LLC || year=2025 || quarter=Q2	year;quarter	2025 Q2					b	70	#4a4843	223	1575	500	1631
+card_2_two_firms_by_quarter	card_2e12	number	$90,000	usd	tables/two_firms_by_quarter.tsv	firm=CONTINENTAL STRATEGY, LLC || year=2025 || quarter=Q3	reported_income	90000					b	80	#141413	659	1293	977	1372
+card_2_two_firms_by_quarter	card_2e13	quarter	2025 Q3	as is	tables/two_firms_by_quarter.tsv	firm=CONTINENTAL STRATEGY, LLC || year=2025 || quarter=Q3	year;quarter	2025 Q3					b	70	#4a4843	678	1575	957	1631
+card_2_two_firms_by_quarter	card_2e14	number	$110,000	usd	tables/two_firms_by_quarter.tsv	firm=CONTINENTAL STRATEGY, LLC || year=2025 || quarter=Q4	reported_income	110000					b	80	#141413	1107	1259	1438	1338
+card_2_two_firms_by_quarter	card_2e15	quarter	2025 Q4	as is	tables/two_firms_by_quarter.tsv	firm=CONTINENTAL STRATEGY, LLC || year=2025 || quarter=Q4	year;quarter	2025 Q4					b	70	#4a4843	1131	1575	1412	1631
+card_2_two_firms_by_quarter	card_2e16	number	$150,000	usd	tables/two_firms_by_quarter.tsv	firm=CONTINENTAL STRATEGY, LLC || year=2026 || quarter=Q1	reported_income	150000					b	80	#141413	1554	1192	1902	1271
+card_2_two_firms_by_quarter	card_2e17	quarter	2026 Q1	as is	tables/two_firms_by_quarter.tsv	firm=CONTINENTAL STRATEGY, LLC || year=2026 || quarter=Q1	year;quarter	2026 Q1					b	70	#4a4843	1596	1575	1860	1631
+card_2_two_firms_by_quarter	card_2e18	number	$150,000	usd	tables/two_firms_by_quarter.tsv	firm=CONTINENTAL STRATEGY, LLC || year=2026 || quarter=Q2	reported_income	150000					b	80	#141413	2008	1192	2356	1271
+card_2_two_firms_by_quarter	card_2e19	quarter	2026 Q2	as is	tables/two_firms_by_quarter.tsv	firm=CONTINENTAL STRATEGY, LLC || year=2026 || quarter=Q2	year;quarter	2026 Q2					b	70	#4a4843	2043	1575	2321	1631
+card_2_two_firms_by_quarter	card_2e20	number	$150,000	usd	tables/two_firms_by_quarter.tsv	firm=CONTINENTAL STRATEGY, LLC || year=2026 || quarter=Q3	reported_income	150000					b	80	#141413	2464	1192	2812	1271
+card_2_two_firms_by_quarter	card_2e21	quarter	2026 Q3	as is	tables/two_firms_by_quarter.tsv	firm=CONTINENTAL STRATEGY, LLC || year=2026 || quarter=Q3	year;quarter	2026 Q3					b	70	#4a4843	2498	1575	2778	1631
+card_2_two_firms_by_quarter	card_2e22	firm	Ballard Partners										x	72	#9a3e20	135	1706	667	1759
+card_2_two_firms_by_quarter	card_2e23	number	$130,000	usd	tables/two_firms_by_quarter.tsv	firm=BALLARD PARTNERS || year=2026 || quarter=Q1	reported_income	130000					b	80	#141413	1553	2221	1902	2300
+card_2_two_firms_by_quarter	card_2e24	quarter	2026 Q1	as is	tables/two_firms_by_quarter.tsv	firm=BALLARD PARTNERS || year=2026 || quarter=Q1	year;quarter	2026 Q1					b	70	#4a4843	1596	2570	1860	2626
+card_2_two_firms_by_quarter	card_2e25	number	$380,000	usd	tables/two_firms_by_quarter.tsv	firm=BALLARD PARTNERS || year=2026 || quarter=Q2	reported_income	380000					b	80	#141413	1999	1800	2366	1879
+card_2_two_firms_by_quarter	card_2e26	quarter	2026 Q2	as is	tables/two_firms_by_quarter.tsv	firm=BALLARD PARTNERS || year=2026 || quarter=Q2	year;quarter	2026 Q2					b	70	#4a4843	2043	2570	2321	2626
+card_2_two_firms_by_quarter	card_2e27	number	$380,000	usd	tables/two_firms_by_quarter.tsv	firm=BALLARD PARTNERS || year=2026 || quarter=Q3	reported_income	380000					b	80	#141413	2455	1800	2822	1879
+card_2_two_firms_by_quarter	card_2e28	quarter	2026 Q3	as is	tables/two_firms_by_quarter.tsv	firm=BALLARD PARTNERS || year=2026 || quarter=Q3	year;quarter	2026 Q3					b	70	#4a4843	2498	2570	2778	2626
+card_2_two_firms_by_quarter	card_2e29	date	Mar. 9, 2026: the suit; Ballard's registration takes effect	as is	tables/dated_line.tsv	saved_file=prints/bed8a620-9864-40dc-b2f7-ad2983a33d9b.html	date	Mar. 9, 2026					x	70	#9a3e20	1840	2664	2821	2811
+card_2_two_firms_by_quarter	card_2e30	plain	Ballard's first report for Anthropic lists two bodies: the White House Office and the Executive Office of the President.		tables/bodies_named_by_report.tsv	filer=BALLARD PARTNERS || year=2026 || quarter=Q1	all entities named (union over the report's activities, as the API prints them)	Executive Office of the President (EOP); White House Office					r	72	#141413	135	2888	2678	3029
+card_2_two_firms_by_quarter	card_2e31	number	$890,000 is the most any of Anthropic's outside firms reported in those three quarters.	usd	tables/outside_firms_2026.tsv	rank=1	total_q1_q3_2026	890000					r	72	#141413	135	3074	2831	3149
+card_2_two_firms_by_quarter	card_2e32	foot	Income as each firm reported it on its quarterly lobbying reports (Form LD-2), latest report per quarter.										r	70	#77736a	135	3230	2842	3386
+card_3_continental_income_by_year	card_3e1	kicker	ANTHROPIC'S OUTSIDE LOBBYING FIRMS, FROM THE FILINGS										b	70	#77736a	135	111	2158	172
+card_3_continental_income_by_year	card_3e2	kicker	3 / 3										b	70	#77736a	2723	109	2865	170
+card_3_continental_income_by_year	card_3e3	headline	Continental Strategy's reported lobbying income, all clients:										h	112	#141413	135	271	2781	479
+card_3_continental_income_by_year	card_3e4	headline	$1.8 million in 2024.	musd1	tables/continental_income_by_year.tsv	year=2024	income	1804936					h	112	#141413	702	383	1834	488
+card_3_continental_income_by_year	card_3e5	headline	$35.7 million in the first three quarters of 2026.	musd1	tables/continental_income_by_year.tsv	year=2026	income	35706760					h	112	#9a3e20	135	383	2719	621
+card_3_continental_income_by_year	card_3e6	number	$1,804,936	usd	tables/continental_income_by_year.tsv	year=2024	income	1804936					b	90	#141413	358	2073	821	2162
+card_3_continental_income_by_year	card_3e7	number	28 clients	as is	tables/continental_income_by_year.tsv	year=2024	clients	28					r	72	#4a4843	439	2188	740	2242
+card_3_continental_income_by_year	card_3e8	period	2024	as is	tables/continental_income_by_year.tsv	year=2024	period	2024					x	72	#141413	500	2390	679	2444
+card_3_continental_income_by_year	card_3e9	number	$27,621,864	usd	tables/continental_income_by_year.tsv	year=2025	income	27621864					b	90	#141413	1253	1097	1748	1186
+card_3_continental_income_by_year	card_3e10	number	131 clients	as is	tables/continental_income_by_year.tsv	year=2025	clients	131					r	72	#4a4843	1343	1212	1657	1266
+card_3_continental_income_by_year	card_3e11	period	2025	as is	tables/continental_income_by_year.tsv	year=2025	period	2025					x	72	#141413	1412	2390	1588	2444
+card_3_continental_income_by_year	card_3e12	number	$35,706,760	usd	tables/continental_income_by_year.tsv	year=2026	income	35706760					h	128	#9a3e20	2001	764	2820	890
+card_3_continental_income_by_year	card_3e13	number	188 clients	as is	tables/continental_income_by_year.tsv	year=2026	clients	188					r	72	#4a4843	2245	907	2574	961
+card_3_continental_income_by_year	card_3e14	period	2026, Jan. to Sept.	as is	tables/continental_income_by_year.tsv	year=2026	period	2026, Jan. to Sept.					x	72	#141413	2101	2390	2719	2457
+card_3_continental_income_by_year	card_3e15	date	Apr. 24, 2025: Anthropic's registration with the firm takes effect.	as is	tables/dated_line.tsv	saved_file=prints/bcba8bc2-f110-44eb-b076-b49bedea9a7c.html	date	Apr. 24, 2025					x	70	#9a3e20	1398	2497	2780	2631
+card_3_continental_income_by_year	card_3e16	plain	From Anthropic:										r	72	#141413	135	2732	634	2799
+card_3_continental_income_by_year	card_3e17	number	$740,000 reported, Apr. 2025 to Sept. 30, 2026.	usd	tables/two_firms_sums.tsv	what=Continental Strategy, 2025 Q2 to 2026 Q3	computed	740000					b	72	#141413	652	2724	2216	2799
+card_3_continental_income_by_year	card_3e18	foot	Sum of the income the firm reported on its quarterly lobbying reports, latest report per client and quarter; Senate filing pages read Dec. 18, 2026.										r	70	#77736a	135	2886	2727	3036

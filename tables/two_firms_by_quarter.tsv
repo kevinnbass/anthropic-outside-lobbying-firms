@@ -1,0 +1,10 @@
+firm	year	quarter	reported_income	filing_uuid	filing_type	posted	saved_page
+CONTINENTAL STRATEGY, LLC	2025	Q2	90000	5fff5235-f4d1-4296-bca8-1d1c78567a8d	Q2	2025-07-18	lda_api_filings_client_anthropic_2025.json
+CONTINENTAL STRATEGY, LLC	2025	Q3	90000	9030b970-d3ec-45ce-b494-ab27bdc93532	Q3	2025-10-20	lda_api_filings_client_anthropic_2025.json
+CONTINENTAL STRATEGY, LLC	2025	Q4	110000	e905059b-0f1e-42e1-bf49-527cb5faf5bb	Q4	2026-01-19	lda_api_filings_client_anthropic_2025.json
+CONTINENTAL STRATEGY, LLC	2026	Q1	150000	7f7435b4-526f-4004-99d2-83d9becd5186	Q1	2026-04-17	lda_api_filings_client_anthropic_2026.json
+CONTINENTAL STRATEGY, LLC	2026	Q2	150000	94ed28d3-d272-40ba-994d-34045d92c6da	Q2	2026-07-19	lda_api_filings_client_anthropic_2026.json
+CONTINENTAL STRATEGY, LLC	2026	Q3	150000	abc974e3-a2b3-41a8-aa82-08e2fae4756c	Q3	2026-10-19	lda_api_filings_client_anthropic_2026_p2.json
+BALLARD PARTNERS	2026	Q1	130000	ca8b4015-a7ac-47e8-a198-9c6ffd429694	Q1	2026-04-14	lda_api_filings_client_anthropic_2026.json
+BALLARD PARTNERS	2026	Q2	380000	8db3955e-600c-4e0a-8944-91a7878ae110	Q2	2026-07-14	lda_api_filings_client_anthropic_2026.json
+BALLARD PARTNERS	2026	Q3	380000	62079cf1-23ea-4988-918e-c690b0f61217	Q3	2026-10-15	lda_api_filings_client_anthropic_2026.json
