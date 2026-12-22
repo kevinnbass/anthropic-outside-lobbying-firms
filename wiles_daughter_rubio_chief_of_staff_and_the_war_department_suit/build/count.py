@@ -17,7 +17,7 @@ for u,r in sorted(R.items(),key=lambda x:(x[1]['registrant']['name']!='CONTINENT
     A=r['lobbying_activities'];p=S/'prints'/f'{u}.html';t=N(p) if p.exists() else '';m=re.search(r'Effective Date of Registration (\d+/\d+/\d+)',t);reg=r['filing_type']=='RR'
     if not t:e.append('no print of '+u)
     L=[q(f"{l['lobbyist']['first_name']} {l['lobbyist']['last_name']}".title())+(f" ({q(l['covered_position'])})" if l['covered_position'] else '') for a in A for l in a['lobbyists']]
-    O.append((r['registrant']['name'].title().replace('Llc','LLC'),'registration' if reg else 'report',f"{r['filing_year']} Q{ {'first':1,'second':2,'third':3,'fourth':4}[r['filing_period'].split('_')[0]]}",r['dt_posted'][:10],m[1] if reg and m else '','' if reg else f"{float(r['income']):.0f}",q('; '.join(a['description'] for a in A)),'; '.join(L),'; '.join(sorted({g['name'] for a in A for g in a['government_entities']})),u,f'https://lda.senate.gov/filings/public/filing/{u}/print/'))
+    O.append((r['registrant']['name'].title().replace('Llc','LLC'),'registration' if reg else 'report',f"{r['filing_year']} Q{ {'first':1,'second':2,'third':3,'fourth':4}[r['filing_period'].split('_')[0]]}",r['dt_posted'][:10],m[1] if reg and m else '','' if reg else f"{float(r['income']):.0f}",q('; '.join(a['description'] for a in A)),'; '.join(L),'; '.join(sorted({g['name'] for a in A for g in a['government_entities']})),u,f'https://lda.gov/filings/public/filing/{u}/print/'))
 D=[dict(zip(K,o)) for o in O];C=[d for d in D if d['firm'].startswith('Cont') and d['form']=='report'];B=[d for d in D if d['firm'].startswith('Ball') and d['form']=='report'];s=lambda x:sum(int(d['reported_income']) for d in x)
 def need(w,ok):
     if not ok:e.append(w)

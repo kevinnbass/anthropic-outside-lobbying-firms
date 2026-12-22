@@ -1,8 +1,8 @@
 source_id	what	address	sha256
-F1	Continental Strategy, registration for Anthropic	https://lda.senate.gov/filings/public/filing/bcba8bc2-f110-44eb-b076-b49bedea9a7c/print/	f653a522214389f4a16a62ea6b6a1f7f9d37878ad31ff024384f2283224ee5e4
-F2	Ballard Partners, registration for Anthropic	https://lda.senate.gov/filings/public/filing/bed8a620-9864-40dc-b2f7-ad2983a33d9b/print/	8e0cac11a79f686bf7dc424811efc8d01cdc07c079a5546c8802708447ea7759
-F3	Continental Strategy, report for 2026 Q2	https://lda.senate.gov/filings/public/filing/94ed28d3-d272-40ba-994d-34045d92c6da/print/	b9dd9618184a7c1e13046e46a15142342df87248c57b1a191f68cc652c8fce61
-F4	Continental Strategy, report for 2026 Q3	https://lda.senate.gov/filings/public/filing/abc974e3-a2b3-41a8-aa82-08e2fae4756c/print/	52abfd8639d04abbf9936b08dc4a5c96868ec72f00e31c23c4375c738688c3a0
+F1	Continental Strategy, registration for Anthropic	https://lda.gov/filings/public/filing/bcba8bc2-f110-44eb-b076-b49bedea9a7c/print/	f653a522214389f4a16a62ea6b6a1f7f9d37878ad31ff024384f2283224ee5e4
+F2	Ballard Partners, registration for Anthropic	https://lda.gov/filings/public/filing/bed8a620-9864-40dc-b2f7-ad2983a33d9b/print/	8e0cac11a79f686bf7dc424811efc8d01cdc07c079a5546c8802708447ea7759
+F3	Continental Strategy, report for 2026 Q2	https://lda.gov/filings/public/filing/94ed28d3-d272-40ba-994d-34045d92c6da/print/	b9dd9618184a7c1e13046e46a15142342df87248c57b1a191f68cc652c8fce61
+F4	Continental Strategy, report for 2026 Q3	https://lda.gov/filings/public/filing/abc974e3-a2b3-41a8-aa82-08e2fae4756c/print/	52abfd8639d04abbf9936b08dc4a5c96868ec72f00e31c23c4375c738688c3a0
 C1	Complaint, Anthropic PBC v. U.S. Department of War, N.D. Cal. No. 3:26-cv-01996, March 9, 2026	../sources/suit_3.pdf	41c1382bb2e623adf80ca1ea7d0da9e6ff4778f71d1529dfe4d12bd64b4fce7e
 L1	Filings that list Susie Wiles as a lobbyist, by firm	../sources/lake_extract__susan_wiles_by_registrant.txt	75cd07bd5ae4dfc8c01b665f6c5043d23501317b1e2144ad4b7039db4ca1e7ae
 J1	The Wall Street Journal, December 10, 2026, passages used	../sources/EXCERPT__Wall_Street_Journal_via_To_Vima__2026-12-10.md	f69178d686fba0244d157b8fb1831cde3f0cee0b2049f3be19d3e40881a131c7
