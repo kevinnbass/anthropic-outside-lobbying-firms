@@ -1,0 +1,143 @@
+{
+ "rubio": {
+  "document": "Continental Strategy, report for Anthropic, third quarter of 2026, filed Oct. 19, 2026, line 18, Alberto Martinez",
+  "source": "sources/prints/abc974e3-a2b3-41a8-aa82-08e2fae4756c.html",
+  "sha256": "52abfd8639d04abbf9936b08dc4a5c96868ec72f00e31c23c4375c738688c3a0",
+  "file": "rubio.png",
+  "png_sha256": "111003cabbfb40437efb70ea795f20f135f8160e0cd5509f8bb3e0eadcdb9470",
+  "box": [
+   416.984375,
+   107.671875,
+   690,
+   151.0
+  ],
+  "words": "Covered Official Position (if applicable) Former Chief of Staff to Marco Rubio",
+  "marked_words": "Former Chief of Staff to Marco Rubio",
+  "marks": [
+   [
+    26,
+    132,
+    1145,
+    220
+   ]
+  ],
+  "size": [
+   1638,
+   260
+  ]
+ },
+ "procurement": {
+  "document": "Ballard Partners, registration for Anthropic, filed Apr. 10, 2026, line 12",
+  "source": "sources/prints/bed8a620-9864-40dc-b2f7-ad2983a33d9b.html",
+  "sha256": "8e0cac11a79f686bf7dc424811efc8d01cdc07c079a5546c8802708447ea7759",
+  "file": "procurement.png",
+  "png_sha256": "ffd59ab46dc4ff1ff362b6dcd7333f954d241a2e34194fb8b54e74b2f116365f",
+  "box": [
+   4,
+   100.0,
+   272,
+   149.0
+  ],
+  "words": "12. Specific lobbying issues (current and anticipated) Advocacy regarding DOW procurement.",
+  "marked_words": "Advocacy regarding DOW procurement.",
+  "marks": [
+   [
+    14,
+    178,
+    1208,
+    266
+   ]
+  ],
+  "size": [
+   1608,
+   294
+  ]
+ },
+ "effective": {
+  "document": "Ballard Partners, registration for Anthropic, filed Apr. 10, 2026, line 1",
+  "source": "sources/prints/bed8a620-9864-40dc-b2f7-ad2983a33d9b.html",
+  "sha256": "8e0cac11a79f686bf7dc424811efc8d01cdc07c079a5546c8802708447ea7759",
+  "file": "effective.png",
+  "png_sha256": "3f712641ea08628b8b7f9d8e052ba2ceb5425b9fb86aa86c8421f603731a65dd",
+  "box": [
+   432.46875,
+   125.0,
+   700,
+   147.0
+  ],
+  "words": "1. Effective Date of Registration 3/9/2026",
+  "marked_words": "3/9/2026",
+  "marks": [
+   [
+    1217,
+    28,
+    1493,
+    116
+   ]
+  ],
+  "size": [
+   1605,
+   132
+  ]
+ },
+ "sued": {
+  "document": "Complaint, Anthropic PBC v. U.S. Department of War, N.D. Cal. No. 3:26-cv-01996, filed March 9, 2026, page 2, lines 23 and 24",
+  "source": "sources/suit_3.pdf",
+  "sha256": "41c1382bb2e623adf80ca1ea7d0da9e6ff4778f71d1529dfe4d12bd64b4fce7e",
+  "file": "sued.png",
+  "png_sha256": "bb5aa6ba54783c3ab32cffdab774f52fa52e3310a8ed6e81b0b99f3a4ee7497f",
+  "box": [
+   73.424,
+   594.968,
+   293.484,
+   626.052
+  ],
+  "words": "MARCO RUBIO, in his official capacity as Secretary of State,",
+  "marked_words": "MARCO RUBIO, in his official capacity as Secretary of State",
+  "marks": [
+   [
+    29,
+    20,
+    2588,
+    186
+   ],
+   [
+    29,
+    186,
+    1076,
+    352
+   ]
+  ],
+  "size": [
+   2641,
+   373
+  ]
+ },
+ "filed": {
+  "document": "Complaint, Anthropic PBC v. U.S. Department of War, N.D. Cal. No. 3:26-cv-01996, page 1",
+  "source": "sources/suit_3.pdf",
+  "sha256": "41c1382bb2e623adf80ca1ea7d0da9e6ff4778f71d1529dfe4d12bd64b4fce7e",
+  "file": "filed.png",
+  "png_sha256": "38cc46deffdcd0b8927e9f74a7759549de2e7313111c465ca23a9e934ec2ebb2",
+  "box": [
+   240.374,
+   8.61,
+   411.658,
+   27.014
+  ],
+  "words": "Document 1 Filed 03/09/26",
+  "marked_words": "Filed 03/09/26",
+  "marks": [
+   [
+    722,
+    23,
+    1383,
+    139
+   ]
+  ],
+  "size": [
+   1427,
+   153
+  ]
+ }
+}

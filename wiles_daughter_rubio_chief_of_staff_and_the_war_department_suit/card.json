@@ -1,0 +1,451 @@
+{
+ "bars": [
+  {
+   "box": [
+    130,
+    2021,
+    1206,
+    2104
+   ],
+   "color": "#c96442",
+   "name": "Continental Strategy",
+   "sum": 740000
+  },
+  {
+   "box": [
+    1575,
+    2021,
+    2869,
+    2104
+   ],
+   "color": "#141413",
+   "name": "Ballard Partners",
+   "sum": 890000
+  }
+ ],
+ "card": {
+  "day": {
+   "cuts": [
+    {
+     "caption": "Anthropic sues the Department of War",
+     "file": "filed.png",
+     "marks": [
+      [
+       722,
+       23,
+       1383,
+       139
+      ]
+     ],
+     "words": "Filed 03/09/26"
+    },
+    {
+     "caption": "Ballard’s registration, filed Apr. 10, 2026",
+     "file": "effective.png",
+     "marks": [
+      [
+       1217,
+       28,
+       1493,
+       116
+      ]
+     ],
+     "words": "3/9/2026"
+    }
+   ],
+   "title": "March 9, 2026",
+   "under": "Page 2 of the suit. One of 17 officials sued in their official capacity.",
+   "wide": {
+    "caption": "",
+    "file": "sued.png",
+    "marks": [
+     [
+      29,
+      20,
+      2588,
+      186
+     ],
+     [
+      29,
+      186,
+      1076,
+      352
+     ]
+    ],
+    "words": "MARCO RUBIO, in his official capacity as Secretary of State"
+   }
+  },
+  "firms": [
+   {
+    "cut": {
+     "caption": "Alberto Martinez, on the newest report",
+     "file": "rubio.png",
+     "marks": [
+      [
+       26,
+       132,
+       1145,
+       220
+      ]
+     ],
+     "words": "Former Chief of Staff to Marco Rubio"
+    },
+    "income": 740000,
+    "name": "Continental Strategy",
+    "said": [
+     [
+      [
+       "Susie Wiles’s daughter",
+       1
+      ],
+      [
+       "works there.",
+       0
+      ]
+     ],
+     [
+      [
+       "Marco Rubio’s",
+       1
+      ],
+      [
+       "former chief of staff is a managing partner, on all 6 reports.",
+       0
+      ]
+     ]
+    ],
+    "shown": "$740,000"
+   },
+   {
+    "cut": {
+     "caption": "From its registration for Anthropic",
+     "file": "procurement.png",
+     "marks": [
+      [
+       14,
+       178,
+       1208,
+       266
+      ]
+     ],
+     "words": "Advocacy regarding DOW procurement."
+    },
+    "income": 890000,
+    "name": "Ballard Partners",
+    "said": [
+     [
+      [
+       "Susie Wiles",
+       1
+      ],
+      [
+       "lobbied there, 2017 to 2022.",
+       0
+      ]
+     ],
+     [
+      [
+       "Registered effective March 9, 2026, the day Anthropic sued the",
+       0
+      ],
+      [
+       "Department of War.",
+       1
+      ]
+     ]
+    ],
+    "shown": "$890,000"
+   }
+  ],
+  "foot": [
+   "The daughter is on none of the firm’s filings.",
+   "Wiles was White House chief of staff when both firms registered."
+  ],
+  "income": "Reported income from Anthropic through Sept. 30, 2026",
+  "title": "Two of Anthropic’s lobbying firms",
+  "type": 108
+ },
+ "cuts": [
+  {
+   "box": [
+    134,
+    1449,
+    1420,
+    1652
+   ],
+   "file": "rubio.png"
+  },
+  {
+   "box": [
+    1579,
+    1449,
+    2865,
+    1683
+   ],
+   "file": "procurement.png"
+  },
+  {
+   "box": [
+    134,
+    2567,
+    1140,
+    2674
+   ],
+   "file": "filed.png"
+  },
+  {
+   "box": [
+    1579,
+    2568,
+    2865,
+    2673
+   ],
+   "file": "effective.png"
+  },
+  {
+   "box": [
+    134,
+    2733,
+    2865,
+    3118
+   ],
+   "file": "sued.png"
+  }
+ ],
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2531,
+    273
+   ],
+   "text": "Two of Anthropic’s lobbying firms"
+  },
+  {
+   "box": [
+    130,
+    369,
+    1266,
+    439
+   ],
+   "text": "CONTINENTAL STRATEGY"
+  },
+  {
+   "box": [
+    1575,
+    369,
+    2487,
+    439
+   ],
+   "text": "BALLARD PARTNERS"
+  },
+  {
+   "box": [
+    130,
+    491,
+    781,
+    572
+   ],
+   "text": "Susie Wiles’s"
+  },
+  {
+   "box": [
+    130,
+    626,
+    1228,
+    728
+   ],
+   "text": "daughter works there."
+  },
+  {
+   "box": [
+    1575,
+    491,
+    2546,
+    572
+   ],
+   "text": "Susie Wiles lobbied"
+  },
+  {
+   "box": [
+    1575,
+    625,
+    2561,
+    721
+   ],
+   "text": "there, 2017 to 2022."
+  },
+  {
+   "box": [
+    130,
+    787,
+    1192,
+    868
+   ],
+   "text": "Marco Rubio’s former"
+  },
+  {
+   "box": [
+    130,
+    921,
+    951,
+    1002
+   ],
+   "text": "chief of staff is a"
+  },
+  {
+   "box": [
+    130,
+    1055,
+    1187,
+    1158
+   ],
+   "text": "managing partner, on"
+  },
+  {
+   "box": [
+    130,
+    1189,
+    748,
+    1291
+   ],
+   "text": "all 6 reports."
+  },
+  {
+   "box": [
+    1575,
+    787,
+    2578,
+    890
+   ],
+   "text": "Registered effective"
+  },
+  {
+   "box": [
+    1575,
+    921,
+    2706,
+    1023
+   ],
+   "text": "March 9, 2026, the day"
+  },
+  {
+   "box": [
+    1575,
+    1055,
+    2527,
+    1157
+   ],
+   "text": "Anthropic sued the"
+  },
+  {
+   "box": [
+    1575,
+    1190,
+    2548,
+    1291
+   ],
+   "text": "Department of War."
+  },
+  {
+   "box": [
+    130,
+    1359,
+    1227,
+    1421
+   ],
+   "text": "Alberto Martinez, on the newest report"
+  },
+  {
+   "box": [
+    1575,
+    1359,
+    2530,
+    1421
+   ],
+   "text": "From its registration for Anthropic"
+  },
+  {
+   "box": [
+    130,
+    1772,
+    1155,
+    1981
+   ],
+   "text": "$740,000"
+  },
+  {
+   "box": [
+    1575,
+    1772,
+    2600,
+    1981
+   ],
+   "text": "$890,000"
+  },
+  {
+   "box": [
+    130,
+    2139,
+    1896,
+    2207
+   ],
+   "text": "Reported income from Anthropic through Sept. 30, 2026"
+  },
+  {
+   "box": [
+    130,
+    2343,
+    795,
+    2433
+   ],
+   "text": "March 9, 2026"
+  },
+  {
+   "box": [
+    130,
+    2477,
+    1231,
+    2539
+   ],
+   "text": "Anthropic sues the Department of War"
+  },
+  {
+   "box": [
+    1575,
+    2477,
+    2689,
+    2540
+   ],
+   "text": "Ballard’s registration, filed Apr. 10, 2026"
+  },
+  {
+   "box": [
+    130,
+    3153,
+    2170,
+    3221
+   ],
+   "text": "Page 2 of the suit. One of 17 officials sued in their official capacity."
+  },
+  {
+   "box": [
+    130,
+    3337,
+    1480,
+    3404
+   ],
+   "text": "The daughter is on none of the firm’s filings."
+  },
+  {
+   "box": [
+    130,
+    3430,
+    2142,
+    3497
+   ],
+   "text": "Wiles was White House chief of staff when both firms registered."
+  }
+ ]
+}

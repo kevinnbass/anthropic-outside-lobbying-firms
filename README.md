@@ -1,4 +1,12 @@
-# Anthropic's two outside lobbying firms, from the filings (Dec. 18, 2026)
+# Anthropic's two outside lobbying firms, from the filings
+
+## Newest: Rubio's former chief of staff, Wiles's daughter and the day of the suit (Dec. 22, 2026)
+
+![Two of Anthropic's lobbying firms side by side: Continental Strategy, $740,000 reported, and Ballard Partners, $890,000 reported, with marked cuts of the filings and of the complaint against the Department of War](wiles_daughter_rubio_chief_of_staff_and_the_war_department_suit/CARD.png)
+
+[Anthropic's two lobbying firms and the people on their reports](wiles_daughter_rubio_chief_of_staff_and_the_war_department_suit/) · Marco Rubio's former chief of staff is a lobbyist on all six reports that Continental Strategy has filed for Anthropic, $740,000 together. Susie Wiles's daughter works at the same firm and is on none of its filings. Ballard Partners, where Susie Wiles lobbied from 2017 to 2022, is registered for Anthropic effective March 9, 2026, the day Anthropic sued the Department of War. The filings give no reason for any date.
+
+## Three cards of Dec. 18, 2026
 
 Three cards, each 3000 px wide (cards/, with an .html twin of each), built from the Senate's lobbying filing pages, the complaint in
 Anthropic PBC v. U.S. Department of War (N.D. Cal. No. 3:26-cv-01996) and short excerpts of the news reports cited.

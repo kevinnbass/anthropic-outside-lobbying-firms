@@ -1,0 +1,15 @@
+source_id	what	address	sha256
+F1	Continental Strategy, registration for Anthropic	https://lda.senate.gov/filings/public/filing/bcba8bc2-f110-44eb-b076-b49bedea9a7c/print/	f653a522214389f4a16a62ea6b6a1f7f9d37878ad31ff024384f2283224ee5e4
+F2	Ballard Partners, registration for Anthropic	https://lda.senate.gov/filings/public/filing/bed8a620-9864-40dc-b2f7-ad2983a33d9b/print/	8e0cac11a79f686bf7dc424811efc8d01cdc07c079a5546c8802708447ea7759
+F3	Continental Strategy, report for 2026 Q2	https://lda.senate.gov/filings/public/filing/94ed28d3-d272-40ba-994d-34045d92c6da/print/	b9dd9618184a7c1e13046e46a15142342df87248c57b1a191f68cc652c8fce61
+F4	Continental Strategy, report for 2026 Q3	https://lda.senate.gov/filings/public/filing/abc974e3-a2b3-41a8-aa82-08e2fae4756c/print/	52abfd8639d04abbf9936b08dc4a5c96868ec72f00e31c23c4375c738688c3a0
+C1	Complaint, Anthropic PBC v. U.S. Department of War, N.D. Cal. No. 3:26-cv-01996, March 9, 2026	../sources/suit_3.pdf	41c1382bb2e623adf80ca1ea7d0da9e6ff4778f71d1529dfe4d12bd64b4fce7e
+L1	Filings that list Susie Wiles as a lobbyist, by firm	../sources/lake_extract__susan_wiles_by_registrant.txt	75cd07bd5ae4dfc8c01b665f6c5043d23501317b1e2144ad4b7039db4ca1e7ae
+J1	The Wall Street Journal, December 10, 2026, passages used	../sources/EXCERPT__Wall_Street_Journal_via_To_Vima__2026-12-10.md	f69178d686fba0244d157b8fb1831cde3f0cee0b2049f3be19d3e40881a131c7
+P1	Continental Strategy, Our Team, read December 21, 2026, Central time	https://www.continentalstrategy.com/our-team	aca0e9d3aed80b1225dc62699e7c1ceab6dc4c78113d63ed55e28271cd9b0c8d
+P2	Continental Strategy, Alberto E. Martinez, read December 21, 2026, Central time	https://www.continentalstrategy.com/alberto-martinez	25e41e92dfd578cff9257b4427424e2794df37971dc0eaf90b787ea8d3b7f0ae
+P3	AP, as published by PBS NewsHour, December 9, 2026	https://www.pbs.org/newshour/world/watch-live-rubio-holds-year-end-news-conference-as-u-s-tackles-ongoing-global-crises	9f6698d63520de3c9f913f95654802671bd39709a7dbf2456a7837d220fd8ea2
+P4	Washington Examiner, as published by Colorado Politics, September 22, 2026	https://www.coloradopolitics.com/2026/09/22/rubio-named-nsa-after-16-months-as-acting/	9926c572c038890cd93e43ddea588127e5ed0df8577cd92573cb70a24fcf9017
+P5	Senator Rubio, press release on staff, April 11, 2014 (copy)	https://p2016.org/rubio/rubio041114pr.html	2837b7850b05dee24f0f6c9fd4730ccf80c09c811dafde8d1d79da0f73161542
+P6	Talk Business & Politics, December 19, 2016	https://talkbusiness.net/?p=98467	a1f3b18ef7dbed6d466c2bb2f66676868c9fbb29107f5fe9f4dc45121142ee0d
+P7	Ballard Partners, release on Micah Ketchel, November 19, 2025	https://ballardpartners.com/micah-ketchel-joins-ballard-partners-critical-minerals-practice/	43eaf81b89bf072fb6e749d4bafef563074fc8390b3cfc78f0fab520bfafc605
