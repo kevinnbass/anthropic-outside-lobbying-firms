@@ -1,0 +1,10 @@
+what	shown	exact	rule
+a	7	7	sum of lobbyists, 1 row in tables/by_quarter.tsv, where quarter is "2025 Q1"
+b	42	42	sum of lobbyists, 1 row in tables/by_quarter.tsv, where quarter is "2026 Q3"
+fa	3	3	sum of registrants, 1 row in tables/by_quarter.tsv, where quarter is "2025 Q1"
+fb	10	10	sum of registrants, 1 row in tables/by_quarter.tsv, where quarter is "2026 Q3"
+q2	11	11	sum of lobbyists, 1 row in tables/by_quarter.tsv, where quarter is "2025 Q2"
+q3	11	11	sum of lobbyists, 1 row in tables/by_quarter.tsv, where quarter is "2025 Q3"
+q4	22	22	sum of lobbyists, 1 row in tables/by_quarter.tsv, where quarter is "2025 Q4"
+q5	37	37	sum of lobbyists, 1 row in tables/by_quarter.tsv, where quarter is "2026 Q1"
+q6	40	40	sum of lobbyists, 1 row in tables/by_quarter.tsv, where quarter is "2026 Q2"

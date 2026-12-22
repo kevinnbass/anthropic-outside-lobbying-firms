@@ -1,0 +1,177 @@
+{
+ "folder": "anthropic_lobbyists_by_quarter_2025_and_2026",
+ "subject": "lobbying",
+ "finding": "Anthropic's reports named {a} lobbyists at the start of 2025 and {b} in the third quarter of 2026",
+ "numbers": {
+  "a": {
+   "table": "by_quarter",
+   "add": "lobbyists",
+   "show": "0",
+   "where": {
+    "quarter": "2025 Q1"
+   }
+  },
+  "b": {
+   "table": "by_quarter",
+   "add": "lobbyists",
+   "show": "0",
+   "where": {
+    "quarter": "2026 Q3"
+   }
+  },
+  "fa": {
+   "table": "by_quarter",
+   "add": "registrants",
+   "show": "0",
+   "where": {
+    "quarter": "2025 Q1"
+   }
+  },
+  "fb": {
+   "table": "by_quarter",
+   "add": "registrants",
+   "show": "0",
+   "where": {
+    "quarter": "2026 Q3"
+   }
+  },
+  "q2": {
+   "table": "by_quarter",
+   "add": "lobbyists",
+   "where": {
+    "quarter": "2025 Q2"
+   },
+   "show": "0"
+  },
+  "q3": {
+   "table": "by_quarter",
+   "add": "lobbyists",
+   "where": {
+    "quarter": "2025 Q3"
+   },
+   "show": "0"
+  },
+  "q4": {
+   "table": "by_quarter",
+   "add": "lobbyists",
+   "where": {
+    "quarter": "2025 Q4"
+   },
+   "show": "0"
+  },
+  "q5": {
+   "table": "by_quarter",
+   "add": "lobbyists",
+   "where": {
+    "quarter": "2026 Q1"
+   },
+   "show": "0"
+  },
+  "q6": {
+   "table": "by_quarter",
+   "add": "lobbyists",
+   "where": {
+    "quarter": "2026 Q2"
+   },
+   "show": "0"
+  }
+ },
+ "holds": [
+  [
+   "b",
+   ">",
+   "a"
+  ]
+ ],
+ "card": {
+  "title": "Lobbyists named on Anthropic's reports",
+  "big": [
+   {
+    "name": "First quarter of 2025",
+    "number": "a",
+    "tone": "ink"
+   },
+   {
+    "name": "Third quarter of 2026",
+    "number": "b",
+    "tone": "accent"
+   }
+  ],
+  "foot": "Reports under the Lobbying Disclosure Act, by Anthropic and the firms it hired.",
+  "columns": [
+   {
+    "name": "Q1 2025",
+    "number": "a"
+   },
+   {
+    "name": "Q2 2025",
+    "number": "q2"
+   },
+   {
+    "name": "Q3 2025",
+    "number": "q3"
+   },
+   {
+    "name": "Q4 2025",
+    "number": "q4"
+   },
+   {
+    "name": "Q1 2026",
+    "number": "q5"
+   },
+   {
+    "name": "Q2 2026",
+    "number": "q6"
+   },
+   {
+    "name": "Q3 2026",
+    "number": "b"
+   }
+  ]
+ },
+ "page": {
+  "picture": "Two large numbers, {a} in the first quarter of 2025 and {b} in the third quarter of 2026, over seven columns, one a quarter: {a}, {q2}, {q3}, {q4}, {q5}, {q6} and {b}",
+  "text": [
+   "On the reports for the first quarter of 2025, Anthropic and the firms it hired named {a} people as its lobbyists. On those for the third quarter of 2026 they named {b}.",
+   "In the first quarter {fa} registrants reported lobbying for it, the company among them. In the last it was {fb}."
+  ],
+  "table": {
+   "from": "by_quarter",
+   "columns": [
+    "quarter",
+    "lobbyists",
+    "registrants"
+   ],
+   "heads": [
+    "Quarter",
+    "Lobbyists named",
+    "Registrants"
+   ]
+  },
+  "tables": {
+   "by_quarter": "the count by quarter",
+   "people": "every name with the report it stands on"
+  },
+  "not_shown": "what they said to anybody, or that it worked.",
+  "limits": [
+   "Other companies of the field have grown too, and some have more lobbyists.",
+   "Most of these people work for outside firms with many clients and are not on Anthropic's staff.",
+   "The names stand as in the government's database. Three of the {b} have another first name on the report itself, Chris, Jake and Hayden.",
+   "A person counts once a quarter, however many issues the report names. Registrations without a report are not counted.",
+   "Lobbying is legal, and these numbers come from the reports that the law asks for."
+  ],
+  "sources": [
+   {
+    "what": "Lobbying Disclosure Act reports of 2025 and 2026 with Anthropic as the client, each linked in tables/people.tsv",
+    "address": "https://lda.gov/",
+    "sha256": ""
+   }
+  ]
+ },
+ "digits": [
+  "Q1",
+  "Q2",
+  "Q3",
+  "Q4"
+ ]
+}

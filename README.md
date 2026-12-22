@@ -1,6 +1,12 @@
 # Anthropic's two outside lobbying firms, from the filings
 
-## Newest: Rubio's former chief of staff, Wiles's daughter and the day of the suit (Dec. 22, 2026)
+## Newest: Anthropic's reports named 7 lobbyists at the start of 2025 and 42 in the third quarter of 2026 (Dec. 22, 2026)
+
+![Anthropic's reports named 7 lobbyists at the start of 2025 and 42 in the third quarter of 2026](anthropic_lobbyists_by_quarter_2025_and_2026/CARD.png)
+
+[The count by quarter, with every name](anthropic_lobbyists_by_quarter_2025_and_2026/) · The lobbying reports of Anthropic and the firms it hired named 7 people in the first quarter of 2025 and 42 in the third quarter of 2026: 7, 11, 11, 22, 37, 40, 42 by quarter. Every name is listed with its report.
+
+## Rubio's former chief of staff, Wiles's daughter and the day of the suit (Dec. 22, 2026)
 
 ![Two of Anthropic's lobbying firms side by side: Continental Strategy, $740,000 reported, and Ballard Partners, $890,000 reported, with marked cuts of the filings and of the complaint against the Department of War](wiles_daughter_rubio_chief_of_staff_and_the_war_department_suit/CARD.png)
 
