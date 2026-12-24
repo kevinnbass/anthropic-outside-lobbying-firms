@@ -1,0 +1,91 @@
+company	quarter	filed	has_the_words	exact_words	national_security	export_controls	address
+Google	2023 Q1	2023-04-20	no		yes	no	https://lda.gov/filings/public/filing/acd833d2-8e96-4208-8b07-5adc6f535db7/print/
+Google	2023 Q2	2023-07-20	yes	Generative AI safety and privacy issues	yes	no	https://lda.gov/filings/public/filing/ae010763-1509-4e30-84a5-950a1568afcc/print/
+Google	2023 Q3	2023-10-20	yes	Generative AI safety and privacy issues	yes	no	https://lda.gov/filings/public/filing/0593587f-d98d-4c52-9d30-eb6369c3ce77/print/
+Google	2023 Q4	2024-01-22	yes	Generative AI safety and privacy issues	yes	no	https://lda.gov/filings/public/filing/02eb4ef5-94d0-49ec-b89d-7a154264acd9/print/
+Google	2024 Q1	2024-04-22	yes	Generative AI safety and privacy issues	yes	no	https://lda.gov/filings/public/filing/d715cb88-4878-4ee3-a1dc-b9aed7136aed/print/
+Google	2024 Q2	2024-07-22	yes	Generative AI safety and privacy issues	yes	no	https://lda.gov/filings/public/filing/25a4ee4f-fee9-4e5b-9e69-d1e48fa13179/print/
+Google	2024 Q3	2024-10-21	yes	Generative AI safety and privacy issues	yes	no	https://lda.gov/filings/public/filing/3e303598-7d0c-47ea-a270-389dc98c062c/print/
+Google	2024 Q4	2025-01-21	yes	Generative AI safety and privacy issues	yes	no	https://lda.gov/filings/public/filing/813a7bb1-ae99-4e3b-b2de-89b8952b6cec/print/
+Google	2025 Q1	2025-04-21	yes	Generative AI safety and privacy issues	yes	no	https://lda.gov/filings/public/filing/d1fc7251-32b4-4f44-b803-6888f5e8aa05/print/
+Google	2025 Q2	2025-07-21	yes	Generative AI safety and privacy issues	yes	no	https://lda.gov/filings/public/filing/6e9426dd-f07f-4504-9c0c-369f90ab9f52/print/
+Google	2025 Q3	2025-10-20	yes	Generative AI safety and privacy issues	yes	no	https://lda.gov/filings/public/filing/289972fc-977b-4357-a330-f3589a1cb786/print/
+Google	2025 Q4	2026-01-20	yes	Generative AI safety and privacy issues	yes	no	https://lda.gov/filings/public/filing/25432e67-591b-4e9f-85ae-4437532f7e7e/print/
+Google	2026 Q1	2026-04-20	yes	Generative AI safety and privacy issues	yes	no	https://lda.gov/filings/public/filing/534610dc-d423-47a6-819e-26409b01ea6c/print/
+Google	2026 Q2	2026-07-20	yes	Generative AI safety and privacy issues	yes	no	https://lda.gov/filings/public/filing/0676fd59-1d30-4323-aad2-83e03d2ff407/print/
+Google	2026 Q3	2026-10-20	yes	Generative AI safety and privacy issues	yes	no	https://lda.gov/filings/public/filing/08837d92-519d-4607-b01a-9186702f755c/print/
+Amazon	2023 Q1	2023-04-20	no		no	yes	https://lda.gov/filings/public/filing/5a32d454-f683-43ea-b4f0-2bcc595a544c/print/
+Amazon	2023 Q2	2023-07-20	no		no	yes	https://lda.gov/filings/public/filing/1d78309c-fde3-48c9-a6fc-4547b05c3e8a/print/
+Amazon	2023 Q3	2023-10-20	no		no	yes	https://lda.gov/filings/public/filing/ae1f4862-e0b7-4624-9609-ff6d15cd3f32/print/
+Amazon	2023 Q4	2024-01-22	no		no	yes	https://lda.gov/filings/public/filing/cfba1d3c-fb67-43a9-895a-7f3dc5a83491/print/
+Amazon	2024 Q1	2024-04-22	no		no	yes	https://lda.gov/filings/public/filing/4329ebb5-a250-407e-8cce-60a9c5ab9fe4/print/
+Amazon	2024 Q2	2024-07-22	yes	Issues related to artificial intelligence safety and research and development	yes	yes	https://lda.gov/filings/public/filing/7aa7ca99-9c14-4fc7-ad20-45caa738ca87/print/
+Amazon	2024 Q3	2024-10-21	yes	Issues related to artificial intelligence safety and research and development	yes	yes	https://lda.gov/filings/public/filing/f3f53731-47d1-42fa-b09d-e2339702497d/print/
+Amazon	2024 Q4	2025-01-21	yes	Issues related to artificial intelligence safety and research and development	yes	yes	https://lda.gov/filings/public/filing/2d06ab44-9b9e-4a24-888b-4bc6b431bfba/print/
+Amazon	2025 Q1	2025-05-04	yes	Issues related to artificial intelligence safety and research and development	yes	yes	https://lda.gov/filings/public/filing/398f753d-72fb-4dee-8c2b-eadc2f48ea7c/print/
+Amazon	2025 Q2	2025-07-22	yes	Issues related to artificial intelligence safety and research and development	yes	yes	https://lda.gov/filings/public/filing/78a08b9a-d7a0-4cfc-9638-0a9338bf0c4f/print/
+Amazon	2025 Q3	2025-10-20	yes	Issues related to artificial intelligence safety and research and development	yes	yes	https://lda.gov/filings/public/filing/f6449d57-3dc3-459c-93f0-e93210053421/print/
+Amazon	2025 Q4	2026-01-20	yes	Issues related to artificial intelligence safety and research and development	no	yes	https://lda.gov/filings/public/filing/ea7b9ed1-5e08-4c31-a04b-fe04480d73d2/print/
+Amazon	2026 Q1	2026-04-20	yes	Issues related to artificial intelligence safety and research and development	no	yes	https://lda.gov/filings/public/filing/eb88d053-1e97-4089-8e38-d2234c9bb80e/print/
+Amazon	2026 Q2	2026-07-20	yes	Issues related to artificial intelligence safety and research and development	no	yes	https://lda.gov/filings/public/filing/10119e1b-77e7-4537-ab88-f4ecb8439048/print/
+Amazon	2026 Q3	2026-10-20	yes	Issues related to artificial intelligence safety and research and development	no	yes	https://lda.gov/filings/public/filing/f57759bc-7305-428e-83b4-7c4ce6195bbf/print/
+OpenAI	2023 Q4	2024-01-22	no		no	no	https://lda.gov/filings/public/filing/5d928e9c-a1a2-4688-baf6-837d1abb6492/print/
+OpenAI	2024 Q1	2024-04-22	no		no	no	https://lda.gov/filings/public/filing/c272e869-3d0a-422d-a7eb-9492ae201815/print/
+OpenAI	2024 Q2	2024-08-20	no		no	no	https://lda.gov/filings/public/filing/8123a755-4352-4b04-a879-bd476eee0bee/print/
+OpenAI	2024 Q3	2024-10-21	no		no	no	https://lda.gov/filings/public/filing/1864dcc3-9b97-46bb-bf53-c10efb61b8d3/print/
+OpenAI	2024 Q4	2025-01-21	no		no	no	https://lda.gov/filings/public/filing/8fb2c55d-721f-4ccb-bccc-5f0a31fa7063/print/
+OpenAI	2025 Q1	2025-04-21	no		no	no	https://lda.gov/filings/public/filing/6deea4d2-e191-49b0-b197-86dce2d5bd0a/print/
+OpenAI	2025 Q2	2025-07-21	no		no	no	https://lda.gov/filings/public/filing/fd1f6b00-6e42-4546-8c2c-e3dfc4bc539c/print/
+OpenAI	2025 Q3	2025-10-20	no		no	no	https://lda.gov/filings/public/filing/e7ad53f7-20f6-427f-a5d9-2b27b4c0621e/print/
+OpenAI	2025 Q4	2026-01-20	no		no	no	https://lda.gov/filings/public/filing/8fd00332-8a97-439d-9348-bef9437f524d/print/
+OpenAI	2026 Q1	2026-04-20	no		no	no	https://lda.gov/filings/public/filing/a8040c01-31bc-45c9-afb1-7ab54820ae32/print/
+OpenAI	2026 Q2	2026-07-23	no		no	no	https://lda.gov/filings/public/filing/de4e5ed5-65c4-44dc-8006-be3a20d10ef7/print/
+OpenAI	2026 Q3	2026-10-20	yes	Federal AI safety and oversight frameworks	yes	no	https://lda.gov/filings/public/filing/81e83fa3-9a11-4cbd-be37-3032cb4696f4/print/
+Anthropic	2024 Q1	2024-04-22	yes	Artificial Intelligence Safety and Governance	no	no	https://lda.gov/filings/public/filing/79e6b861-17cd-48ab-9df8-f7bc4d45589f/print/
+Anthropic	2024 Q2	2024-07-22	yes	Artificial Intelligence Safety and Governance	no	no	https://lda.gov/filings/public/filing/7f6e8694-cfc1-4ea2-b798-e54b7575afdb/print/
+Anthropic	2024 Q3	2024-10-18	yes	Artificial Intelligence Safety and Governance	no	no	https://lda.gov/filings/public/filing/7faf57ef-0e44-46c9-811e-072803e04924/print/
+Anthropic	2024 Q4	2025-01-21	yes	Artificial Intelligence Safety and Governance	no	no	https://lda.gov/filings/public/filing/1c17fdd1-10f1-465f-8368-06fa84557e1d/print/
+Anthropic	2025 Q1	2025-04-21	no		yes	yes	https://lda.gov/filings/public/filing/1fc93141-c0f8-4174-98dd-850afbed1b12/print/
+Anthropic	2025 Q2	2025-08-01	yes	Artificial Intelligence Safety and Governance	yes	yes	https://lda.gov/filings/public/filing/df03939f-9d1d-4d6f-8798-54d9204993d7/print/
+Anthropic	2025 Q3	2025-10-20	yes	Artificial Intelligence Safety and Governance	yes	yes	https://lda.gov/filings/public/filing/ba2fc44f-6b7a-42c0-abc8-a833ef824d69/print/
+Anthropic	2025 Q4	2026-01-20	yes	Artificial Intelligence Safety and Governance	yes	yes	https://lda.gov/filings/public/filing/f1f12efe-e53f-4396-886b-2fb674e4e22e/print/
+Anthropic	2026 Q1	2026-04-20	no		yes	yes	https://lda.gov/filings/public/filing/90cc74f3-1bd5-40c1-bba0-8d6e00fbb200/print/
+Anthropic	2026 Q2	2026-07-20	no		yes	yes	https://lda.gov/filings/public/filing/812e5787-90df-48ef-a801-500468d63047/print/
+Anthropic	2026 Q3	2026-10-20	no		yes	yes	https://lda.gov/filings/public/filing/d0b9f104-2212-4fcc-8304-5c978c366768/print/
+Microsoft	2023 Q1	2023-04-20	no		no	no	https://lda.gov/filings/public/filing/23e0a7ab-4c5c-4aed-b43a-df1c4202eb94/print/
+Microsoft	2023 Q2	2023-07-20	no		no	no	https://lda.gov/filings/public/filing/88b38027-a0a6-4d4a-bdff-43980ad8de85/print/
+Microsoft	2023 Q3	2023-10-19	no		no	no	https://lda.gov/filings/public/filing/d086e1bd-f619-4bfd-94fb-a357f390ecb8/print/
+Microsoft	2023 Q4	2024-01-22	yes	Funding for the US AI Safety Institute	no	no	https://lda.gov/filings/public/filing/2e9b1efb-dd3b-45b3-920b-47c138c1992f/print/
+Microsoft	2024 Q1	2024-04-22	yes	Funding for the US AI Safety Institute	no	no	https://lda.gov/filings/public/filing/9160854a-365d-4444-bbbf-df9d91d4bd82/print/
+Microsoft	2024 Q2	2024-07-22	yes	Funding for the US AI Safety Institute	no	no	https://lda.gov/filings/public/filing/92c3d49b-737f-4487-a7eb-b617c5afcee7/print/
+Microsoft	2024 Q3	2024-10-21	yes	Authorization and Funding for the US AI Safety Institute	no	no	https://lda.gov/filings/public/filing/f7c48aef-f3c3-46aa-b3da-10df3199efd6/print/
+Microsoft	2024 Q4	2025-01-21	yes	Authorization and Funding for the US AI Safety Institute	no	no	https://lda.gov/filings/public/filing/767443d1-5a99-4c09-a8ca-d092aa1dcbf7/print/
+Microsoft	2025 Q1	2025-04-21	yes	Authorization and Funding for the US AI Safety Institute	no	no	https://lda.gov/filings/public/filing/a4185da2-1bf1-4f6e-a76c-33054cbceca9/print/
+Microsoft	2025 Q2	2025-07-21	yes	Authorization and Funding for the US AI Safety Institute	no	no	https://lda.gov/filings/public/filing/764c6eb7-7a39-4f4c-ab48-d78b83bea5ed/print/
+Microsoft	2025 Q3	2025-10-20	no		no	no	https://lda.gov/filings/public/filing/38aab9ec-4c60-42a8-a44c-69f20c65b0b4/print/
+Microsoft	2025 Q4	2026-01-20	no		no	no	https://lda.gov/filings/public/filing/9d83af86-eb8b-4eb0-b43e-22f1aa9aff25/print/
+Microsoft	2026 Q1	2026-04-20	no		no	no	https://lda.gov/filings/public/filing/1281e273-1138-4c3c-8621-ecb6a5cb181e/print/
+Microsoft	2026 Q2	2026-07-20	no		no	no	https://lda.gov/filings/public/filing/0c02bfae-fbda-4455-965b-7c0733b643ca/print/
+Microsoft	2026 Q3	2026-10-20	no		no	no	https://lda.gov/filings/public/filing/ad3bb2ee-1374-49e2-b90c-be6f247cfad8/print/
+Meta	2023 Q1	2023-04-20	no		no	no	https://lda.gov/filings/public/filing/22621262-94ab-4ff1-aa9f-31cefcf5ca6a/print/
+Meta	2023 Q2	2023-07-20	no		no	no	https://lda.gov/filings/public/filing/880a7c4d-2f41-42ae-b1ed-8016ff2c0d7e/print/
+Meta	2023 Q3	2023-10-20	no		no	no	https://lda.gov/filings/public/filing/1770b4d4-7915-46e8-bfae-b2e5d74f7979/print/
+Meta	2023 Q4	2024-01-22	no		no	no	https://lda.gov/filings/public/filing/4c2699f5-77ce-4938-9f9e-df55f95355da/print/
+Meta	2024 Q1	2024-04-22	no		no	no	https://lda.gov/filings/public/filing/44c8cc07-99cb-4a91-83c3-31f973d95281/print/
+Meta	2024 Q2	2024-07-22	no		yes	yes	https://lda.gov/filings/public/filing/e3091ff2-c594-4632-af46-a50b47bfb090/print/
+Meta	2024 Q3	2024-10-21	no		yes	yes	https://lda.gov/filings/public/filing/8795cb9f-876b-4d1d-a1a6-5ceb8844c2f7/print/
+Meta	2024 Q4	2025-01-21	no		yes	yes	https://lda.gov/filings/public/filing/8c335706-41da-41f0-9688-dcd4de46bae2/print/
+Meta	2025 Q1	2025-04-21	no		no	yes	https://lda.gov/filings/public/filing/64017c56-028d-489d-91df-9326dc7d0d6d/print/
+Meta	2025 Q2	2025-10-20	no		no	yes	https://lda.gov/filings/public/filing/da892c16-3566-4439-bf39-83d02e4926e0/print/
+Meta	2025 Q3	2025-10-20	no		no	yes	https://lda.gov/filings/public/filing/b73445ed-15e5-42e7-a1e8-aeb224755267/print/
+Meta	2025 Q4	2026-01-20	no		no	yes	https://lda.gov/filings/public/filing/d2731b37-be9a-4cff-9b43-e1c213bca777/print/
+Meta	2026 Q1	2026-04-20	no		no	yes	https://lda.gov/filings/public/filing/2796fa63-8416-4e28-ab64-a242a084b2a3/print/
+Meta	2026 Q2	2026-07-20	no		no	yes	https://lda.gov/filings/public/filing/ca90d94a-2bb1-46ae-9d89-13a2278cc80e/print/
+Meta	2026 Q3	2026-10-20	no		no	no	https://lda.gov/filings/public/filing/de1c1bae-7ae1-4902-8168-8c6c78696409/print/
+Nvidia	2025 Q1	2025-04-25	no		no	yes	https://lda.gov/filings/public/filing/ded7018b-7ab1-48f6-a144-fe1f88924dfe/print/
+Nvidia	2025 Q2	2025-07-18	no		no	yes	https://lda.gov/filings/public/filing/65879724-313e-4683-a5e5-95c3dbc310e0/print/
+Nvidia	2025 Q3	2026-01-18	no		no	yes	https://lda.gov/filings/public/filing/adf866b5-9207-4479-a012-8697cf851bd5/print/
+Nvidia	2025 Q4	2026-04-20	no		no	yes	https://lda.gov/filings/public/filing/e76ce48d-8b5c-46c3-b47e-6c146ad0909e/print/
+Nvidia	2026 Q1	2026-04-20	no		no	yes	https://lda.gov/filings/public/filing/e3bcdce8-77ad-4bfc-8d23-d52f9603efb3/print/
+Nvidia	2026 Q2	2026-07-18	no		no	yes	https://lda.gov/filings/public/filing/4caec807-4163-44a7-9fbb-2001daedab24/print/
+Nvidia	2026 Q3	2026-10-20	no		no	yes	https://lda.gov/filings/public/filing/017c32c9-d63b-43f1-bf16-8e1e70da4b7d/print/

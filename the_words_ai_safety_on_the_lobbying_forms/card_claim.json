@@ -1,0 +1,526 @@
+{
+ "card": {
+  "beside": false,
+  "foot": [
+   "Anthropic’s own quarterly reports to Congress, all 11 of them, lda.gov. This year",
+   "“safety” stands there only in the names of bills on children online."
+  ],
+  "foot_size": 66,
+  "high": 3320,
+  "key": [
+   "the words are on that quarter’s form",
+   "they aren’t"
+  ],
+  "kind": "quarters",
+  "prints": [
+   {
+    "cut": "CUT_y2024",
+    "marks": [
+     [
+      0,
+      2,
+      1104,
+      88
+     ]
+    ],
+    "rows": [
+     [
+      0,
+      0,
+      1925,
+      90
+     ],
+     [
+      0,
+      120,
+      1970,
+      210
+     ]
+    ],
+    "says": "Artificial Intelligence Safety and Governance and Artificial Intelligence Infrastructure and Resources",
+    "who": "Its form for October to December 2024:"
+   },
+   {
+    "cut": "CUT_y2026",
+    "marks": [
+     [
+      1307,
+      122,
+      1994,
+      208
+     ]
+    ],
+    "rows": [
+     [
+      0,
+      0,
+      2010,
+      90
+     ],
+     [
+      0,
+      120,
+      2002,
+      210
+     ]
+    ],
+    "says": "Matters related to Artificial Intelligence, Reliability, Cybersecurity, Infrastructure, and National Security",
+    "who": "Its form for July to September 2026:"
+   }
+  ],
+  "quarters": [
+   "2024 Q1",
+   "2024 Q2",
+   "2024 Q3",
+   "2024 Q4",
+   "2025 Q1",
+   "2025 Q2",
+   "2025 Q3",
+   "2025 Q4",
+   "2026 Q1",
+   "2026 Q2",
+   "2026 Q3"
+  ],
+  "rows": [
+   {
+    "boxes": [
+     "yes",
+     "yes",
+     "yes",
+     "yes",
+     "no",
+     "yes",
+     "yes",
+     "yes",
+     "no",
+     "no",
+     "no"
+    ],
+    "company": "Anthropic",
+    "gone": [],
+    "name": [
+     "“AI safety”"
+    ],
+    "tone": "company"
+   },
+   {
+    "boxes": [
+     "no",
+     "no",
+     "no",
+     "no",
+     "yes",
+     "yes",
+     "yes",
+     "yes",
+     "yes",
+     "yes",
+     "yes"
+    ],
+    "company": "Anthropic",
+    "gone": [],
+    "name": [
+     "“National security”"
+    ],
+    "tone": "ink"
+   }
+  ],
+  "said_years": [
+   "2024, Biden",
+   "2025, Trump",
+   "2026, Trump"
+  ],
+  "title": [
+   "“AI safety” went out.",
+   "“National security” came in."
+  ],
+  "title_size": 206,
+  "under": "",
+  "years": [
+   2024,
+   2026
+  ]
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2077,
+    318
+   ],
+   "text": "“AI safety” went out."
+  },
+  {
+   "box": [
+    130,
+    352,
+    2772,
+    546
+   ],
+   "text": "“National security” came in."
+  },
+  {
+   "box": [
+    130,
+    3143,
+    1978,
+    3205
+   ],
+   "text": "“safety” stands there only in the names of bills on children online."
+  },
+  {
+   "box": [
+    130,
+    3054,
+    2356,
+    3117
+   ],
+   "text": "Anthropic’s own quarterly reports to Congress, all 11 of them, lda.gov. This year"
+  },
+  {
+   "box": [
+    130,
+    664,
+    613,
+    739
+   ],
+   "text": "2024, Biden"
+  },
+  {
+   "box": [
+    1142,
+    664,
+    1656,
+    743
+   ],
+   "text": "2025, Trump"
+  },
+  {
+   "box": [
+    2153,
+    664,
+    2667,
+    743
+   ],
+   "text": "2026, Trump"
+  },
+  {
+   "box": [
+    130,
+    815,
+    711,
+    925
+   ],
+   "text": "“AI safety”"
+  },
+  {
+   "box": [
+    130,
+    1244,
+    1164,
+    1355
+   ],
+   "text": "“National security”"
+  },
+  {
+   "box": [
+    212,
+    1677,
+    1229,
+    1739
+   ],
+   "text": "the words are on that quarter’s form"
+  },
+  {
+   "box": [
+    1401,
+    1677,
+    1700,
+    1739
+   ],
+   "text": "they aren’t"
+  },
+  {
+   "box": [
+    130,
+    1820,
+    1623,
+    1882
+   ],
+   "text": "Its form for October to December 2024:"
+  },
+  {
+   "box": [
+    130,
+    2338,
+    1500,
+    2415
+   ],
+   "text": "Its form for July to September 2026:"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    959,
+    2832,
+    1160
+   ],
+   "boxes": [
+    [
+     "2024 Q1",
+     "yes",
+     [
+      130,
+      959,
+      330,
+      1159
+     ]
+    ],
+    [
+     "2024 Q2",
+     "yes",
+     [
+      369,
+      959,
+      569,
+      1159
+     ]
+    ],
+    [
+     "2024 Q3",
+     "yes",
+     [
+      608,
+      959,
+      808,
+      1159
+     ]
+    ],
+    [
+     "2024 Q4",
+     "yes",
+     [
+      847,
+      959,
+      1047,
+      1159
+     ]
+    ],
+    [
+     "2025 Q1",
+     "no",
+     [
+      1142,
+      959,
+      1342,
+      1159
+     ]
+    ],
+    [
+     "2025 Q2",
+     "yes",
+     [
+      1381,
+      959,
+      1581,
+      1159
+     ]
+    ],
+    [
+     "2025 Q3",
+     "yes",
+     [
+      1619,
+      959,
+      1819,
+      1159
+     ]
+    ],
+    [
+     "2025 Q4",
+     "yes",
+     [
+      1858,
+      959,
+      2058,
+      1159
+     ]
+    ],
+    [
+     "2026 Q1",
+     "no",
+     [
+      2153,
+      959,
+      2353,
+      1159
+     ]
+    ],
+    [
+     "2026 Q2",
+     "no",
+     [
+      2392,
+      959,
+      2592,
+      1159
+     ]
+    ],
+    [
+     "2026 Q3",
+     "no",
+     [
+      2631,
+      959,
+      2831,
+      1159
+     ]
+    ]
+   ],
+   "name": "the boxes of “AI safety”"
+  },
+  {
+   "box": [
+    130,
+    1389,
+    2832,
+    1590
+   ],
+   "boxes": [
+    [
+     "2024 Q1",
+     "no",
+     [
+      130,
+      1389,
+      330,
+      1589
+     ]
+    ],
+    [
+     "2024 Q2",
+     "no",
+     [
+      369,
+      1389,
+      569,
+      1589
+     ]
+    ],
+    [
+     "2024 Q3",
+     "no",
+     [
+      608,
+      1389,
+      808,
+      1589
+     ]
+    ],
+    [
+     "2024 Q4",
+     "no",
+     [
+      847,
+      1389,
+      1047,
+      1589
+     ]
+    ],
+    [
+     "2025 Q1",
+     "yes",
+     [
+      1142,
+      1389,
+      1342,
+      1589
+     ]
+    ],
+    [
+     "2025 Q2",
+     "yes",
+     [
+      1381,
+      1389,
+      1581,
+      1589
+     ]
+    ],
+    [
+     "2025 Q3",
+     "yes",
+     [
+      1619,
+      1389,
+      1819,
+      1589
+     ]
+    ],
+    [
+     "2025 Q4",
+     "yes",
+     [
+      1858,
+      1389,
+      2058,
+      1589
+     ]
+    ],
+    [
+     "2026 Q1",
+     "yes",
+     [
+      2153,
+      1389,
+      2353,
+      1589
+     ]
+    ],
+    [
+     "2026 Q2",
+     "yes",
+     [
+      2392,
+      1389,
+      2592,
+      1589
+     ]
+    ],
+    [
+     "2026 Q3",
+     "yes",
+     [
+      2631,
+      1389,
+      2831,
+      1589
+     ]
+    ]
+   ],
+   "name": "the boxes of “National security”"
+  },
+  {
+   "box": [
+    130,
+    1912,
+    2870,
+    2274
+   ],
+   "name": "the print CUT_y2024"
+  },
+  {
+   "box": [
+    130,
+    2445,
+    2870,
+    2807
+   ],
+   "name": "the print CUT_y2026"
+  }
+ ],
+ "size": 1
+}

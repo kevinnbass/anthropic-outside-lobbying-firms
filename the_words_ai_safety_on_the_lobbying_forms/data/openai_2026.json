@@ -1,0 +1,115 @@
+{
+ "cut_from": {
+  "address": "https://lda.gov/api/v1/filings/?registrant_name=openai+opco&filing_year=2026&ordering=dt_posted&page_size=25",
+  "read_utc": "2026-12-24T06:36:03Z",
+  "bytes": 24803,
+  "sha256": "d320a0c2dc0bfe95ceb87f2861ef33f0d06382c95b2b06283420f25c3c5b0239"
+ },
+ "count": 4,
+ "results": [
+  {
+   "filing_uuid": "a8040c01-31bc-45c9-afb1-7ab54820ae32",
+   "filing_type_display": "1st Quarter - Report",
+   "filing_year": 2026,
+   "filing_period": "first_quarter",
+   "dt_posted": "2026-04-20T16:56:48-04:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/a8040c01-31bc-45c9-afb1-7ab54820ae32/print/",
+   "registrant": "OPENAI OPCO, LLC",
+   "client": "OPENAI OPCO, LLC",
+   "client_general_description": "Build and deploy safe artificial general intelligence (AGI) to ensure it benefits everyone",
+   "client_effective_date": "2023-10-03",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Computer Industry",
+     "description": "Artiﬁcial intelligence, cloud computing and infrastructure, cybersecurity, copyright"
+    },
+    {
+     "general_issue_code_display": "Copyright/Patent/Trademark",
+     "description": "Artificial intelligence, copyright"
+    },
+    {
+     "general_issue_code_display": "Science/Technology",
+     "description": "Artificial intelligence, cloud computing and infrastructure, cybersecurity, privacy"
+    }
+   ]
+  },
+  {
+   "filing_uuid": "420c9fff-9682-4426-b9ab-265896a4e654",
+   "filing_type_display": "2nd Quarter - Report",
+   "filing_year": 2026,
+   "filing_period": "second_quarter",
+   "dt_posted": "2026-07-20T20:29:52-04:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/420c9fff-9682-4426-b9ab-265896a4e654/print/",
+   "registrant": "OPENAI OPCO, LLC",
+   "client": "OPENAI OPCO, LLC",
+   "client_general_description": "Build and deploy safe artificial general intelligence (AGI) to ensure it benefits everyone",
+   "client_effective_date": "2023-10-03",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Computer Industry",
+     "description": "Artiﬁcial intelligence, cloud computing and infrastructure, cybersecurity, copyright"
+    },
+    {
+     "general_issue_code_display": "Copyright/Patent/Trademark",
+     "description": "Artificial intelligence, copyright"
+    },
+    {
+     "general_issue_code_display": "Science/Technology",
+     "description": "Artificial intelligence, cloud computing and infrastructure, cybersecurity, privacy"
+    }
+   ]
+  },
+  {
+   "filing_uuid": "de4e5ed5-65c4-44dc-8006-be3a20d10ef7",
+   "filing_type_display": "2nd Quarter - Amendment",
+   "filing_year": 2026,
+   "filing_period": "second_quarter",
+   "dt_posted": "2026-07-23T16:00:46-04:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/de4e5ed5-65c4-44dc-8006-be3a20d10ef7/print/",
+   "registrant": "OPENAI OPCO, LLC",
+   "client": "OPENAI OPCO, LLC",
+   "client_general_description": "Build and deploy safe artificial general intelligence (AGI) to ensure it benefits everyone",
+   "client_effective_date": "2023-10-03",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Copyright/Patent/Trademark",
+     "description": "Artificial intelligence, copyright"
+    },
+    {
+     "general_issue_code_display": "Science/Technology",
+     "description": "Artificial intelligence, cloud computing and infrastructure, cybersecurity, privacy"
+    },
+    {
+     "general_issue_code_display": "Computer Industry",
+     "description": "Artiﬁcial intelligence, cloud computing and infrastructure, cybersecurity, copyright"
+    }
+   ]
+  },
+  {
+   "filing_uuid": "81e83fa3-9a11-4cbd-be37-3032cb4696f4",
+   "filing_type_display": "3rd Quarter - Report",
+   "filing_year": 2026,
+   "filing_period": "third_quarter",
+   "dt_posted": "2026-10-20T17:10:24-04:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/81e83fa3-9a11-4cbd-be37-3032cb4696f4/print/",
+   "registrant": "OPENAI OPCO, LLC",
+   "client": "OPENAI OPCO, LLC",
+   "client_general_description": "Build and deploy safe artificial general intelligence (AGI) to ensure it benefits everyone",
+   "client_effective_date": "2023-10-03",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Computer Industry",
+     "description": "Artiﬁcial intelligence, cloud computing and infrastructure, cybersecurity, copyright Federal AI safety and oversight frameworks, including the Thune-Klobuchar Artificial Intelligence Research, Innovation, and Accountability Act discussion draft Secure Frontier AI Act Frontier-model cybersecurity evaluations, safeguards and incident-related oversight; foreign AI capabilities and national-security risks AI-security collaboration and information-sharing, including proposed antitrust protections"
+    },
+    {
+     "general_issue_code_display": "Copyright/Patent/Trademark",
+     "description": "Artificial intelligence, copyright"
+    },
+    {
+     "general_issue_code_display": "Science/Technology",
+     "description": "Artificial intelligence, cloud computing and infrastructure, cybersecurity, privacy Federal AI safety and oversight frameworks, including the Thune-Klobuchar Artificial Intelligence Research, Innovation, and Accountability Act discussion draft Secure Frontier AI Act Frontier-model cybersecurity evaluations, safeguards and incident-related oversight; foreign AI capabilities and national-security risks AI-security collaboration and information-sharing, including proposed antitrust protections"
+    }
+   ]
+  }
+ ]
+}

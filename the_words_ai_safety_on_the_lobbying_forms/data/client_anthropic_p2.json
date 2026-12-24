@@ -1,0 +1,1185 @@
+{
+ "cut_from": {
+  "address": "https://lda.gov/api/v1/filings/?client_name=anthropic&ordering=dt_posted&page=2&page_size=25",
+  "read_utc": "2026-12-24T06:14:34Z",
+  "bytes": 107656,
+  "sha256": "045cbf6eea25ae7eb1855726a83e8872cf9fb95b22fd8545f99e905afcd72028"
+ },
+ "count": 80,
+ "results": [
+  {
+   "filing_uuid": "1fc93141-c0f8-4174-98dd-850afbed1b12",
+   "filing_type_display": "1st Quarter - Report",
+   "filing_year": 2025,
+   "filing_period": "first_quarter",
+   "dt_posted": "2025-04-21T17:37:43-04:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/1fc93141-c0f8-4174-98dd-850afbed1b12/print/",
+   "registrant": "ANTHROPIC",
+   "client": "ANTHROPIC",
+   "client_general_description": "Anthropic is an AI safety and research company that builds frontier AI systems.",
+   "client_effective_date": "2024-03-19",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Computer Industry",
+     "description": "BIS-2025-0001: Artificial Intelligence Diffusion Rule and Export Controls Artificial Intelligence Reliability, Infrastructure and National Security General procurement standards related to artificial intelligence",
+     "lobbyists": [
+      {
+       "first_name": "RACHEL",
+       "last_name": "APPLETON",
+       "covered_position": null
+      },
+      {
+       "first_name": "MARY",
+       "last_name": "CROGHAN",
+       "covered_position": "Project Mgr, Office of Cabinet Affairs/White House (Mar-Dec2020); Policy Advisor, US Dept HUD (Jun 2019-Jan2021); Staff/Press Asst, Research/Press Asst, Staff, Cmte on Homeland Security (Apr2021-Aug2023); Staff, House Judiciary Cmte (Aug2023-Aug2024)"
+      }
+     ]
+    },
+    {
+     "general_issue_code_display": "Science/Technology",
+     "description": "BIS-2025-0001: Artificial Intelligence Diffusion Rule and Export Controls Artificial Intelligence Reliability, Infrastructure and National Security General procurement standards related to artificial intelligence",
+     "lobbyists": [
+      {
+       "first_name": "RACHEL",
+       "last_name": "APPLETON",
+       "covered_position": null
+      },
+      {
+       "first_name": "MARY",
+       "last_name": "CROGHAN",
+       "covered_position": "Project Mgr, Office of Cabinet Affairs/White House (Mar-Dec2020); Policy Advisor, US Dept HUD (Jun 2019-Jan2021); Staff/Press Asst, Research/Press Asst, Staff, Cmte on Homeland Security (Apr2021-Aug2023); Staff, House Judiciary Cmte (Aug2023-Aug2024)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "filing_uuid": "f2354091-a552-400f-a3e1-6da35cf3d3cb",
+   "filing_type_display": "1st Quarter - Report",
+   "filing_year": 2025,
+   "filing_period": "first_quarter",
+   "dt_posted": "2025-04-21T21:30:35-04:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/f2354091-a552-400f-a3e1-6da35cf3d3cb/print/",
+   "registrant": "AQUIA GROUP INC.",
+   "client": "ANTHROPIC, PBC",
+   "client_general_description": "AI safety and research company",
+   "client_effective_date": "2023-01-23",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Science/Technology",
+     "description": "Artificial Intelligence Infrastructure and National Security General procurement standards related to artificial intelligence Export Controls",
+     "lobbyists": [
+      {
+       "first_name": "RYAN",
+       "last_name": "DATTILO",
+       "covered_position": "Counsel, House Judiciary Committee, Regulatory Reform, Commercial and Antitrust Law Subcommittee (2017-2018) Senior Counsel, Senate Judiciary Committee (2018-2019) Chief Counsel for Antitrust and Bankruptcy, Senate Judiciary (2019 -2021)"
+      },
+      {
+       "first_name": "STONEY",
+       "last_name": "BURKE",
+       "covered_position": "Legislative Assistant, Rep. Chet Edwards (2006-2008) Chief of Staff, Rep. Will Hurd (2015-2018)"
+      },
+      {
+       "first_name": "AUSTIN",
+       "last_name": "AGRELLA",
+       "covered_position": "Leg Dir, Rep. Will Hurd (2015-2019) Congressional Liaison, NTIA (2019-2020); Special Asst to the President and Deputy Cabinet Secretary, EEOP (2020-2021); Staff Dir for Cyber Sub, House Homeland (2021-2022); Parliamentarian, House Approps (2022-2024)"
+      },
+      {
+       "first_name": "SARAH",
+       "last_name": "BURKE",
+       "covered_position": "Director of Member Services House Republican Conference (2015-2018), Deputy Chief of Staff Representative Jason Smith (2018-2020), Deputy Staff Director, Energy and Commerce Majority (2020-2025)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "filing_uuid": "bcba8bc2-f110-44eb-b076-b49bedea9a7c",
+   "filing_type_display": "Registration",
+   "filing_year": 2025,
+   "filing_period": "second_quarter",
+   "dt_posted": "2025-05-07T12:06:41-04:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/bcba8bc2-f110-44eb-b076-b49bedea9a7c/print/",
+   "registrant": "CONTINENTAL STRATEGY, LLC",
+   "client": "ANTHROPIC, PBC",
+   "client_general_description": "AI safety and research company, to build reliable, interpretable, and steerable AI systems",
+   "client_effective_date": "2025-04-24",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Science/Technology",
+     "description": "AI development and national security",
+     "lobbyists": [
+      {
+       "first_name": "PAUL",
+       "last_name": "CALKINS",
+       "covered_position": null
+      },
+      {
+       "first_name": "ALBERTO",
+       "last_name": "MARTINEZ",
+       "covered_position": "Chief of Staff to Senator Marco Rubio"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "filing_uuid": "5fff5235-f4d1-4296-bca8-1d1c78567a8d",
+   "filing_type_display": "2nd Quarter - Report",
+   "filing_year": 2025,
+   "filing_period": "second_quarter",
+   "dt_posted": "2025-07-18T13:52:07-04:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/5fff5235-f4d1-4296-bca8-1d1c78567a8d/print/",
+   "registrant": "CONTINENTAL STRATEGY, LLC",
+   "client": "ANTHROPIC, PBC",
+   "client_general_description": "AI safety and research company, to build reliable, interpretable, and steerable AI systems",
+   "client_effective_date": "2025-04-24",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Science/Technology",
+     "description": "AI development and national security",
+     "lobbyists": [
+      {
+       "first_name": "ALBERTO",
+       "last_name": "MARTINEZ",
+       "covered_position": "Former Chief of Staff to Marco Rubio"
+      },
+      {
+       "first_name": "PAUL",
+       "last_name": "CALKINS",
+       "covered_position": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "filing_uuid": "d6f37c84-ef4f-4422-bb98-419abaf28588",
+   "filing_type_display": "2nd Quarter - Report",
+   "filing_year": 2025,
+   "filing_period": "second_quarter",
+   "dt_posted": "2025-07-21T14:08:54-04:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/d6f37c84-ef4f-4422-bb98-419abaf28588/print/",
+   "registrant": "AQUIA GROUP INC.",
+   "client": "ANTHROPIC, PBC",
+   "client_general_description": "AI safety and research company",
+   "client_effective_date": "2023-01-23",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Science/Technology",
+     "description": "Artificial Intelligence Infrastructure and National Security General procurement standards related to artificial intelligence Export Controls",
+     "lobbyists": [
+      {
+       "first_name": "RYAN",
+       "last_name": "DATTILO",
+       "covered_position": "Counsel, House Judiciary Committee, Regulatory Reform, Commercial and Antitrust Law Subcommittee (2017-2018) Senior Counsel, Senate Judiciary Committee (2018-2019) Chief Counsel for Antitrust and Bankruptcy, Senate Judiciary (2019 -2021)"
+      },
+      {
+       "first_name": "STONEY",
+       "last_name": "BURKE",
+       "covered_position": "Legislative Assistant, Rep. Chet Edwards (2006-2008) Chief of Staff, Rep. Will Hurd (2015-2018)"
+      },
+      {
+       "first_name": "AUSTIN",
+       "last_name": "AGRELLA",
+       "covered_position": "Leg Dir, Rep. Will Hurd (2015-2019) Congressional Liaison, NTIA (2019-2020); Special Asst to the President and Deputy Cabinet Secretary, EEOP (2020-2021); Staff Dir for Cyber Sub, House Homeland (2021-2022); Parliamentarian, House Approps (2022-2024)"
+      },
+      {
+       "first_name": "SARAH",
+       "last_name": "BURKE",
+       "covered_position": "Director of Member Services House Republican Conference (2015-2018), Deputy Chief of Staff Representative Jason Smith (2018-2020), Deputy Staff Director, Energy and Commerce Majority (2020-2025)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "filing_uuid": "3021d048-40e2-4dd5-9ed9-1e44b7b1219b",
+   "filing_type_display": "2nd Quarter - Report",
+   "filing_year": 2025,
+   "filing_period": "second_quarter",
+   "dt_posted": "2025-07-21T17:58:18-04:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/3021d048-40e2-4dd5-9ed9-1e44b7b1219b/print/",
+   "registrant": "ANTHROPIC",
+   "client": "ANTHROPIC",
+   "client_general_description": "Anthropic is an AI safety and research company that builds frontier AI systems.",
+   "client_effective_date": "2024-03-19",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Computer Industry",
+     "description": "H.R.1 - One Big Beautiful Bill Act; provisions related to artificial intelligence BIS-2025-0001: Artificial Intelligence Diffusion Rule and Export Controls Cybersecurity U.S. Competition with China Artificial Intelligence Diffusion Rule Artificial Intelligence Reliability, Infrastructure and National Security Artificial Intelligence Economic Impacts, Regulations, and Research and Development Commerce Justice and Science Appropriations Federal Artificial Intelligence Framework General Procurement Standards Related to Artificial Intelligence Issues relating to: the National Institute of Standards and Technology, the National Artificial Intelligence Research Resource, Artificial Intelligence Safety and Governance, and Artificial Intelligence Infrastructure and Resources",
+     "lobbyists": [
+      {
+       "first_name": "RACHEL",
+       "last_name": "APPLETON",
+       "covered_position": null
+      },
+      {
+       "first_name": "MARY",
+       "last_name": "CROGHAN",
+       "covered_position": null
+      },
+      {
+       "first_name": "LEAH",
+       "last_name": "GRAHAM",
+       "covered_position": "Leg Affairs Specialist, U.S. Dept of Commerce (Apr 2005-Dec 2007); Deputy Associate Director, The White House (Jan 2003-Apr 2005); Assistant, The White House (Feb 2002-Jan 2003); Assistant Scheduler, Office of the House Majority Whip (2001-2002)"
+      },
+      {
+       "first_name": "JARED",
+       "last_name": "POWELL",
+       "covered_position": "COS, Rep.Lee(May24-Apr25)COS, Rep.McMorris Rodgers(Jan21-May24)Comm Dir, Rep.McMorris Rodgers(Jan19-Jan 21)Press Sec, Rep.McMorris Rodgers(Jun17-Dec 18)Comms Asst/Dep. Press Sec House Rep Conf(May16-Jun17) Staff Ass,Rep.McMorris Rodgers(May15-May16)"
+      }
+     ]
+    },
+    {
+     "general_issue_code_display": "Science/Technology",
+     "description": "H.R.1 - One Big Beautiful Bill Act; provisions related to artificial intelligence BIS-2025-0001: Artificial Intelligence Diffusion Rule and Export Controls Cybersecurity U.S. Competition with China Artificial Intelligence Diffusion Rule Artificial Intelligence Reliability, Infrastructure and National Security Artificial Intelligence Economic Impacts, Regulations, and Research and Development Commerce Justice and Science Appropriations Federal Artificial Intelligence Framework General Procurement Standards Related to Artificial Intelligence Issues relating to: the National Institute of Standards and Technology, the National Artificial Intelligence Research Resource, Artificial Intelligence Safety and Governance, and Artificial Intelligence Infrastructure and Resources",
+     "lobbyists": [
+      {
+       "first_name": "RACHEL",
+       "last_name": "APPLETON",
+       "covered_position": null
+      },
+      {
+       "first_name": "MARY",
+       "last_name": "CROGHAN",
+       "covered_position": null
+      },
+      {
+       "first_name": "LEAH",
+       "last_name": "GRAHAM",
+       "covered_position": "Leg Affairs Specialist, U.S. Dept of Commerce (Apr 2005-Dec 2007); Deputy Associate Director, The White House (Jan 2003-Apr 2005); Assistant, The White House (Feb 2002-Jan 2003); Assistant Scheduler, Office of the House Majority Whip (2001-2002)"
+      },
+      {
+       "first_name": "JARED",
+       "last_name": "POWELL",
+       "covered_position": "COS, Rep.Lee(May24-Apr25)COS, Rep.McMorris Rodgers(Jan21-May24)Comm Dir, Rep.McMorris Rodgers(Jan19-Jan 21)Press Sec, Rep.McMorris Rodgers(Jun17-Dec 18)Comms Asst/Dep. Press Sec House Rep Conf(May16-Jun17) Staff Ass,Rep.McMorris Rodgers(May15-May16)"
+      }
+     ]
+    },
+    {
+     "general_issue_code_display": "Energy/Nuclear",
+     "description": "Energy Demands and Policy",
+     "lobbyists": [
+      {
+       "first_name": "JARED",
+       "last_name": "POWELL",
+       "covered_position": "COS, Rep.Lee(May24-Apr25)COS, Rep.McMorris Rodgers(Jan21-May24)Comm Dir, Rep.McMorris Rodgers(Jan19-Jan 21)Press Sec, Rep.McMorris Rodgers(Jun17-Dec 18)Comms Asst/Dep. Press Sec House Rep Conf(May16-Jun17) Staff Ass,Rep.McMorris Rodgers(May15-May16)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "filing_uuid": "3118d87f-23fc-4d7a-a0ea-4d5eca218088",
+   "filing_type_display": "2nd Quarter - Report",
+   "filing_year": 2025,
+   "filing_period": "second_quarter",
+   "dt_posted": "2025-07-23T10:01:00-04:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/3118d87f-23fc-4d7a-a0ea-4d5eca218088/print/",
+   "registrant": "TOWER 19",
+   "client": "AQUIA GROUP ON BEHALF OF ANTHROPIC, PBC",
+   "client_general_description": "Government affairs and consulting firm on behalf of AI Safety and Research Firm",
+   "client_effective_date": "2023-01-23",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Science/Technology",
+     "description": "Issues related to Artificial Intelligence, generally;",
+     "lobbyists": [
+      {
+       "first_name": "JED",
+       "last_name": "BHUTA",
+       "covered_position": "NC-11- Legislative Director; TN-8- Legislative Assistant; Senate FL- Staff Assistant"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "filing_uuid": "df03939f-9d1d-4d6f-8798-54d9204993d7",
+   "filing_type_display": "2nd Quarter - Amendment",
+   "filing_year": 2025,
+   "filing_period": "second_quarter",
+   "dt_posted": "2025-08-01T13:03:52-04:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/df03939f-9d1d-4d6f-8798-54d9204993d7/print/",
+   "registrant": "ANTHROPIC",
+   "client": "ANTHROPIC",
+   "client_general_description": "Anthropic is an AI safety and research company that builds frontier AI systems.",
+   "client_effective_date": "2024-03-19",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Computer Industry",
+     "description": "H.R.1 - One Big Beautiful Bill Act; provisions related to artificial intelligence BIS-2025-0001: Artificial Intelligence Diffusion Rule and Export Controls Cybersecurity U.S. Competition with China Artificial Intelligence Diffusion Rule Artificial Intelligence Reliability, Infrastructure and National Security Artificial Intelligence Economic Impacts, Regulations, and Research and Development Commerce Justice and Science Appropriations Federal Artificial Intelligence Framework General Procurement Standards Related to Artificial Intelligence Issues relating to: the National Institute of Standards and Technology, the National Artificial Intelligence Research Resource, Artificial Intelligence Safety and Governance, and Artificial Intelligence Infrastructure and Resources",
+     "lobbyists": [
+      {
+       "first_name": "RACHEL",
+       "last_name": "APPLETON",
+       "covered_position": null
+      },
+      {
+       "first_name": "MARY",
+       "last_name": "CROGHAN",
+       "covered_position": null
+      },
+      {
+       "first_name": "LEAH",
+       "last_name": "GRAHAM",
+       "covered_position": "Leg Affairs Specialist, U.S. Dept of Commerce (Apr 2005-Dec 2007); Deputy Associate Director, The White House (Jan 2003-Apr 2005); Assistant, The White House (Feb 2002-Jan 2003); Assistant Scheduler, Office of the House Majority Whip (2001-2002)"
+      },
+      {
+       "first_name": "JARED",
+       "last_name": "POWELL",
+       "covered_position": "COS, Rep.Lee(May24-Apr25)COS, Rep.McMorris Rodgers(Jan21-May24)Comm Dir, Rep.McMorris Rodgers(Jan19-Jan 21)Press Sec, Rep.McMorris Rodgers(Jun17-Dec 18)Comms Asst/Dep. Press Sec House Rep Conf(May16-Jun17) Staff Ass,Rep.McMorris Rodgers(May15-May16)"
+      }
+     ]
+    },
+    {
+     "general_issue_code_display": "Science/Technology",
+     "description": "H.R.1 - One Big Beautiful Bill Act; provisions related to artificial intelligence BIS-2025-0001: Artificial Intelligence Diffusion Rule and Export Controls Cybersecurity U.S. Competition with China Artificial Intelligence Diffusion Rule Artificial Intelligence Reliability, Infrastructure and National Security Artificial Intelligence Economic Impacts, Regulations, and Research and Development Commerce Justice and Science Appropriations Federal Artificial Intelligence Framework General Procurement Standards Related to Artificial Intelligence Issues relating to: the National Institute of Standards and Technology, the National Artificial Intelligence Research Resource, Artificial Intelligence Safety and Governance, and Artificial Intelligence Infrastructure and Resources",
+     "lobbyists": [
+      {
+       "first_name": "RACHEL",
+       "last_name": "APPLETON",
+       "covered_position": null
+      },
+      {
+       "first_name": "MARY",
+       "last_name": "CROGHAN",
+       "covered_position": null
+      },
+      {
+       "first_name": "LEAH",
+       "last_name": "GRAHAM",
+       "covered_position": "Leg Affairs Specialist, U.S. Dept of Commerce (Apr 2005-Dec 2007); Deputy Associate Director, The White House (Jan 2003-Apr 2005); Assistant, The White House (Feb 2002-Jan 2003); Assistant Scheduler, Office of the House Majority Whip (2001-2002)"
+      },
+      {
+       "first_name": "JARED",
+       "last_name": "POWELL",
+       "covered_position": "COS, Rep.Lee(May24-Apr25)COS, Rep.McMorris Rodgers(Jan21-May24)Comm Dir, Rep.McMorris Rodgers(Jan19-Jan 21)Press Sec, Rep.McMorris Rodgers(Jun17-Dec 18)Comms Asst/Dep. Press Sec House Rep Conf(May16-Jun17) Staff Ass,Rep.McMorris Rodgers(May15-May16)"
+      }
+     ]
+    },
+    {
+     "general_issue_code_display": "Energy/Nuclear",
+     "description": "Energy Demands and Policy",
+     "lobbyists": [
+      {
+       "first_name": "JARED",
+       "last_name": "POWELL",
+       "covered_position": "COS, Rep.Lee(May24-Apr25)COS, Rep.McMorris Rodgers(Jan21-May24)Comm Dir, Rep.McMorris Rodgers(Jan19-Jan 21)Press Sec, Rep.McMorris Rodgers(Jun17-Dec 18)Comms Asst/Dep. Press Sec House Rep Conf(May16-Jun17) Staff Ass,Rep.McMorris Rodgers(May15-May16)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "filing_uuid": "9030b970-d3ec-45ce-b494-ab27bdc93532",
+   "filing_type_display": "3rd Quarter - Report",
+   "filing_year": 2025,
+   "filing_period": "third_quarter",
+   "dt_posted": "2025-10-20T11:05:04-04:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/9030b970-d3ec-45ce-b494-ab27bdc93532/print/",
+   "registrant": "CONTINENTAL STRATEGY, LLC",
+   "client": "ANTHROPIC, PBC",
+   "client_general_description": "AI safety and research company, to build reliable, interpretable, and steerable AI systems",
+   "client_effective_date": "2025-04-24",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Science/Technology",
+     "description": "AI development and national security",
+     "lobbyists": [
+      {
+       "first_name": "ALBERTO",
+       "last_name": "MARTINEZ",
+       "covered_position": "Former Chief of Staff to Marco Rubio"
+      },
+      {
+       "first_name": "PAUL",
+       "last_name": "CALKINS",
+       "covered_position": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "filing_uuid": "2c39e2b1-bf1a-4eee-9b27-d2d5ecae7471",
+   "filing_type_display": "3rd Quarter - Report",
+   "filing_year": 2025,
+   "filing_period": "third_quarter",
+   "dt_posted": "2025-10-20T15:00:39-04:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/2c39e2b1-bf1a-4eee-9b27-d2d5ecae7471/print/",
+   "registrant": "TOWER 19",
+   "client": "AQUIA GROUP ON BEHALF OF ANTHROPIC, PBC",
+   "client_general_description": "Government affairs and consulting firm on behalf of AI Safety and Research Firm",
+   "client_effective_date": "2023-01-23",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Science/Technology",
+     "description": "Issues related to Artificial Intelligence, generally;",
+     "lobbyists": [
+      {
+       "first_name": "JED",
+       "last_name": "BHUTA",
+       "covered_position": "NC-11- Legislative Director; TN-8- Legislative Assistant; Senate FL- Staff Assistant"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "filing_uuid": "ba2fc44f-6b7a-42c0-abc8-a833ef824d69",
+   "filing_type_display": "3rd Quarter - Report",
+   "filing_year": 2025,
+   "filing_period": "third_quarter",
+   "dt_posted": "2025-10-20T17:43:33-04:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/ba2fc44f-6b7a-42c0-abc8-a833ef824d69/print/",
+   "registrant": "ANTHROPIC",
+   "client": "ANTHROPIC",
+   "client_general_description": "Anthropic is an AI safety and research company that builds frontier AI systems.",
+   "client_effective_date": "2024-03-19",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Economics/Economic Development",
+     "description": "Artificial Intelligence, Export Controls",
+     "lobbyists": [
+      {
+       "first_name": "JARED",
+       "last_name": "POWELL",
+       "covered_position": null
+      },
+      {
+       "first_name": "LEAH",
+       "last_name": "GRAHAM",
+       "covered_position": null
+      }
+     ]
+    },
+    {
+     "general_issue_code_display": "Health Issues",
+     "description": "Artificial Intelligence",
+     "lobbyists": [
+      {
+       "first_name": "JARED",
+       "last_name": "POWELL",
+       "covered_position": null
+      }
+     ]
+    },
+    {
+     "general_issue_code_display": "Government Issues",
+     "description": "Artificial Intelligence",
+     "lobbyists": [
+      {
+       "first_name": "LEAH",
+       "last_name": "GRAHAM",
+       "covered_position": null
+      }
+     ]
+    },
+    {
+     "general_issue_code_display": "Taxation/Internal Revenue Code",
+     "description": "Artificial Intelligence",
+     "lobbyists": [
+      {
+       "first_name": "JARED",
+       "last_name": "POWELL",
+       "covered_position": null
+      }
+     ]
+    },
+    {
+     "general_issue_code_display": "Computer Industry",
+     "description": "BIS-2025-0001: Artificial Intelligence Diffusion Rule and Export Controls E.O. 14277: Advancing Artificial Intelligence Education for American Youth E.O. 14318: Accelerating Federal Permitting of Data Center Infrastructure E.O. 14319: Preventing Woke AI in the Federal Government E.O. 14320: Promoting the Export of the American AI Technology Stack S.Amdt. 3505 to S.2296 - Guaranteeing Access and Innovation for National Artificial Intelligence (GAIN AI) Act; all provisions Artificial Intelligence Reliability, Infrastructure, and National Security Issues relating to the National Institute of Standards and Technology, the National Artificial Intelligence Research Resource, Artificial Intelligence Safety and Governance, and Artificial Intelligence Infrastructure and Resources",
+     "lobbyists": [
+      {
+       "first_name": "RACHEL",
+       "last_name": "APPLETON",
+       "covered_position": null
+      },
+      {
+       "first_name": "MARY",
+       "last_name": "CROGHAN",
+       "covered_position": null
+      },
+      {
+       "first_name": "LEAH",
+       "last_name": "GRAHAM",
+       "covered_position": null
+      },
+      {
+       "first_name": "JARED",
+       "last_name": "POWELL",
+       "covered_position": null
+      }
+     ]
+    },
+    {
+     "general_issue_code_display": "Science/Technology",
+     "description": "BIS-2025-0001: Artificial Intelligence Diffusion Rule and Export Controls E.O. 14277: Advancing Artificial Intelligence Education for American Youth E.O. 14318: Accelerating Federal Permitting of Data Center Infrastructure E.O. 14319: Preventing Woke AI in the Federal Government E.O. 14320: Promoting the Export of the American AI Technology Stack S.Amdt. 3505 to S.2296 - Guaranteeing Access and Innovation for National Artificial Intelligence (GAIN AI) Act; all provisions Artificial Intelligence Reliability, Infrastructure, and National Security Issues relating to the National Institute of Standards and Technology, the National Artificial Intelligence Research Resource, Artificial Intelligence Safety and Governance, and Artificial Intelligence Infrastructure and Resources",
+     "lobbyists": [
+      {
+       "first_name": "RACHEL",
+       "last_name": "APPLETON",
+       "covered_position": null
+      },
+      {
+       "first_name": "MARY",
+       "last_name": "CROGHAN",
+       "covered_position": null
+      },
+      {
+       "first_name": "LEAH",
+       "last_name": "GRAHAM",
+       "covered_position": null
+      },
+      {
+       "first_name": "JARED",
+       "last_name": "POWELL",
+       "covered_position": null
+      }
+     ]
+    },
+    {
+     "general_issue_code_display": "Energy/Nuclear",
+     "description": "Issues related to Artificial Intelligence, Federal Permitting, Infrastructure Requirements",
+     "lobbyists": [
+      {
+       "first_name": "JARED",
+       "last_name": "POWELL",
+       "covered_position": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "filing_uuid": "b1589260-954e-4ec1-a2e2-a576d12b3d2c",
+   "filing_type_display": "3rd Quarter - Report",
+   "filing_year": 2025,
+   "filing_period": "third_quarter",
+   "dt_posted": "2025-10-20T21:19:10-04:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/b1589260-954e-4ec1-a2e2-a576d12b3d2c/print/",
+   "registrant": "AQUIA GROUP INC.",
+   "client": "ANTHROPIC, PBC",
+   "client_general_description": "AI safety and research company",
+   "client_effective_date": "2023-01-23",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Science/Technology",
+     "description": "Artificial Intelligence Infrastructure and National Security General procurement standards related to artificial intelligence Export Controls",
+     "lobbyists": [
+      {
+       "first_name": "RYAN",
+       "last_name": "DATTILO",
+       "covered_position": "Counsel, House Judiciary Committee, Regulatory Reform, Commercial and Antitrust Law Subcommittee (2017-2018) Senior Counsel, Senate Judiciary Committee (2018-2019) Chief Counsel for Antitrust and Bankruptcy, Senate Judiciary (2019 -2021)"
+      },
+      {
+       "first_name": "STONEY",
+       "last_name": "BURKE",
+       "covered_position": "Legislative Assistant, Rep. Chet Edwards (2006-2008) Chief of Staff, Rep. Will Hurd (2015-2018)"
+      },
+      {
+       "first_name": "AUSTIN",
+       "last_name": "AGRELLA",
+       "covered_position": "Leg Dir, Rep. Will Hurd (2015-2019) Congressional Liaison, NTIA (2019-2020); Special Asst to the President and Deputy Cabinet Secretary, EEOP (2020-2021); Staff Dir for Cyber Sub, House Homeland (2021-2022); Parliamentarian, House Approps (2022-2024)"
+      },
+      {
+       "first_name": "SARAH",
+       "last_name": "BURKE",
+       "covered_position": "Director of Member Services House Republican Conference (2015-2018), Deputy Chief of Staff Representative Jason Smith (2018-2020), Deputy Staff Director, Energy and Commerce Majority (2020-2025)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "filing_uuid": "172432ea-dba7-488d-a8de-b4744a91d884",
+   "filing_type_display": "Registration",
+   "filing_year": 2025,
+   "filing_period": "fourth_quarter",
+   "dt_posted": "2025-12-01T13:24:27-05:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/172432ea-dba7-488d-a8de-b4744a91d884/print/",
+   "registrant": "FIERCE GOVERNMENT RELATIONS",
+   "client": "ANTHROPIC",
+   "client_general_description": "Artificial Intelligence",
+   "client_effective_date": "2025-11-01",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Computer Industry",
+     "description": "America's AI Action Plan, Artificial Intelligence Safety and Governance, National Security, Export Controls, Energy Generation, Transmission, and Permitting, Infrastructure Investments in America",
+     "lobbyists": [
+      {
+       "first_name": "MICHAEL",
+       "last_name": "CHAPPELL",
+       "covered_position": "Press Aide/Office Manager to Rep. Roger Wicker, Deputy Chief of Staff, Rep. Pickering, Special Projects Director, Rep. Pickering"
+      },
+      {
+       "first_name": "WILLIAM",
+       "last_name": "BLALOCK",
+       "covered_position": "Confidential Assistant to the Sec US Dept of Education, Special Assistant to the President, Deputy Director of Public Liaison, The White House"
+      },
+      {
+       "first_name": "PATRICK",
+       "last_name": "CLIFTON",
+       "covered_position": "Special Asst. to the President for Operations, Executive Office of the President, President Donald J. Trump (17-19)"
+      },
+      {
+       "first_name": "KATE",
+       "last_name": "HULL",
+       "covered_position": "Staff Director for Senate HELP & Subcommittee on Aging, Sr. Legislative Assistant, Senator Tim Hutchinson, Legislative Staff, Senator Bill Cohen"
+      },
+      {
+       "first_name": "KIRSTEN",
+       "last_name": "CHADWICK",
+       "covered_position": "Confidential Assistant to the Sec US Dept of Education, Special Assistant to the President, Deputy Director of Public Liaison, The White House"
+      },
+      {
+       "first_name": "JACOBUS",
+       "last_name": "VREEBURG",
+       "covered_position": "House Homeland Sec. Cmte.-Staff Asst., Dep. Parl., Parl., Rep. Messer-Leg. Dir., House Rep. Policy Cmte.-Staff Dir., NSC-Staff Officer, Acting Dep. Exec. Sec., Dep. Exec. Sec., House Rep. Conference-Policy Dir., Rep. Stefanik-Policy Dir., USUN-W-Dir."
+      }
+     ]
+    },
+    {
+     "general_issue_code_display": "Energy/Nuclear",
+     "description": "America's AI Action Plan, Artificial Intelligence Safety and Governance, National Security, Export Controls, Energy Generation, Transmission, and Permitting, Infrastructure Investments in America",
+     "lobbyists": [
+      {
+       "first_name": "MICHAEL",
+       "last_name": "CHAPPELL",
+       "covered_position": "Press Aide/Office Manager to Rep. Roger Wicker, Deputy Chief of Staff, Rep. Pickering, Special Projects Director, Rep. Pickering"
+      },
+      {
+       "first_name": "WILLIAM",
+       "last_name": "BLALOCK",
+       "covered_position": "Confidential Assistant to the Sec US Dept of Education, Special Assistant to the President, Deputy Director of Public Liaison, The White House"
+      },
+      {
+       "first_name": "PATRICK",
+       "last_name": "CLIFTON",
+       "covered_position": "Special Asst. to the President for Operations, Executive Office of the President, President Donald J. Trump (17-19)"
+      },
+      {
+       "first_name": "KATE",
+       "last_name": "HULL",
+       "covered_position": "Staff Director for Senate HELP & Subcommittee on Aging, Sr. Legislative Assistant, Senator Tim Hutchinson, Legislative Staff, Senator Bill Cohen"
+      },
+      {
+       "first_name": "KIRSTEN",
+       "last_name": "CHADWICK",
+       "covered_position": "Confidential Assistant to the Sec US Dept of Education, Special Assistant to the President, Deputy Director of Public Liaison, The White House"
+      },
+      {
+       "first_name": "JACOBUS",
+       "last_name": "VREEBURG",
+       "covered_position": "House Homeland Sec. Cmte.-Staff Asst., Dep. Parl., Parl., Rep. Messer-Leg. Dir., House Rep. Policy Cmte.-Staff Dir., NSC-Staff Officer, Acting Dep. Exec. Sec., Dep. Exec. Sec., House Rep. Conference-Policy Dir., Rep. Stefanik-Policy Dir., USUN-W-Dir."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "filing_uuid": "3dba673f-65d4-48b5-abdd-b2ab11c0fd82",
+   "filing_type_display": "Registration",
+   "filing_year": 2025,
+   "filing_period": "fourth_quarter",
+   "dt_posted": "2026-01-16T10:23:40-05:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/3dba673f-65d4-48b5-abdd-b2ab11c0fd82/print/",
+   "registrant": "KOUNTOUPES DENHAM CARR & REID, LLC",
+   "client": "ANTHROPIC, PBC",
+   "client_general_description": "Artificial Intelligence",
+   "client_effective_date": "2025-12-17",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Science/Technology",
+     "description": "Issues relating to safety, development and use of artificial intelligence.",
+     "lobbyists": [
+      {
+       "first_name": "LORI",
+       "last_name": "DENHAM",
+       "covered_position": null
+      },
+      {
+       "first_name": "DAVID",
+       "last_name": "PELUSO",
+       "covered_position": "Chief of Staff - Rep. Cathy McMorris Rodgers, R-WA; Chief of Staff, Communications Director, Legislative Assistant, Deputy Press Secretary and Executive Assistant - Rep. Gus Bilirakis, R-FL"
+      },
+      {
+       "first_name": "ADAM",
+       "last_name": "HECHAVARRIA",
+       "covered_position": "Legislative Director - Sen.Todd Young,R-IN;Legislative Director-Sen. Kelly Ayotte, R-NH; Budget Analyst-Senate Budget Committee; Legislative Asst,Legislative Aide, Legislative Correspondent, Staff Asst,Correspondence Asst-Sen. John E. Sununu,R-NH"
+      },
+      {
+       "first_name": "LISA",
+       "last_name": "KOUNTOUPES",
+       "covered_position": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "filing_uuid": "e73580a1-7792-4235-9d16-4a7c067ae887",
+   "filing_type_display": "Registration",
+   "filing_year": 2025,
+   "filing_period": "fourth_quarter",
+   "dt_posted": "2026-01-19T10:36:15-05:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/e73580a1-7792-4235-9d16-4a7c067ae887/print/",
+   "registrant": "THORN RUN PARTNERS",
+   "client": "ANTHROPIC PBC",
+   "client_general_description": "AI safety and research company.",
+   "client_effective_date": "2025-12-01",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Computer Industry",
+     "description": "Artificial intelligence (AI) safety initiatives.",
+     "lobbyists": [
+      {
+       "first_name": "KYLER",
+       "last_name": "PHILLIPS",
+       "covered_position": null
+      },
+      {
+       "first_name": "STUART",
+       "last_name": "CHAPMAN",
+       "covered_position": "Chief of Staff, Representative Carolyn McCarthy; Chief of Staff, Representative Zack Space; Press Secretary, Senator Jay Rockefeller; Press Secretary, Representative Barbara Lee"
+      },
+      {
+       "first_name": "ADRIAN",
+       "last_name": "JEWETT",
+       "covered_position": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "filing_uuid": "e905059b-0f1e-42e1-bf49-527cb5faf5bb",
+   "filing_type_display": "4th Quarter - Report",
+   "filing_year": 2025,
+   "filing_period": "fourth_quarter",
+   "dt_posted": "2026-01-19T11:15:50-05:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/e905059b-0f1e-42e1-bf49-527cb5faf5bb/print/",
+   "registrant": "CONTINENTAL STRATEGY, LLC",
+   "client": "ANTHROPIC, PBC",
+   "client_general_description": "AI safety and research company, to build reliable, interpretable, and steerable AI systems",
+   "client_effective_date": "2025-04-24",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Science/Technology",
+     "description": "AI development and national security",
+     "lobbyists": [
+      {
+       "first_name": "ALBERTO",
+       "last_name": "MARTINEZ",
+       "covered_position": "Former Chief of Staff to Marco Rubio"
+      },
+      {
+       "first_name": "PAUL",
+       "last_name": "CALKINS",
+       "covered_position": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "filing_uuid": "c252e4d1-6aa3-42e5-b21d-b4e6caf9c393",
+   "filing_type_display": "Registration",
+   "filing_year": 2026,
+   "filing_period": "first_quarter",
+   "dt_posted": "2026-01-20T09:04:23-05:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/c252e4d1-6aa3-42e5-b21d-b4e6caf9c393/print/",
+   "registrant": "AVENUE SOLUTIONS",
+   "client": "ANTHROPIC, PBC",
+   "client_general_description": "AI safety and research company that builds frontier AI systems.",
+   "client_effective_date": "2026-01-01",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Science/Technology",
+     "description": "Issues related to AI.",
+     "lobbyists": [
+      {
+       "first_name": "AMY",
+       "last_name": "TEJRAL",
+       "covered_position": "Legislative Director, Sen. Ben Nelson"
+      },
+      {
+       "first_name": "JORDAN",
+       "last_name": "LACROSSE",
+       "covered_position": null
+      },
+      {
+       "first_name": "TRACY",
+       "last_name": "SPICER",
+       "covered_position": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "filing_uuid": "b0e6f976-3cb6-499d-885e-9ae42150c81e",
+   "filing_type_display": "4th Quarter - Report",
+   "filing_year": 2025,
+   "filing_period": "fourth_quarter",
+   "dt_posted": "2026-01-20T12:09:59-05:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/b0e6f976-3cb6-499d-885e-9ae42150c81e/print/",
+   "registrant": "FIERCE GOVERNMENT RELATIONS",
+   "client": "ANTHROPIC",
+   "client_general_description": "Artificial Intelligence",
+   "client_effective_date": "2025-11-01",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Computer Industry",
+     "description": "General Business Issues, Artificial Intelligence (AI) Federal Framework, Artificial Intelligence (AI) Moratorium, Export Controls, America's AI Action Plan, Artificial Intelligence Safety and Governance, S.1071 - National Defense Authorization Act for Fiscal Year 2026, S.3150 - Guaranteeing Access and Innovation for National Artificial Intelligence (GAIN) Act of 2025, Infrastructure Investments, Collaboration on the Promote AI EO, Compute Supply Chains",
+     "lobbyists": [
+      {
+       "first_name": "JACOBUS",
+       "last_name": "VREEBURG",
+       "covered_position": null
+      },
+      {
+       "first_name": "KATE",
+       "last_name": "HULL",
+       "covered_position": null
+      },
+      {
+       "first_name": "WILLIAM",
+       "last_name": "BLALOCK",
+       "covered_position": null
+      },
+      {
+       "first_name": "KIRSTEN",
+       "last_name": "CHADWICK",
+       "covered_position": null
+      },
+      {
+       "first_name": "MICHAEL",
+       "last_name": "CHAPPELL",
+       "covered_position": null
+      },
+      {
+       "first_name": "PATRICK",
+       "last_name": "CLIFTON",
+       "covered_position": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "filing_uuid": "a23d864d-a595-48b3-af91-50843bce1a6a",
+   "filing_type_display": "4th Quarter - Report",
+   "filing_year": 2025,
+   "filing_period": "fourth_quarter",
+   "dt_posted": "2026-01-20T13:21:33-05:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/a23d864d-a595-48b3-af91-50843bce1a6a/print/",
+   "registrant": "KOUNTOUPES DENHAM CARR & REID, LLC",
+   "client": "ANTHROPIC, PBC",
+   "client_general_description": "Artificial Intelligence",
+   "client_effective_date": "2025-12-17",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Science/Technology",
+     "description": "Issues relating to safety, development and use of artificial intelligence.",
+     "lobbyists": [
+      {
+       "first_name": "DAVID",
+       "last_name": "PELUSO",
+       "covered_position": null
+      },
+      {
+       "first_name": "LISA",
+       "last_name": "KOUNTOUPES",
+       "covered_position": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "filing_uuid": "436e12a5-c3b8-4499-a0b8-8e00d8d1c31e",
+   "filing_type_display": "4th Quarter - Report",
+   "filing_year": 2025,
+   "filing_period": "fourth_quarter",
+   "dt_posted": "2026-01-20T14:51:23-05:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/436e12a5-c3b8-4499-a0b8-8e00d8d1c31e/print/",
+   "registrant": "TOWER 19",
+   "client": "AQUIA GROUP ON BEHALF OF ANTHROPIC, PBC",
+   "client_general_description": "Government affairs and consulting firm on behalf of AI Safety and Research Firm",
+   "client_effective_date": "2023-01-23",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Science/Technology",
+     "description": "Issues related to Artificial Intelligence, generally;",
+     "lobbyists": [
+      {
+       "first_name": "JED",
+       "last_name": "BHUTA",
+       "covered_position": "NC-11- Legislative Director; TN-8- Legislative Assistant; Senate FL- Staff Assistant"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "filing_uuid": "f1f12efe-e53f-4396-886b-2fb674e4e22e",
+   "filing_type_display": "4th Quarter - Report",
+   "filing_year": 2025,
+   "filing_period": "fourth_quarter",
+   "dt_posted": "2026-01-20T17:19:41-05:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/f1f12efe-e53f-4396-886b-2fb674e4e22e/print/",
+   "registrant": "ANTHROPIC",
+   "client": "ANTHROPIC",
+   "client_general_description": "Anthropic is an AI safety and research company that builds frontier AI systems.",
+   "client_effective_date": "2024-03-19",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Computer Industry",
+     "description": "H.R.4776 - SPEED Act; all provisions H.R.5885 - GAIN AI Act of 2025; all provisions BIS-2025-0001: Artificial Intelligence Diffusion Rule and Export Controls Artificial Intelligence Reliability, Infrastructure, and National Security Issues relating to: Artificial Intelligence Copyright, Education, Economic Impacts, Legislation, Policy, and Research Commerce Justice and Science Appropriations Issues relating to: the National Institute of Standards and Technology, the National Artificial Intelligence Research Resource, Artificial Intelligence Safety and Governance, and Artificial Intelligence Infrastructure and Resources",
+     "lobbyists": [
+      {
+       "first_name": "RACHEL",
+       "last_name": "APPLETON",
+       "covered_position": null
+      },
+      {
+       "first_name": "MARY",
+       "last_name": "CROGHAN",
+       "covered_position": null
+      },
+      {
+       "first_name": "LEAH",
+       "last_name": "GRAHAM",
+       "covered_position": null
+      },
+      {
+       "first_name": "JARED",
+       "last_name": "POWELL",
+       "covered_position": null
+      },
+      {
+       "first_name": "BRIAN",
+       "last_name": "PETERS",
+       "covered_position": "Press Assistant, Rep. Jay Inslee (D-WA) (Dec. 2001-Oct. 2003); Legislative Assistant, Rep. Jay Inslee (D-WA) (Nov. 2003-May 2006)"
+      }
+     ]
+    },
+    {
+     "general_issue_code_display": "Science/Technology",
+     "description": "H.R.4776 - SPEED Act; all provisions H.R.5885 - GAIN AI Act of 2025; all provisions BIS-2025-0001: Artificial Intelligence Diffusion Rule and Export Controls Artificial Intelligence Reliability, Infrastructure, and National Security Issues relating to: Artificial Intelligence Copyright, Education, Economic Impacts, Legislation, Policy, and Research Commerce Justice and Science Appropriations Issues relating to: the National Institute of Standards and Technology, the National Artificial Intelligence Research Resource, Artificial Intelligence Safety and Governance, and Artificial Intelligence Infrastructure and Resources",
+     "lobbyists": [
+      {
+       "first_name": "RACHEL",
+       "last_name": "APPLETON",
+       "covered_position": null
+      },
+      {
+       "first_name": "MARY",
+       "last_name": "CROGHAN",
+       "covered_position": null
+      },
+      {
+       "first_name": "LEAH",
+       "last_name": "GRAHAM",
+       "covered_position": null
+      },
+      {
+       "first_name": "JARED",
+       "last_name": "POWELL",
+       "covered_position": null
+      },
+      {
+       "first_name": "BRIAN",
+       "last_name": "PETERS",
+       "covered_position": "Press Assistant, Rep. Jay Inslee (D-WA) (Dec. 2001-Oct. 2003); Legislative Assistant, Rep. Jay Inslee (D-WA) (Nov. 2003-May 2006)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "filing_uuid": "7d16065c-e4c6-465e-8b1b-1dc1e0bd3105",
+   "filing_type_display": "4th Quarter - Report",
+   "filing_year": 2025,
+   "filing_period": "fourth_quarter",
+   "dt_posted": "2026-01-20T18:03:51-05:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/7d16065c-e4c6-465e-8b1b-1dc1e0bd3105/print/",
+   "registrant": "AQUIA GROUP INC.",
+   "client": "ANTHROPIC, PBC",
+   "client_general_description": "AI safety and research company",
+   "client_effective_date": "2023-01-23",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Science/Technology",
+     "description": "Artificial Intelligence Infrastructure and National Security General procurement standards related to artificial intelligence Export Controls GAIN AI Act",
+     "lobbyists": [
+      {
+       "first_name": "RYAN",
+       "last_name": "DATTILO",
+       "covered_position": "Counsel, House Judiciary Committee, Regulatory Reform, Commercial and Antitrust Law Subcommittee (2017-2018) Senior Counsel, Senate Judiciary Committee (2018-2019) Chief Counsel for Antitrust and Bankruptcy, Senate Judiciary (2019 -2021)"
+      },
+      {
+       "first_name": "STONEY",
+       "last_name": "BURKE",
+       "covered_position": "Legislative Assistant, Rep. Chet Edwards (2006-2008) Chief of Staff, Rep. Will Hurd (2015-2018)"
+      },
+      {
+       "first_name": "AUSTIN",
+       "last_name": "AGRELLA",
+       "covered_position": "Leg Dir, Rep. Will Hurd (2015-2019) Congressional Liaison, NTIA (2019-2020); Special Asst to the President and Deputy Cabinet Secretary, EEOP (2020-2021); Staff Dir for Cyber Sub, House Homeland (2021-2022); Parliamentarian, House Approps (2022-2024)"
+      },
+      {
+       "first_name": "SARAH",
+       "last_name": "BURKE",
+       "covered_position": "Director of Member Services House Republican Conference (2015-2018), Deputy Chief of Staff Representative Jason Smith (2018-2020), Deputy Staff Director, Energy and Commerce Majority (2020-2025)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "filing_uuid": "3f1c1812-8d7a-43f2-9b22-c2454de9336f",
+   "filing_type_display": "4th Quarter - Report",
+   "filing_year": 2025,
+   "filing_period": "fourth_quarter",
+   "dt_posted": "2026-01-20T20:28:15-05:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/3f1c1812-8d7a-43f2-9b22-c2454de9336f/print/",
+   "registrant": "THORN RUN PARTNERS",
+   "client": "ANTHROPIC PBC",
+   "client_general_description": "AI safety and research company.",
+   "client_effective_date": "2025-12-01",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Computer Industry",
+     "description": "Artificial intelligence (AI) safety initiatives.",
+     "lobbyists": [
+      {
+       "first_name": "STUART",
+       "last_name": "CHAPMAN",
+       "covered_position": "Chief of Staff, Representative Carolyn McCarthy; Chief of Staff, Representative Zack Space; Press Secretary, Senator Jay Rockefeller; Press Secretary, Representative Barbara Lee"
+      },
+      {
+       "first_name": "ADRIAN",
+       "last_name": "JEWETT",
+       "covered_position": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "filing_uuid": "3be8c1b3-7c0f-4cae-9d66-e4087915a1ca",
+   "filing_type_display": "Registration",
+   "filing_year": 2026,
+   "filing_period": "first_quarter",
+   "dt_posted": "2026-03-27T17:27:59-04:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/3be8c1b3-7c0f-4cae-9d66-e4087915a1ca/print/",
+   "registrant": "NAVIGATORS GLOBAL LLC (FORMERLY DC NAVIGATORS, LLC)",
+   "client": "ANTHROPIC PBC",
+   "client_general_description": "Artificial intelligence safety and research company.",
+   "client_effective_date": "2026-02-11",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Computer Industry",
+     "description": "Issues related to artificial intelligence policy.",
+     "lobbyists": [
+      {
+       "first_name": "RYAN",
+       "last_name": "BERGER",
+       "covered_position": "Deputy Chief of Staff and Legislative Director, Sen. Joni Ernst; Legislative Director, Sen. Jeff Chiesa; Special Policy Advisor, Sen. Bob Corker; Sr. Legislative Assistant, Rep. Steven LaTourette"
+      },
+      {
+       "first_name": "SARAH",
+       "last_name": "(BEATTY) ROGERS",
+       "covered_position": "Chief of Staff, Rep. Pat Meehan; Sr. Legislative Assistant, Rep. Mike Conaway; Legislative Assistant, Rep. Randy Forbes; Legislative Assistant, Rep. Curt Weldon"
+      },
+      {
+       "first_name": "CHRISTOPHER",
+       "last_name": "COX",
+       "covered_position": "Deputy Assistant to the President for Legislative Affairs, White House"
+      },
+      {
+       "first_name": "JAMES",
+       "last_name": "CARTER",
+       "covered_position": "Chief Economist & Senior Tax Advisor, U.S. Senate Budget Committee; Senior Advisor to the Secretary, U.S. Department of Labor; Deputy Assistant Secretary for Economic Policy, U.S. Department of Treasury"
+      },
+      {
+       "first_name": "ANDY",
+       "last_name": "KEISER",
+       "covered_position": "Chief of Staff, Rep. Mike Rogers (MI)"
+      }
+     ]
+    },
+    {
+     "general_issue_code_display": "Science/Technology",
+     "description": "Issues related to artificial intelligence policy.",
+     "lobbyists": [
+      {
+       "first_name": "RYAN",
+       "last_name": "BERGER",
+       "covered_position": "Deputy Chief of Staff and Legislative Director, Sen. Joni Ernst; Legislative Director, Sen. Jeff Chiesa; Special Policy Advisor, Sen. Bob Corker; Sr. Legislative Assistant, Rep. Steven LaTourette"
+      },
+      {
+       "first_name": "SARAH",
+       "last_name": "(BEATTY) ROGERS",
+       "covered_position": "Chief of Staff, Rep. Pat Meehan; Sr. Legislative Assistant, Rep. Mike Conaway; Legislative Assistant, Rep. Randy Forbes; Legislative Assistant, Rep. Curt Weldon"
+      },
+      {
+       "first_name": "CHRISTOPHER",
+       "last_name": "COX",
+       "covered_position": "Deputy Assistant to the President for Legislative Affairs, White House"
+      },
+      {
+       "first_name": "JAMES",
+       "last_name": "CARTER",
+       "covered_position": "Chief Economist & Senior Tax Advisor, U.S. Senate Budget Committee; Senior Advisor to the Secretary, U.S. Department of Labor; Deputy Assistant Secretary for Economic Policy, U.S. Department of Treasury"
+      },
+      {
+       "first_name": "ANDY",
+       "last_name": "KEISER",
+       "covered_position": "Chief of Staff, Rep. Mike Rogers (MI)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "filing_uuid": "bed8a620-9864-40dc-b2f7-ad2983a33d9b",
+   "filing_type_display": "Registration",
+   "filing_year": 2026,
+   "filing_period": "first_quarter",
+   "dt_posted": "2026-04-10T18:46:35-04:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/bed8a620-9864-40dc-b2f7-ad2983a33d9b/print/",
+   "registrant": "BALLARD PARTNERS",
+   "client": "ANTHROPIC, PBC",
+   "client_general_description": "AI company",
+   "client_effective_date": "2026-03-09",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Defense",
+     "description": "Advocacy regarding DOW procurement.",
+     "lobbyists": [
+      {
+       "first_name": "BRIAN",
+       "last_name": "BALLARD",
+       "covered_position": null
+      },
+      {
+       "first_name": "SYLVESTER",
+       "last_name": "LUKIS",
+       "covered_position": null
+      },
+      {
+       "first_name": "MICAH",
+       "last_name": "KETCHEL",
+       "covered_position": "Senior Advisor, State Dept. 2025; Special Assistant to the President & Senior Advisor to the NSA, White House 2025;Chief of Staff, US Rep. Mike Waltz 2019-2025;Counsel, House Vet. Affairs Comm. 2011-2012;Staff Assistant, House Vet.Affairs Comm.2011"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

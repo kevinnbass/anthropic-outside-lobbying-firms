@@ -1,0 +1,219 @@
+{
+ "cut_from": {
+  "address": "https://lda.gov/api/v1/filings/?registrant_name=meta+platforms%2C+inc.+and+various&filing_year=2023&ordering=dt_posted&page_size=25",
+  "read_utc": "2026-12-24T06:36:34Z",
+  "bytes": 135488,
+  "sha256": "1016dbe83b44909195373e0095d9b2ebcf43c928aeb084a584e81a99787b73e3"
+ },
+ "count": 4,
+ "results": [
+  {
+   "filing_uuid": "22621262-94ab-4ff1-aa9f-31cefcf5ca6a",
+   "filing_type_display": "1st Quarter - Report",
+   "filing_year": 2023,
+   "filing_period": "first_quarter",
+   "dt_posted": "2023-04-20T17:02:07-04:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/22621262-94ab-4ff1-aa9f-31cefcf5ca6a/print/",
+   "registrant": "META PLATFORMS, INC. AND VARIOUS SUBSIDIARIES",
+   "client": "META PLATFORMS, INC. AND VARIOUS SUBSIDIARIES",
+   "client_general_description": null,
+   "client_effective_date": "2009-05-08",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Taxation/Internal Revenue Code",
+     "description": "Issues related to Digital Services Taxes (DSTs); Discussions regarding corporate tax issues and international tax policy"
+    },
+    {
+     "general_issue_code_display": "Trade (domestic/foreign)",
+     "description": "Discussions regarding free trade agreements; Data localization and cross-border trade flows; Trade promotion authority and digital trade; Commerce export regulations - emerging technology; EU/US data flow (Schrems II); China; Intermediary liability; US-India trade negotiations"
+    },
+    {
+     "general_issue_code_display": "Homeland Security",
+     "description": "Discussions regarding cybersecurity, data security, encryption, platform integrity, election integrity, content policy, and terrorism; Issues related to voter suppression/interference, political ads and misinformation policies"
+    },
+    {
+     "general_issue_code_display": "Media (information/publishing)",
+     "description": "Education regarding internet security policy and internet privacy issues, federal privacy legislation, and freedom of expression on the internet, including connectivity, spectrum and access issues, local media issues; S. 1094, Journalism Competition and Preservation Act"
+    },
+    {
+     "general_issue_code_display": "Computer Industry",
+     "description": "Issues and discussions related to technology and the Internet including privacy, security, competition, research, trademark counterfeiting and copyright piracy issues; online advertising, content and platform transparency efforts; diversity and improving education in science, technology and engineering; protecting children, bullying prevention and online safety; human trafficking issues; data portability and interoperability; data breach; connectivity and network usage issues; platform integrity and cybersecurity; storage and access to electronic communications and encryption; manipulated media; continued conversations on Artificial Intelligence; Section 230 of the Communications Decency Act; S. 4258, Advertising Middlemen Endangering Rigorous Internet Competition Accountability Act; H.R. 731, Workforce Mobility Act of 2023; H. Res. 66, Expressing support for Congress to focus on artificial intelligence; H.R. 784, ID Act; H.R. 742, Tell Act; Cooper Davis Act; H.R. 1165, Data Privacy Act of 2023; S. 486, Honest Ads Act"
+    },
+    {
+     "general_issue_code_display": "Telecommunications",
+     "description": "Issues related to infrastructure and subsea cable systems"
+    },
+    {
+     "general_issue_code_display": "Civil Rights/Civil Liberties",
+     "description": "Issues related to hate speech; Update on civil rights issues related to advertising practices; Issues related to human rights; Issues related to gender disinformation"
+    },
+    {
+     "general_issue_code_display": "Law Enforcement/Crime/Criminal Justice",
+     "description": "Issues related to encryption; Issues related to EU/US data flow (Schrems II); India, Turkey, Bangladesh and other data localization issues Intermediary liability"
+    },
+    {
+     "general_issue_code_display": "Disaster Planning/Emergencies",
+     "description": "Issues related to Coronavirus response"
+    }
+   ]
+  },
+  {
+   "filing_uuid": "880a7c4d-2f41-42ae-b1ed-8016ff2c0d7e",
+   "filing_type_display": "2nd Quarter - Report",
+   "filing_year": 2023,
+   "filing_period": "second_quarter",
+   "dt_posted": "2023-07-20T17:20:43-04:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/880a7c4d-2f41-42ae-b1ed-8016ff2c0d7e/print/",
+   "registrant": "META PLATFORMS, INC. AND VARIOUS SUBSIDIARIES",
+   "client": "META PLATFORMS, INC. AND VARIOUS SUBSIDIARIES",
+   "client_general_description": null,
+   "client_effective_date": "2009-05-08",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Homeland Security",
+     "description": "Discussions regarding cybersecurity, data security, encryption, platform integrity, election integrity, content policy, and terrorism; Issues related to voter suppression/interference, political ads and misinformation policies; H.R. 2670, National Defense Authorization Act"
+    },
+    {
+     "general_issue_code_display": "Media (information/publishing)",
+     "description": "Education regarding internet security policy and internet privacy issues, federal privacy legislation, and freedom of expression on the internet, including connectivity, spectrum and access issues, local media issues; S. 1094, Journalism Competition and Preservation Act"
+    },
+    {
+     "general_issue_code_display": "Taxation/Internal Revenue Code",
+     "description": "Issues related to Digital Services Taxes (DSTs); Discussions regarding corporate tax issues and international tax policy"
+    },
+    {
+     "general_issue_code_display": "Trade (domestic/foreign)",
+     "description": "Discussions regarding free trade agreements; Data localization and cross-border trade flows; Trade promotion authority and digital trade; Commerce export regulations - emerging technology; EU/US data flow (Schrems II); China; Intermediary liability; US-India trade negotiations"
+    },
+    {
+     "general_issue_code_display": "Computer Industry",
+     "description": "Issues and discussions related to technology and the Internet including privacy, security, competition, research, trademark counterfeiting and copyright piracy issues; online advertising, content and platform transparency efforts; diversity and improving education in science, technology and engineering; protecting children, bullying prevention and online safety; human trafficking issues; data portability and interoperability; data breach; connectivity and network usage issues; platform integrity and cybersecurity; storage and access to electronic communications and encryption; manipulated media; continued conversations on Artificial Intelligence; Section 230 of the Communications Decency Act; S. 4258, Advertising Middlemen Endangering Rigorous Internet Competition Accountability Act; H.R. 731, Workforce Mobility Act of 2023; H. Res. 66, Expressing support for Congress to focus on artificial intelligence; S. 1080, Cooper Davis Act; S. 486, Honest Ads Act; S. 1409, Kids Online Safety Act; S. 1418, Children and Teens Online Privacy Protection Act; S. 1732, Know Your App Act; S. 1199, Strengthening Transparency and Obligations to Protect Children Suffering from Abuse and Mistreatment Act of 2023 (STOP CSAM); S. 1207, EARN IT of 2023; Open App Markets Act; S. 1291, Protecting Kids on Social Media Act; S. 61, Combating Cartels on Social Media Act of 2023"
+    },
+    {
+     "general_issue_code_display": "Telecommunications",
+     "description": "Issues related to infrastructure and subsea cable systems"
+    },
+    {
+     "general_issue_code_display": "Civil Rights/Civil Liberties",
+     "description": "Issues related to hate speech; Update on civil rights issues related to advertising practices; Issues related to human rights; Issues related to gender disinformation"
+    },
+    {
+     "general_issue_code_display": "Law Enforcement/Crime/Criminal Justice",
+     "description": "Issues related to encryption; Issues related to EU/US data flow (Schrems II); India, Turkey, Bangladesh and other data localization issues Intermediary liability"
+    },
+    {
+     "general_issue_code_display": "Disaster Planning/Emergencies",
+     "description": "Issues related to Coronavirus response"
+    }
+   ]
+  },
+  {
+   "filing_uuid": "1770b4d4-7915-46e8-bfae-b2e5d74f7979",
+   "filing_type_display": "3rd Quarter - Report",
+   "filing_year": 2023,
+   "filing_period": "third_quarter",
+   "dt_posted": "2023-10-20T17:00:17-04:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/1770b4d4-7915-46e8-bfae-b2e5d74f7979/print/",
+   "registrant": "META PLATFORMS, INC. AND VARIOUS SUBSIDIARIES",
+   "client": "META PLATFORMS, INC. AND VARIOUS SUBSIDIARIES",
+   "client_general_description": null,
+   "client_effective_date": "2009-05-08",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Immigration",
+     "description": "Discussions regarding temporary high-tech worker visas and employment based permanent residency"
+    },
+    {
+     "general_issue_code_display": "Environment/Superfund",
+     "description": "Issues related to renewable energy policy"
+    },
+    {
+     "general_issue_code_display": "Trade (domestic/foreign)",
+     "description": "Discussions regarding free trade agreements; Data localization and cross-border trade flows; Trade promotion authority and digital trade; Commerce export regulations - emerging technology; EU/US data flow (Schrems II); China; Intermediary liability; US-India trade negotiations"
+    },
+    {
+     "general_issue_code_display": "Computer Industry",
+     "description": "Issues and discussions related to technology and the Internet including privacy, security, competition, research, trademark counterfeiting and copyright piracy issues; online advertising, content and platform transparency efforts; diversity and improving education in science, technology and engineering; protecting children, bullying prevention and online safety; human trafficking issues; data portability and interoperability; data breach; connectivity and network usage issues; platform integrity and cybersecurity; storage and access to electronic communications and encryption; manipulated media; continued conversations on Artificial Intelligence; Section 230 of the Communications Decency Act; S. 4258, Advertising Middlemen Endangering Rigorous Internet Competition Accountability Act; H. Res. 66, Expressing support for Congress to focus on artificial intelligence; S. 1080, Cooper Davis Act; S. 486, Honest Ads Act; S. 1409, Kids Online Safety Act; S. 1418, Children and Teens Online Privacy Protection Act; S. 1732, Know Your App Act; S. 1199, Strengthening Transparency and Obligations to Protect Children Suffering from Abuse and Mistreatment Act of 2023 (STOP CSAM); S. 1207, EARN IT of 2023; Open App Markets Act; S. 1291, Protecting Kids on Social Media Act; S. 61, Combating Cartels on Social Media Act of 2023; S. 2691, AI Labeling Act of 2023"
+    },
+    {
+     "general_issue_code_display": "Telecommunications",
+     "description": "Issues related to infrastructure and subsea cable systems"
+    },
+    {
+     "general_issue_code_display": "Civil Rights/Civil Liberties",
+     "description": "Issues related to hate speech; Update on civil rights issues related to advertising practices; Issues related to human rights; Issues related to gender disinformation"
+    },
+    {
+     "general_issue_code_display": "Homeland Security",
+     "description": "Discussions regarding cybersecurity, data security, encryption, platform integrity, election integrity, content policy, and terrorism; Issues related to voter suppression/interference, political ads and misinformation policies; H.R. 2670, National Defense Authorization Act"
+    },
+    {
+     "general_issue_code_display": "Media (information/publishing)",
+     "description": "Education regarding internet security policy and internet privacy issues, federal privacy legislation, and freedom of expression on the internet, including connectivity, spectrum and access issues, local media issues; S. 1094, Journalism Competition and Preservation Act"
+    },
+    {
+     "general_issue_code_display": "Taxation/Internal Revenue Code",
+     "description": "Issues related to Digital Services Taxes (DSTs); Discussions regarding corporate tax issues and international tax policy"
+    },
+    {
+     "general_issue_code_display": "Law Enforcement/Crime/Criminal Justice",
+     "description": "Issues related to encryption; Issues related to EU/US data flow (Schrems II); India, Turkey, Bangladesh and other data localization issues Intermediary liability"
+    }
+   ]
+  },
+  {
+   "filing_uuid": "4c2699f5-77ce-4938-9f9e-df55f95355da",
+   "filing_type_display": "4th Quarter - Report",
+   "filing_year": 2023,
+   "filing_period": "fourth_quarter",
+   "dt_posted": "2024-01-22T17:02:11-05:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/4c2699f5-77ce-4938-9f9e-df55f95355da/print/",
+   "registrant": "META PLATFORMS, INC. AND VARIOUS SUBSIDIARIES",
+   "client": "META PLATFORMS, INC. AND VARIOUS SUBSIDIARIES",
+   "client_general_description": null,
+   "client_effective_date": "2009-05-08",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Homeland Security",
+     "description": "Discussions regarding cybersecurity, data security, encryption, platform integrity, election integrity, content policy, and terrorism; Issues related to voter suppression/interference, political ads and misinformation policies; H.R. 2670, National Defense Authorization Act"
+    },
+    {
+     "general_issue_code_display": "Media (information/publishing)",
+     "description": "Education regarding internet security policy and internet privacy issues, federal privacy legislation, and freedom of expression on the internet, including connectivity, spectrum and access issues, local media issues; S. 1094, Journalism Competition and Preservation Act"
+    },
+    {
+     "general_issue_code_display": "Taxation/Internal Revenue Code",
+     "description": "Issues related to Digital Services Taxes (DSTs); Discussions regarding corporate tax issues and international tax policy"
+    },
+    {
+     "general_issue_code_display": "Environment/Superfund",
+     "description": "Issues related to renewable energy policy"
+    },
+    {
+     "general_issue_code_display": "Trade (domestic/foreign)",
+     "description": "Discussions regarding free trade agreements; Data localization and cross-border trade flows; Trade promotion authority and digital trade; Commerce export regulations - emerging technology; EU/US data flow (Schrems II); China; Intermediary liability; US-India trade negotiations"
+    },
+    {
+     "general_issue_code_display": "Computer Industry",
+     "description": "Issues and discussions related to technology and the Internet including privacy, security, competition, research, trademark counterfeiting and copyright piracy issues; online advertising, content and platform transparency efforts; diversity and improving education in science, technology and engineering; protecting children, bullying prevention and online safety; youth safety and federal parental approval; human trafficking issues; data portability and interoperability; data breach; connectivity and network usage issues; platform integrity and cybersecurity; storage and access to electronic communications and encryption; manipulated media; continued conversations on Artificial Intelligence; Section 230 of the Communications Decency Act; S. 4258, Advertising Middlemen Endangering Rigorous Internet Competition Accountability Act; S. 1080, Cooper Davis Act; S. 486, Honest Ads Act; S. 1409, Kids Online Safety Act; S. 1418, Children and Teens Online Privacy Protection Act; S. 1732, Know Your App Act; S. 1199, Strengthening Transparency and Obligations to Protect Children Suffering from Abuse and Mistreatment Act of 2023 (STOP CSAM); S. 1207, EARN IT of 2023; Open App Markets Act; S. 1291, Protecting Kids on Social Media Act; S. 61, Combating Cartels on Social Media Act of 2023; S. 2691, AI Labeling Act of 2023; S. 1993, No Section 230 Immunity for AI Act; H.R. 6611, FISA Reform and Reauthorization Act of 2023; H.R. 6570, Protect Liberty and End Warrantless Surveillance Act; H.R. 6363, Further Continuing Appropriations and Other Extensions Act, 2024"
+    },
+    {
+     "general_issue_code_display": "Telecommunications",
+     "description": "Issues related to infrastructure and subsea cable systems"
+    },
+    {
+     "general_issue_code_display": "Civil Rights/Civil Liberties",
+     "description": "Issues related to hate speech; Update on civil rights issues related to advertising practices; Issues related to human rights; Issues related to gender disinformation"
+    },
+    {
+     "general_issue_code_display": "Law Enforcement/Crime/Criminal Justice",
+     "description": "Issues related to encryption; Issues related to EU/US data flow (Schrems II); India, Turkey, Bangladesh and other data localization issues Intermediary liability"
+    },
+    {
+     "general_issue_code_display": "Immigration",
+     "description": "Discussions regarding temporary high-tech worker visas and employment based permanent residency"
+    }
+   ]
+  }
+ ]
+}

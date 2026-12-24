@@ -1,0 +1,10 @@
+{
+ "cut_from": {
+  "address": "https://lda.gov/api/v1/filings/?registrant_name=nvidia+corporation&filing_year=2023&ordering=dt_posted&page_size=25",
+  "read_utc": "2026-12-24T06:36:57Z",
+  "bytes": 52,
+  "sha256": "0595424161ea863805d9b92c0e52d7aa1e3c46ec58cd8f0d6933759006a5fb74"
+ },
+ "count": 0,
+ "results": []
+}

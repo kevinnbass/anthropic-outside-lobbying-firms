@@ -1,0 +1,341 @@
+{
+ "cut_from": {
+  "address": "https://lda.gov/api/v1/filings/?registrant_name=microsoft+corporation&filing_year=2023&ordering=dt_posted&page_size=25",
+  "read_utc": "2026-12-24T06:36:10Z",
+  "bytes": 189942,
+  "sha256": "54799c633957acb87b5189bac09c96f1f35841f1b43259df4770a30a1374dd5b"
+ },
+ "count": 5,
+ "results": [
+  {
+   "filing_uuid": "e4cbe021-7069-4131-8957-860c400dc972",
+   "filing_type_display": "1st Quarter - Report",
+   "filing_year": 2023,
+   "filing_period": "first_quarter",
+   "dt_posted": "2023-04-20T16:41:28-04:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/e4cbe021-7069-4131-8957-860c400dc972/print/",
+   "registrant": "MICROSOFT CORPORATION",
+   "client": "MICROSOFT CORPORATION",
+   "client_general_description": null,
+   "client_effective_date": "2007-08-14",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Computer Industry",
+     "description": "Licensing, competition, trade, and government procurement. Health IT procurement; health reform and related IT issues. Private sector preparedness; cyber research and development. Standards and interoperability. Competitiveness and high-tech sector. Policy issues in cloud computing. Open government, government IT modernization, open data, and technology choice. Supply chain security efforts within US government. Cybersecurity policies, legislation, protecting critical infrastructure, and International Cybersecurity norms. Legislative proposals related to government surveillance and data collection, including issues of transparency and ECPA reform. Appropriations. Trade and trade agreements. Issues related to the EU US Privacy Shield agreement. Expanding access to K-12 computer science education. Issues related to the Privacy and Civil Liberty Review Board. Issues related to proposed changes to electronic communications transactional records (ECTRs). Issues related to Artificial Intelligence (AI), including Facial Recognition. Data breach legislation. Smart Spaces/Smart Infrastructure. Issues related to privacy; Federal privacy legislation. Issues related to children's privacy and safety. American Data Privacy and Protection Act (no bill number). Issues related to IT procurement, digital transformation, and modernization. Actions and guidance related to securing the information and communications technology and services supply chain. Algorithmic Accountability Act (no bill number). Open-Source Software Security. Unsubscribe Act (no bill number). National Community College Cybersecurity Challenge Act (no bill number). S. 931, H.R. 1695, Strengthening Agency Management and Oversight of Software Assets Act."
+    },
+    {
+     "general_issue_code_display": "Copyright/Patent/Trademark",
+     "description": "Software copyright and related policy issues. Software patents and related policy issues. Restoring the America Invents Act (no bill number). Patent Trial and Appeal Board Reform Act (no bill number). Pride in the Patent Ownership Act (no bill number). Unleashing American Innovators Act (no bill number). Copyright Office modernization. SHOP SAFE Act (no bill number). Strengthening Measures to Advance Rights Technologies (SMART) Copyright Act (no bill number). Patent Eligibility Restoration Act (no bill number)."
+    },
+    {
+     "general_issue_code_display": "Consumer Issues/Safety/Products",
+     "description": "Online Child Safety and video gaming issues. Eliminate Network Distribution of Child Exploitation Act (no bill number). Eliminating Abusive and Rampant Neglect of Interactive Technolgies (EARN IT) Act (no bill number). Intermediary liability. Kids Online Safety Act (no bill number). Children and Teens Online Privacy Protection 2.0 Reform Act (no bill number). Deceptive Experiences To Online Users Reduction Act (no bill number)."
+    },
+    {
+     "general_issue_code_display": "Education",
+     "description": "Public Law 114-95, Every Student Succeeds Act. Promoting excellence in technology, education, standards, and science. Promoting excellence in education through K-12 reforms. STEM for youth, and Youth Spark. Expanding access to K-12 computer science education. Cybersecurity skill and talent pipelines."
+    },
+    {
+     "general_issue_code_display": "Immigration",
+     "description": "High-skilled immigration reforms. Legislation on Dreamers."
+    },
+    {
+     "general_issue_code_display": "Science/Technology",
+     "description": "Innovation and competitiveness; science development; technical computing; basic research priorities. Science, Technology, Engineering, and Mathematics education (STEM) issues. United States Innovation and Competition Act (no bill number). United States Innovation and Competition Act/America Creating Opportunities for Manufacturing, Pre-Eminence in Technology, and Economic Strength (no bill number)."
+    },
+    {
+     "general_issue_code_display": "Taxation/Internal Revenue Code",
+     "description": "S. 866, the American Innovation and Jobs Act. Corporate tax, transfer pricing, treaty, foreign tax credit, mobile worker, international tax, and foreign tax issues. Administrations Fiscal Year 2023 and 2024 Revenue Proposals relating to corporate and international taxation."
+    },
+    {
+     "general_issue_code_display": "Telecommunications",
+     "description": "Unlicensed Spectrum. Mid band spectrum - 6 GHz. Broadband Adoption. Century Communications and Video Accessibility Act (no bill number). H.R. 1339, Precision Agriculture Satellite Connectivity Act. Funding for Next Generation 9-1-1. Regulatory framework for earth stations. H.R. 1338, Satellite and Telecommunications Streamlining Act. Funding for cybersecurity solutions for schools and libraries."
+    },
+    {
+     "general_issue_code_display": "Trade (domestic/foreign)",
+     "description": "Digital Trade Policies in Trade Agreements. U.S.-China Trade Relations."
+    },
+    {
+     "general_issue_code_display": "Environment/Superfund",
+     "description": "Climate change policies. Renewable, energy storage, and advanced clean energy policies. Grid reliability, resilience and digitization. Carbon pricing. Clean energy, carbon reduction & carbon removal R&D. Nature based carbon removal solutions & standards. Direct air capture & other net negative engineered carbon removal policies. U.S. Reentry in Paris Climate Agreement. U.S. Nationally Determined Contribution."
+    },
+    {
+     "general_issue_code_display": "Labor Issues/Antitrust/Workplace",
+     "description": "S. 2992, H.R. 3816, American Innovation and Choice Online Act. S. 2710, H.R. 5017, Open App Markets Act. Competition Policy and antitrust enforcement."
+    },
+    {
+     "general_issue_code_display": "Defense",
+     "description": "National Defense Authorization Act. Defense Appropriations. Quantum Computing. National Defense Authorization Act for Fiscal Year (no bill number). Department of Defense Appropriations Act (no bill number)."
+    },
+    {
+     "general_issue_code_display": "Transportation",
+     "description": "Cascadia High Speed Rail Funding opportunities."
+    }
+   ]
+  },
+  {
+   "filing_uuid": "23e0a7ab-4c5c-4aed-b43a-df1c4202eb94",
+   "filing_type_display": "1st Quarter - Amendment",
+   "filing_year": 2023,
+   "filing_period": "first_quarter",
+   "dt_posted": "2023-04-20T17:05:50-04:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/23e0a7ab-4c5c-4aed-b43a-df1c4202eb94/print/",
+   "registrant": "MICROSOFT CORPORATION",
+   "client": "MICROSOFT CORPORATION",
+   "client_general_description": null,
+   "client_effective_date": "2007-08-14",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Taxation/Internal Revenue Code",
+     "description": "S. 866, the American Innovation and Jobs Act. Corporate tax, transfer pricing, treaty, foreign tax credit, mobile worker, international tax, and foreign tax issues. Administrations Fiscal Year 2023 and 2024 Revenue Proposals relating to corporate and international taxation."
+    },
+    {
+     "general_issue_code_display": "Computer Industry",
+     "description": "Licensing, competition, trade, and government procurement. Health IT procurement; health reform and related IT issues. Private sector preparedness; cyber research and development. Standards and interoperability. Competitiveness and high-tech sector. Policy issues in cloud computing. Open government, government IT modernization, open data, and technology choice. Supply chain security efforts within US government. Cybersecurity policies, legislation, protecting critical infrastructure, and International Cybersecurity norms. Legislative proposals related to government surveillance and data collection, including issues of transparency and ECPA reform. Appropriations. Trade and trade agreements. Issues related to the EU US Privacy Shield agreement. Expanding access to K-12 computer science education. Issues related to the Privacy and Civil Liberty Review Board. Issues related to proposed changes to electronic communications transactional records (ECTRs). Issues related to Artificial Intelligence (AI), including Facial Recognition. Data breach legislation. Smart Spaces/Smart Infrastructure. Issues related to privacy; Federal privacy legislation. Issues related to children's privacy and safety. American Data Privacy and Protection Act (no bill number). Issues related to IT procurement, digital transformation, and modernization. Actions and guidance related to securing the information and communications technology and services supply chain. Algorithmic Accountability Act (no bill number). Open-Source Software Security. Unsubscribe Act (no bill number). National Community College Cybersecurity Challenge Act (no bill number). S. 931, H.R. 1695, Strengthening Agency Management and Oversight of Software Assets Act."
+    },
+    {
+     "general_issue_code_display": "Copyright/Patent/Trademark",
+     "description": "Software copyright and related policy issues. Software patents and related policy issues. Restoring the America Invents Act (no bill number). Patent Trial and Appeal Board Reform Act (no bill number). Pride in the Patent Ownership Act (no bill number). Unleashing American Innovators Act (no bill number). Copyright Office modernization. SHOP SAFE Act (no bill number). Strengthening Measures to Advance Rights Technologies (SMART) Copyright Act (no bill number). Patent Eligibility Restoration Act (no bill number)."
+    },
+    {
+     "general_issue_code_display": "Consumer Issues/Safety/Products",
+     "description": "Online Child Safety and video gaming issues. Eliminate Network Distribution of Child Exploitation Act (no bill number). Eliminating Abusive and Rampant Neglect of Interactive Technolgies (EARN IT) Act (no bill number). Intermediary liability. Kids Online Safety Act (no bill number). Children and Teens Online Privacy Protection 2.0 Reform Act (no bill number). Deceptive Experiences To Online Users Reduction Act (no bill number)."
+    },
+    {
+     "general_issue_code_display": "Education",
+     "description": "Public Law 114-95, Every Student Succeeds Act. Promoting excellence in technology, education, standards, and science. Promoting excellence in education through K-12 reforms. STEM for youth, and Youth Spark. Expanding access to K-12 computer science education. Cybersecurity skill and talent pipelines."
+    },
+    {
+     "general_issue_code_display": "Immigration",
+     "description": "High-skilled immigration reforms. Legislation on Dreamers."
+    },
+    {
+     "general_issue_code_display": "Science/Technology",
+     "description": "Innovation and competitiveness; science development; technical computing; basic research priorities. Science, Technology, Engineering, and Mathematics education (STEM) issues. United States Innovation and Competition Act (no bill number). United States Innovation and Competition Act/America Creating Opportunities for Manufacturing, Pre-Eminence in Technology, and Economic Strength (no bill number)."
+    },
+    {
+     "general_issue_code_display": "Telecommunications",
+     "description": "Unlicensed Spectrum. Mid band spectrum - 6 GHz. Broadband Adoption. Century Communications and Video Accessibility Act (no bill number). H.R. 1339, Precision Agriculture Satellite Connectivity Act. Funding for Next Generation 9-1-1. Regulatory framework for earth stations. H.R. 1338, Satellite and Telecommunications Streamlining Act. Funding for cybersecurity solutions for schools and libraries."
+    },
+    {
+     "general_issue_code_display": "Trade (domestic/foreign)",
+     "description": "Digital Trade Policies in Trade Agreements. U.S.-China Trade Relations."
+    },
+    {
+     "general_issue_code_display": "Environment/Superfund",
+     "description": "Climate change policies. Renewable, energy storage, and advanced clean energy policies. Grid reliability, resilience and digitization. Carbon pricing. Clean energy, carbon reduction & carbon removal R&D. Nature based carbon removal solutions & standards. Direct air capture & other net negative engineered carbon removal policies. U.S. Reentry in Paris Climate Agreement. U.S. Nationally Determined Contribution."
+    },
+    {
+     "general_issue_code_display": "Labor Issues/Antitrust/Workplace",
+     "description": "S. 2992, H.R. 3816, American Innovation and Choice Online Act. S. 2710, H.R. 5017, Open App Markets Act. Competition Policy and antitrust enforcement."
+    },
+    {
+     "general_issue_code_display": "Defense",
+     "description": "National Defense Authorization Act. Defense Appropriations. Quantum Computing. National Defense Authorization Act for Fiscal Year (no bill number). Department of Defense Appropriations Act (no bill number)."
+    },
+    {
+     "general_issue_code_display": "Transportation",
+     "description": "Cascadia High Speed Rail Funding opportunities."
+    }
+   ]
+  },
+  {
+   "filing_uuid": "88b38027-a0a6-4d4a-bdff-43980ad8de85",
+   "filing_type_display": "2nd Quarter - Report",
+   "filing_year": 2023,
+   "filing_period": "second_quarter",
+   "dt_posted": "2023-07-20T19:18:00-04:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/88b38027-a0a6-4d4a-bdff-43980ad8de85/print/",
+   "registrant": "MICROSOFT CORPORATION",
+   "client": "MICROSOFT CORPORATION",
+   "client_general_description": null,
+   "client_effective_date": "2007-08-14",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Consumer Issues/Safety/Products",
+     "description": "Online Child Safety and video gaming issues. Eliminate Network Distribution of Child Exploitation Act (no bill number). H.R. 2732, S. 1207, Eliminating Abusive and Rampant Neglect of Interactive Technolgies (EARN IT) Act. Intermediary liability. S. 1409, Kids Online Safety Act. S. 1418, Children and Teens Online Privacy Protection 2.0 Reform Act. Deceptive Experiences To Online Users Reduction Act (no bill number)."
+    },
+    {
+     "general_issue_code_display": "Computer Industry",
+     "description": "Licensing, competition, trade, and government procurement. Health IT procurement; health reform and related IT issues. Private sector preparedness; cyber research and development. Standards and interoperability. Competitiveness and high-tech sector. Policy issues in cloud computing. Open government, government IT modernization, open data, and technology choice. Supply chain security efforts within US government. Cybersecurity policies, legislation, protecting critical infrastructure, and International Cybersecurity norms. Legislative proposals related to government surveillance and data collection, including issues of transparency and ECPA reform. H.R. 3089, NDO Fairness Act. Appropriations. Trade and trade agreements. Issues related to the EU US Privacy Shield agreement. Expanding access to K-12 computer science education. Issues related to the Privacy and Civil Liberty Review Board. Issues related to proposed changes to electronic communications transactional records (ECTRs). Issues related to Artificial Intelligence (AI), including Facial Recognition. Data breach legislation. Smart Spaces/Smart Infrastructure. Issues related to privacy; Federal privacy legislation. Issues related to children's privacy and safety. American Data Privacy and Protection Act (no bill number). Issues related to IT procurement, digital transformation, and modernization. Actions and guidance related to securing the information and communications technology and services supply chain. Algorithmic Accountability Act (no bill number). Open-Source Software Security. Unsubscribe Act (no bill number). National Community College Cybersecurity Challenge Act (no bill number). S. 931, H.R. 1695, Strengthening Agency Management and Oversight of Software Assets Act."
+    },
+    {
+     "general_issue_code_display": "Copyright/Patent/Trademark",
+     "description": "Software copyright and related policy issues. Software patents and related policy issues. Restoring the America Invents Act (no bill number). S. 2220, Promoting and Respecting Economically Vital American Innovation Leadership (PREVAIL) Act. Pride in the Patent Ownership Act (no bill number). Unleashing American Innovators Act (no bill number). Copyright Office modernization. SHOP SAFE Act (no bill number). Strengthening Measures to Advance Rights Technologies (SMART) Copyright Act (no bill number). S. 2140, Patent Eligibility Restoration Act of 2023."
+    },
+    {
+     "general_issue_code_display": "Education",
+     "description": "Public Law 114-95, Every Student Succeeds Act. Promoting excellence in technology, education, standards, and science. Promoting excellence in education through K-12 reforms. STEM for youth, and Youth Spark. Expanding access to K-12 computer science education. Cybersecurity skill and talent pipelines."
+    },
+    {
+     "general_issue_code_display": "Immigration",
+     "description": "High-skilled immigration reforms. Legislation on Dreamers."
+    },
+    {
+     "general_issue_code_display": "Science/Technology",
+     "description": "Innovation and competitiveness; science development; technical computing; basic research priorities. Science, Technology, Engineering, and Mathematics education (STEM) issues. United States Innovation and Competition Act (no bill number). United States Innovation and Competition Act/America Creating Opportunities for Manufacturing, Pre-Eminence in Technology, and Economic Strength (no bill number)."
+    },
+    {
+     "general_issue_code_display": "Taxation/Internal Revenue Code",
+     "description": "S. 866, the American Innovation and Jobs Act. Corporate tax, transfer pricing, treaty, foreign tax credit, mobile worker, international tax, and foreign tax issues. Administrations Fiscal Year 2023 and 2024 Revenue Proposals relating to corporate and international taxation."
+    },
+    {
+     "general_issue_code_display": "Telecommunications",
+     "description": "Unlicensed Spectrum. Mid band spectrum - 6 GHz. Broadband Adoption. Telecommunications and video accessibility policy issues. H.R. 1339, Precision Agriculture Satellite Connectivity Act. Funding for Next Generation 9-1-1. Regulatory framework for earth stations. H.R. 1338, Satellite and Telecommunications Streamlining Act. Funding for cybersecurity solutions for schools and libraries. Robocalling. H.R. 3565, Spectrum Auction Reauthorization of 2023. Funding for the American Connectivity Program."
+    },
+    {
+     "general_issue_code_display": "Trade (domestic/foreign)",
+     "description": "Digital Trade Policies in Trade Agreements. U.S.-China Trade Relations."
+    },
+    {
+     "general_issue_code_display": "Environment/Superfund",
+     "description": "Climate change policies. Renewable, energy storage, and advanced clean energy policies. Grid reliability, resilience and digitization. Carbon pricing. Clean energy, carbon reduction & carbon removal R&D. Nature based carbon removal solutions & standards. Direct air capture & other net negative engineered carbon removal policies. U.S. Reentry in Paris Climate Agreement. U.S. Nationally Determined Contribution."
+    },
+    {
+     "general_issue_code_display": "Labor Issues/Antitrust/Workplace",
+     "description": "S. 2033, American Innovation and Choice Online Act. Open App Markets Act (no bill number). Competition Policy and antitrust enforcement."
+    },
+    {
+     "general_issue_code_display": "Defense",
+     "description": "H.R. 2670, S. 2226, National Defense Authorization Act of 2024. H.R. 3932, S. 2103 Intelligence Authorization Act for Fiscal Year 2024. Defense Appropriations. Quantum Computing. H.R 4365, Department of Defense Appropriations Act. Cybersecurity: Focused on procurement and adoption of zero trust at DoD. Space: Focused on adoption of commercial space capabilities. Artificial Intelligence: Focused on DoD policy and adoption of AI. Mixed Reality: Focused on DoD procurement of the Integrated Visual Augmentation System."
+    },
+    {
+     "general_issue_code_display": "Transportation",
+     "description": "Cascadia High Speed Rail Funding opportunities."
+    }
+   ]
+  },
+  {
+   "filing_uuid": "d086e1bd-f619-4bfd-94fb-a357f390ecb8",
+   "filing_type_display": "3rd Quarter - Report",
+   "filing_year": 2023,
+   "filing_period": "third_quarter",
+   "dt_posted": "2023-10-19T11:22:51-04:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/d086e1bd-f619-4bfd-94fb-a357f390ecb8/print/",
+   "registrant": "MICROSOFT CORPORATION",
+   "client": "MICROSOFT CORPORATION",
+   "client_general_description": null,
+   "client_effective_date": "2007-08-14",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Science/Technology",
+     "description": "Innovation and competitiveness; science development; technical computing; basic research priorities. Science, Technology, Engineering, and Mathematics education (STEM) issues."
+    },
+    {
+     "general_issue_code_display": "Consumer Issues/Safety/Products",
+     "description": "Online Child Safety and video gaming issues. H.R. 2732, S. 1207, Eliminating Abusive and Rampant Neglect of Interactive Technolgies (EARN IT) Act. Intermediary liability. S. 1409, Kids Online Safety Act. S. 1418, Children and Teens Online Privacy Protection 2.0 Reform Act. S. 2708, Deceptive Experiences To Online Users Reduction Act."
+    },
+    {
+     "general_issue_code_display": "Education",
+     "description": "Public Law 114-95, Every Student Succeeds Act. Promoting excellence in technology, education, standards, and science. Promoting excellence in education through K-12 reforms. STEM for youth, and Youth Spark. Expanding access to K-12 computer science education. Cybersecurity skill and talent pipelines."
+    },
+    {
+     "general_issue_code_display": "Immigration",
+     "description": "High-skilled immigration reforms. Legislation on Dreamers."
+    },
+    {
+     "general_issue_code_display": "Computer Industry",
+     "description": "Licensing, competition, trade, and government procurement. Health IT procurement; health reform and related IT issues. Private sector preparedness; cyber research and development. Standards and interoperability. Competitiveness and high-tech sector. Policy issues in cloud computing. Open government, government IT modernization, open data, and technology choice. Supply chain security efforts within US government. Cybersecurity policies, legislation, protecting critical infrastructure, and International Cybersecurity norms. Legislative proposals related to government surveillance and data collection, including issues of transparency, FISA Section 702 reforms and ECPA reform. H.R. 3089, NDO Fairness Act. Appropriations. Trade and trade agreements. Issues related to the EU US Privacy Shield agreement. Expanding access to K-12 computer science education. Issues related to the Privacy and Civil Liberty Review Board. Issues related to proposed changes to electronic communications transactional records (ECTRs). Issues related to Artificial Intelligence (AI), including Facial Recognition. Data breach legislation. Smart Spaces/Smart Infrastructure. Issues related to privacy; Federal privacy legislation. Issues related to children's privacy and safety. American Data Privacy and Protection Act (no bill number). Issues related to IT procurement, digital transformation, and modernization. Actions and guidance related to securing the information and communications technology and services supply chain. H.R. 5628, Algorithmic Accountability Act. Open-Source Software Security. Unsubscribe Act (no bill number). National Community College Cybersecurity Challenge Act (no bill number). S. 931, H.R. 1695, Strengthening Agency Management and Oversight of Software Assets Act."
+    },
+    {
+     "general_issue_code_display": "Copyright/Patent/Trademark",
+     "description": "Software copyright and related policy issues. Software patents and related policy issues. S. 2220, Promoting and Respecting Economically Vital American Innovation Leadership (PREVAIL) Act. S. 2934,SHOP SAFE Act. S. 2140, Patent Eligibility Restoration Act of 2023."
+    },
+    {
+     "general_issue_code_display": "Taxation/Internal Revenue Code",
+     "description": "S. 866, the American Innovation and Jobs Act. H.R. 2673, American Innovation and R&D Competitiveness Act of 2023. H.R. 3938, The Build It In America Act. United States-Taiwan Expedited Double-Tax Relief Act\". (No bill number). Corporate tax, transfer pricing, treaty, foreign tax credit, mobile worker, international tax, and foreign tax issues. Administrations Fiscal Year 2023 and 2024 Revenue Proposals relating to corporate and international taxation."
+    },
+    {
+     "general_issue_code_display": "Telecommunications",
+     "description": "Unlicensed Spectrum. Mid band spectrum - 6 GHz. Broadband Adoption. H.R. 1339, Precision Agriculture Satellite Connectivity Act. Funding for Next Generation 9-1-1. Regulatory framework for earth stations. H.R. 1338, Satellite and Telecommunications Streamlining Act. Funding for cybersecurity solutions for schools and libraries. Robocalling. H.R. 3565, Spectrum Auction Reauthorization of 2023. Funding for the American Connectivity Program. S. 2492, H.R. 4858, Communications, Video, and Technology Accessibility Act (CVTAA). Website accessibility."
+    },
+    {
+     "general_issue_code_display": "Trade (domestic/foreign)",
+     "description": "Digital Trade Policies in Trade Agreements. U.S.-China Trade Relations."
+    },
+    {
+     "general_issue_code_display": "Environment/Superfund",
+     "description": "Climate change policies. Renewable, energy storage, and advanced clean energy policies. Grid reliability, resilience and digitization. Carbon pricing. Clean energy, carbon reduction & carbon removal R&D. Nature based carbon removal solutions & standards. Direct air capture & other net negative engineered carbon removal policies. U.S. Reentry in Paris Climate Agreement. U.S. Nationally Determined Contribution."
+    },
+    {
+     "general_issue_code_display": "Labor Issues/Antitrust/Workplace",
+     "description": "Open App Markets Act (no bill number). Competition Policy and antitrust enforcement."
+    },
+    {
+     "general_issue_code_display": "Defense",
+     "description": "H.R. 2670, S. 2226, National Defense Authorization Act of 2024. H.R. 3932, S. 2103 Intelligence Authorization Act for Fiscal Year 2024. Defense Appropriations. Quantum Computing. H.R 4365, Department of Defense Appropriations Act. Cybersecurity: Focused on procurement and adoption of zero trust at DoD. Space: Focused on adoption of commercial space capabilities. Artificial Intelligence: Focused on DoD policy and adoption of AI. Mixed Reality: Focused on DoD procurement of the Integrated Visual Augmentation System."
+    },
+    {
+     "general_issue_code_display": "Transportation",
+     "description": "Cascadia High Speed Rail Funding opportunities."
+    }
+   ]
+  },
+  {
+   "filing_uuid": "2e9b1efb-dd3b-45b3-920b-47c138c1992f",
+   "filing_type_display": "4th Quarter - Report",
+   "filing_year": 2023,
+   "filing_period": "fourth_quarter",
+   "dt_posted": "2024-01-22T16:17:23-05:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/2e9b1efb-dd3b-45b3-920b-47c138c1992f/print/",
+   "registrant": "MICROSOFT CORPORATION",
+   "client": "MICROSOFT CORPORATION",
+   "client_general_description": null,
+   "client_effective_date": "2007-08-14",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Immigration",
+     "description": "High-skilled immigration reforms. Legislation on Dreamers."
+    },
+    {
+     "general_issue_code_display": "Science/Technology",
+     "description": "Innovation and competitiveness; science development; technical computing; basic research priorities. Science, Technology, Engineering, and Mathematics education (STEM) issues."
+    },
+    {
+     "general_issue_code_display": "Computer Industry",
+     "description": "Licensing, competition, trade, and government procurement. Health IT procurement; health reform and related IT issues. Private sector preparedness; cyber research and development. Standards and interoperability. Competitiveness and high-tech sector. Policy issues in cloud computing. Open government, government IT modernization, open data, and technology choice. Supply chain security efforts within US government. Cybersecurity policies, legislation, protecting critical infrastructure, and International Cybersecurity norms. Legislative proposals related to government surveillance and data collection, including issues of transparency, FISA Section 702 reforms and ECPA reform. H.R. 3089, NDO Fairness Act. Appropriations. Trade and trade agreements. Issues related to the EU US Privacy Shield agreement. Expanding access to K-12 computer science education. Issues related to the Privacy and Civil Liberty Review Board. Issues related to proposed changes to electronic communications transactional records (ECTRs). Issues related to Artificial Intelligence (AI), including Facial Recognition. Data breach legislation. Smart Spaces/Smart Infrastructure. Issues related to privacy; Federal privacy legislation. Issues related to children's privacy and safety. American Data Privacy and Protection Act (no bill number). Issues related to IT procurement, digital transformation, and modernization. Actions and guidance related to securing the information and communications technology and services supply chain. H.R. 5628, Algorithmic Accountability Act. Open-Source Software Security. Unsubscribe Act (no bill number). National Community College Cybersecurity Challenge Act (no bill number). S. 931, H.R. 1695, Strengthening Agency Management and Oversight of Software Assets Act. S. 2871, H.R. 4891, Multi-Cloud Innovation and Advancement Act of 2023. S. 2714, CREATE AI Act. H.R. 4223, National AI Commission Act. S. 1596, REAL Political Ads Act. S. 3312, AI Research Innovation and Accountability Act. S. 3205, AI Risk Managment Act. Funding for the US AI Safety Institute."
+    },
+    {
+     "general_issue_code_display": "Copyright/Patent/Trademark",
+     "description": "Software copyright and related policy issues. Software patents and related policy issues. S. 2220, Promoting and Respecting Economically Vital American Innovation Leadership (PREVAIL) Act. S. 2934,SHOP SAFE Act. S. 2140, Patent Eligibility Restoration Act of 2023."
+    },
+    {
+     "general_issue_code_display": "Consumer Issues/Safety/Products",
+     "description": "Online Child Safety and video gaming issues. H.R. 2732, S. 1207, Eliminating Abusive and Rampant Neglect of Interactive Technolgies (EARN IT) Act. Intermediary liability. S. 1409, Kids Online Safety Act. S. 1418, Children and Teens Online Privacy Protection 2.0 Reform Act. S. 2708, Deceptive Experiences To Online Users Reduction Act."
+    },
+    {
+     "general_issue_code_display": "Education",
+     "description": "Public Law 114-95, Every Student Succeeds Act. Promoting excellence in technology, education, standards, and science. Promoting excellence in education through K-12 reforms. STEM for youth, and Youth Spark. Expanding access to K-12 computer science education. Cybersecurity skill and talent pipelines."
+    },
+    {
+     "general_issue_code_display": "Taxation/Internal Revenue Code",
+     "description": "S. 866, the American Innovation and Jobs Act. H.R. 2673, American Innovation and R&D Competitiveness Act of 2023. H.R. 3938, The Build It In America Act. H.R. 5988, S. 3084, United States-Taiwan Expedited Double-Tax Relief Act. Notices 2023-55 and 2023-80 relating to the U.S. Foreign Tax Credit. Corporate tax, transfer pricing, treaty, foreign tax credit, mobile worker, international tax, and foreign tax issues. Administrations Fiscal Year 2023 and 2024 Revenue Proposals relating to corporate and international taxation."
+    },
+    {
+     "general_issue_code_display": "Telecommunications",
+     "description": "Unlicensed Spectrum. Mid band spectrum - 6 GHz. Broadband Adoption. H.R. 1339, Precision Agriculture Satellite Connectivity Act. Funding for Next Generation 9-1-1. Regulatory framework for earth stations. H.R. 1338, Satellite and Telecommunications Streamlining Act. Funding for cybersecurity solutions for schools and libraries. Robocalling. H.R. 3565, Spectrum Auction Reauthorization of 2023. Funding for the American Connectivity Program. S. 2492, H.R. 4858, Communications, Video, and Technology Accessibility Act (CVTAA). Website accessibility. Telecom Network Security."
+    },
+    {
+     "general_issue_code_display": "Trade (domestic/foreign)",
+     "description": "Digital Trade Policies in Trade Agreements. U.S.-China Trade Relations."
+    },
+    {
+     "general_issue_code_display": "Environment/Superfund",
+     "description": "Climate change policies. Renewable, energy storage, and advanced clean energy policies. Grid reliability, resilience and digitization. Carbon pricing. Clean energy, carbon reduction & carbon removal R&D. Nature based carbon removal solutions & standards. Direct air capture & other net negative engineered carbon removal policies. U.S. Reentry in Paris Climate Agreement. U.S. Nationally Determined Contribution."
+    },
+    {
+     "general_issue_code_display": "Labor Issues/Antitrust/Workplace",
+     "description": "Open App Markets Act (no bill number). Competition Policy and antitrust enforcement."
+    },
+    {
+     "general_issue_code_display": "Defense",
+     "description": "H.R. 2670, S. 2226, National Defense Authorization Act of 2024. H.R. 3932, S. 2103 Intelligence Authorization Act for Fiscal Year 2024. Defense Appropriations. Quantum Computing. H.R 4365, Department of Defense Appropriations Act. Cybersecurity: Focused on procurement and adoption of zero trust at DoD. Space: Focused on adoption of commercial space capabilities. Artificial Intelligence: Focused on DoD policy and adoption of AI. Mixed Reality: Focused on DoD procurement of the Integrated Visual Augmentation System."
+    },
+    {
+     "general_issue_code_display": "Transportation",
+     "description": "Cascadia High Speed Rail Funding opportunities."
+    }
+   ]
+  }
+ ]
+}

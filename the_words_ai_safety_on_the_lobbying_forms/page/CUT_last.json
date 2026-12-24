@@ -1,0 +1,56 @@
+{
+ "sha256": "d2ba4097bda33481f096892106951a5d598e34181b84ac539d69095dfe7c9fbe",
+ "document": "Anthropic's own lobbying report for October to December 2025, filed January 20, 2026",
+ "box": [
+  72,
+  1144,
+  2275,
+  1594
+ ],
+ "words": "Issues relating to: the National Institute of Standards and Technology, the National Artificial Intelligence Research Resource, Artificial Intelligence Safety and Governance, and Artificial Intelligence Infrastructure and Resources",
+ "marked_words": "Artificial Intelligence Safety",
+ "marks": [
+  [
+   394,
+   242,
+   1504,
+   328
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2195,
+   90
+  ],
+  [
+   0,
+   120,
+   2203,
+   210
+  ],
+  [
+   0,
+   240,
+   2186,
+   330
+  ],
+  [
+   0,
+   360,
+   2128,
+   450
+  ]
+ ],
+ "row_words": [
+  "Issues relating to: the National Institute of Standards and",
+  "Technology, the National Artificial Intelligence Research",
+  "Resource, Artificial Intelligence Safety and Governance,",
+  "and Artificial Intelligence Infrastructure and Resources"
+ ],
+ "address": "https://lda.gov/filings/public/filing/f1f12efe-e53f-4396-886b-2fb674e4e22e/print/",
+ "page_sha256": "c8dc1023f4cbf3fa2de7563e2fc5c3afe1ca3431cb2d9e3e953031eeb9994cbd",
+ "seen": "2026-12-24T06:36:34Z",
+ "how": "whole lines of box 16 of the report, in a narrow window, from the first dot inside the form's frame, nothing set anew"
+}

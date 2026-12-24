@@ -1,0 +1,113 @@
+{
+ "cut_from": {
+  "address": "https://lda.gov/api/v1/filings/?registrant_name=nvidia+corporation&filing_year=2026&ordering=dt_posted&page_size=25",
+  "read_utc": "2026-12-24T06:37:16Z",
+  "bytes": 42082,
+  "sha256": "7a4e4053dde3d672809bf45e3a48a165d0e87833e0b4c73ad94c2f50ceda0a1f"
+ },
+ "count": 3,
+ "results": [
+  {
+   "filing_uuid": "e3bcdce8-77ad-4bfc-8d23-d52f9603efb3",
+   "filing_type_display": "1st Quarter - Report",
+   "filing_year": 2026,
+   "filing_period": "first_quarter",
+   "dt_posted": "2026-04-20T13:31:30-04:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/e3bcdce8-77ad-4bfc-8d23-d52f9603efb3/print/",
+   "registrant": "NVIDIA CORPORATION",
+   "client": "NVIDIA CORPORATION",
+   "client_general_description": "Full stack computing infrastructure company with data center scale offerings",
+   "client_effective_date": "2025-03-31",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Trade (domestic/foreign)",
+     "description": "Issues related to semiconductor trade policy and artificial intelligence including H.R.3447/S.1705 the Chip Security Act, H.R. 6875, the AI OVERWATCH Act, and H.R. 2683/S. 3519, the Remote Access Security Act, and issues related to the FY27 National Defense Authorization Act. Export controls, including implementation of P.L. 115-232 Export Control Reform Act (integrated circuits (ICs) specific provisions); amendments to Export Administration Regulations (EAR)."
+    },
+    {
+     "general_issue_code_display": "Energy/Nuclear",
+     "description": "Issues related to artificial intelligence, quantum computing, and energy(no specific legislation introduced or pending in 2026 Q1)"
+    },
+    {
+     "general_issue_code_display": "Labor Issues/Antitrust/Workplace",
+     "description": "Issues related to artificial intelligence, competition policy, workforce development, and research development (R&D) (no specific legislation introduced or pending in 2026 Q1)"
+    },
+    {
+     "general_issue_code_display": "Computer Industry",
+     "description": "Issues related to semiconductor design & fabrication, and artificial intelligence (no specific legislation introduced or pending in 2026 Q1)"
+    },
+    {
+     "general_issue_code_display": "Defense",
+     "description": "Issues related to semiconductor design & fabrication, and artificial intelligence (no specific legislation introduced or pending in 2026 Q1)"
+    }
+   ]
+  },
+  {
+   "filing_uuid": "4caec807-4163-44a7-9fbb-2001daedab24",
+   "filing_type_display": "2nd Quarter - Report",
+   "filing_year": 2026,
+   "filing_period": "second_quarter",
+   "dt_posted": "2026-07-18T11:27:59-04:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/4caec807-4163-44a7-9fbb-2001daedab24/print/",
+   "registrant": "NVIDIA CORPORATION",
+   "client": "NVIDIA CORPORATION",
+   "client_general_description": "Full stack computing infrastructure company with data center scale offerings",
+   "client_effective_date": "2025-03-31",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Computer Industry",
+     "description": "Issues related to semiconductor design & fabrication and artificial intelligence (no specific legislation introduced or pending in 2026 Q2)"
+    },
+    {
+     "general_issue_code_display": "Defense",
+     "description": "Issues related to semiconductor design & fabrication, and artificial intelligence (no specific legislation introduced or pending in 2026 Q2)"
+    },
+    {
+     "general_issue_code_display": "Trade (domestic/foreign)",
+     "description": "Issues: Issues related to semiconductor trade policy and artificial intelligence including H.R.3447/S.1705 the Chip Security Act, H.R. 6875, the AI OVERWATCH Act, and H.R. 2683/S. 3519, the Remote Access Security Act, and issues related to the FY27 National Defense Authorization Act. Export controls, including implementation of P.L. 115-232 Export Control Reform Act (integrated circuits (ICs) specific provisions); amendments to Export Administration Regulations (EAR)."
+    },
+    {
+     "general_issue_code_display": "Energy/Nuclear",
+     "description": "Issues related to artificial intelligence, quantum computing, and energy (no specific legislation introduced or pending in 2026 Q2)"
+    },
+    {
+     "general_issue_code_display": "Labor Issues/Antitrust/Workplace",
+     "description": "Issues related to artificial intelligence, competition policy, workforce development, and research development (R&D) (no specific legislation introduced or pending in 2026 Q2)"
+    }
+   ]
+  },
+  {
+   "filing_uuid": "017c32c9-d63b-43f1-bf16-8e1e70da4b7d",
+   "filing_type_display": "3rd Quarter - Report",
+   "filing_year": 2026,
+   "filing_period": "third_quarter",
+   "dt_posted": "2026-10-20T10:02:55-04:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/017c32c9-d63b-43f1-bf16-8e1e70da4b7d/print/",
+   "registrant": "NVIDIA CORPORATION",
+   "client": "NVIDIA CORPORATION",
+   "client_general_description": "Full stack computing infrastructure company with data center scale offerings",
+   "client_effective_date": "2025-03-31",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Trade (domestic/foreign)",
+     "description": "Issues related to semiconductor trade policy and artificial intelligence including H.R.3447/S.1705 the Chip Security Act, H.R. 6875/S.4456, the AI OVERWATCH Act, and H.R. 2683/S. 3519, the Remote Access Security Act, and issues related to H.R. 8800/ S.4784, the FY27 National Defense Authorization Act. Export controls, including implementation of P.L. 115-232 Export Control Reform Act (integrated circuits (ICs) specific provisions); amendments to Export Administration Regulations (EAR)."
+    },
+    {
+     "general_issue_code_display": "Energy/Nuclear",
+     "description": "Issues related to artificial intelligence, quantum computing, and energy (no specific legislation introduced or pending in 2026 Q3)"
+    },
+    {
+     "general_issue_code_display": "Labor Issues/Antitrust/Workplace",
+     "description": "Issues related to artificial intelligence, competition policy, workforce development, and research development (R&D) (no specific legislation introduced or pending in 2026 Q3)"
+    },
+    {
+     "general_issue_code_display": "Computer Industry",
+     "description": "Issues related to semiconductor design & fabrication, advanced manufacturing, and artificial intelligence, including responsible AI design, simulation, testing, and deployment (no specific legislation introduced or pending in 2026 Q3)."
+    },
+    {
+     "general_issue_code_display": "Defense",
+     "description": "Issues related to semiconductor design & fabrication and artificial intelligence, including 6G and networks (no specific legislation introduced or pending in 2026 Q3)"
+    }
+   ]
+  }
+ ]
+}

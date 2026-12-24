@@ -1,0 +1,66 @@
+{
+ "card": {
+  "title": [
+   "“AI safety” went out.",
+   "“National security” came in."
+  ],
+  "under": "",
+  "foot_size": 66,
+  "foot": [
+   "Anthropic's own quarterly reports to Congress, all 11 of them, lda.gov. This year",
+   "“safety” stands there only in the names of bills on children online."
+  ]
+ },
+ "picture": {
+  "kind": "quarters",
+  "table": "own_reports",
+  "tables": [
+   "own_reports"
+  ],
+  "last": "2026 Q3",
+  "prints": [
+   {
+    "cut": "CUT_y2024",
+    "who": "Its form for October to December 2024:"
+   },
+   {
+    "cut": "CUT_y2026",
+    "who": "Its form for July to September 2026:"
+   }
+  ],
+  "high": 3320,
+  "title_size": 206,
+  "years": [
+   2024,
+   2026
+  ],
+  "beside": false,
+  "said_years": [
+   "2024, Biden",
+   "2025, Trump",
+   "2026, Trump"
+  ],
+  "key": [
+   "the words are on that quarter's form",
+   "they aren't"
+  ],
+  "rows": [
+   {
+    "name": [
+     "\"AI safety\""
+    ],
+    "company": "Anthropic",
+    "by": "has_the_words",
+    "tone": "company"
+   },
+   {
+    "name": [
+     "\"National security\""
+    ],
+    "company": "Anthropic",
+    "by": "national_security",
+    "tone": "ink"
+   }
+  ]
+ }
+}

@@ -1,0 +1,74 @@
+{
+ "card": {
+  "title": [
+   "“AI safety” is gone from",
+   "Anthropic's lobbying form."
+  ],
+  "under": "",
+  "foot_size": 66,
+  "foot": [
+   "The companies' own quarterly reports to Congress, lda.gov, to September 2026.",
+   "Microsoft, Meta and Nvidia don't have the words this year, either."
+  ]
+ },
+ "picture": {
+  "kind": "quarters",
+  "table": "own_reports",
+  "tables": [
+   "own_reports"
+  ],
+  "last": "2026 Q3",
+  "prints": [
+   {
+    "cut": "CUT_last",
+    "who": "Anthropic's form for October to December 2025:"
+   }
+  ],
+  "high": 3060,
+  "title_size": 212,
+  "years": [
+   2024,
+   2026
+  ],
+  "beside": true,
+  "key": [
+   "the words are on that quarter's form",
+   "they aren't"
+  ],
+  "rows": [
+   {
+    "name": [
+     "Google"
+    ],
+    "company": "Google",
+    "by": "has_the_words",
+    "tone": "other"
+   },
+   {
+    "name": [
+     "Amazon"
+    ],
+    "company": "Amazon",
+    "by": "has_the_words",
+    "tone": "other"
+   },
+   {
+    "name": [
+     "OpenAI"
+    ],
+    "company": "OpenAI",
+    "by": "has_the_words",
+    "tone": "other"
+   },
+   {
+    "name": [
+     "Anthropic"
+    ],
+    "company": "Anthropic",
+    "by": "has_the_words",
+    "tone": "company",
+    "gone_since": "2026 Q1"
+   }
+  ]
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "sha256": "22e44263e5842458283c766f40081d28cc05ebb281e0f3f6bd98547f1a03ce61",
+ "document": "Anthropic's own lobbying report for July to September 2026, filed October 20, 2026",
+ "box": [
+  72,
+  5824,
+  2082,
+  6034
+ ],
+ "words": "Matters related to Artificial Intelligence, Reliability, Cybersecurity, Infrastructure, and National Security",
+ "marked_words": "National Security",
+ "marks": [
+  [
+   1307,
+   122,
+   1994,
+   208
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2010,
+   90
+  ],
+  [
+   0,
+   120,
+   2002,
+   210
+  ]
+ ],
+ "row_words": [
+  "Matters related to Artificial Intelligence, Reliability,",
+  "Cybersecurity, Infrastructure, and National Security"
+ ],
+ "address": "https://lda.gov/filings/public/filing/d0b9f104-2212-4fcc-8304-5c978c366768/print/",
+ "page_sha256": "aed1ed64fc012677ec815509b63b0a13734405e5130c70a7ea72815ba1ff1cbe",
+ "seen": "2026-12-24T06:37:38Z",
+ "how": "whole lines of box 16 of the report, in a narrow window, from the first dot inside the form's frame, nothing set anew"
+}

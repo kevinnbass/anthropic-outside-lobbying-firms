@@ -1,0 +1,450 @@
+{
+ "cut_from": {
+  "address": "https://lda.gov/api/v1/filings/?client_name=anthropic&ordering=dt_posted&page=4&page_size=25",
+  "read_utc": "2026-12-24T06:14:45Z",
+  "bytes": 35983,
+  "sha256": "453bf8c5c9cf33fe41d8c7f755be13a8fe38a15025382571fc49b8f835f05da5"
+ },
+ "count": 80,
+ "results": [
+  {
+   "filing_uuid": "d27fb382-5dd0-4b1c-9039-3a3b2c7ab9f7",
+   "filing_type_display": "3rd Quarter - Report",
+   "filing_year": 2026,
+   "filing_period": "third_quarter",
+   "dt_posted": "2026-10-19T17:13:37-04:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/d27fb382-5dd0-4b1c-9039-3a3b2c7ab9f7/print/",
+   "registrant": "THORN RUN PARTNERS",
+   "client": "ANTHROPIC PBC",
+   "client_general_description": "AI safety and research company.",
+   "client_effective_date": "2025-12-01",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Computer Industry",
+     "description": "Artificial intelligence (AI) safety initiatives.",
+     "lobbyists": [
+      {
+       "first_name": "STUART",
+       "last_name": "CHAPMAN",
+       "covered_position": "Chief of Staff, Representative Carolyn McCarthy; Chief of Staff, Representative Zack Space; Press Secretary, Senator Jay Rockefeller; Press Secretary, Representative Barbara Lee"
+      },
+      {
+       "first_name": "ADRIAN",
+       "last_name": "JEWETT",
+       "covered_position": null
+      }
+     ]
+    },
+    {
+     "general_issue_code_display": "Defense",
+     "description": "Artificial intelligence (AI) safety initiatives.",
+     "lobbyists": [
+      {
+       "first_name": "STUART",
+       "last_name": "CHAPMAN",
+       "covered_position": null
+      },
+      {
+       "first_name": "ADRIAN",
+       "last_name": "JEWETT",
+       "covered_position": null
+      }
+     ]
+    },
+    {
+     "general_issue_code_display": "Science/Technology",
+     "description": "Artificial intelligence (AI) safety initiatives.",
+     "lobbyists": [
+      {
+       "first_name": "STUART",
+       "last_name": "CHAPMAN",
+       "covered_position": null
+      },
+      {
+       "first_name": "ADRIAN",
+       "last_name": "JEWETT",
+       "covered_position": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "filing_uuid": "2cc797fa-e091-4272-96a3-bc0f11dc1c3e",
+   "filing_type_display": "3rd Quarter - Report",
+   "filing_year": 2026,
+   "filing_period": "third_quarter",
+   "dt_posted": "2026-10-20T09:12:16-04:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/2cc797fa-e091-4272-96a3-bc0f11dc1c3e/print/",
+   "registrant": "FIERCE GOVERNMENT RELATIONS",
+   "client": "ANTHROPIC",
+   "client_general_description": "Artificial Intelligence",
+   "client_effective_date": "2025-11-01",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Computer Industry",
+     "description": "General business issues; Export controls; H.R.8800 - National Defense Authorization Act for Fiscal Year 2027; Artificial intelligence policy; Thune/Klobuchar Draft AI Safety Legislation; H.R.6875/S.4456 - AI OVERWATCH Act; H.R.8170/S.4281 - The MATCH Act; S.1705/H.R.3447 - Chip Security Act.",
+     "lobbyists": [
+      {
+       "first_name": "JACOBUS",
+       "last_name": "VREEBURG",
+       "covered_position": null
+      },
+      {
+       "first_name": "KATE",
+       "last_name": "HULL",
+       "covered_position": null
+      },
+      {
+       "first_name": "WILLIAM",
+       "last_name": "BLALOCK",
+       "covered_position": null
+      },
+      {
+       "first_name": "KIRSTEN",
+       "last_name": "CHADWICK",
+       "covered_position": null
+      },
+      {
+       "first_name": "PATRICK",
+       "last_name": "CLIFTON",
+       "covered_position": null
+      },
+      {
+       "first_name": "JAMES",
+       "last_name": "WILLIAMS",
+       "covered_position": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "filing_uuid": "19b2d9ce-3a3c-4892-823a-d38a680c48a7",
+   "filing_type_display": "3rd Quarter - Report",
+   "filing_year": 2026,
+   "filing_period": "third_quarter",
+   "dt_posted": "2026-10-20T15:38:57-04:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/19b2d9ce-3a3c-4892-823a-d38a680c48a7/print/",
+   "registrant": "AVENUE SOLUTIONS",
+   "client": "ANTHROPIC, PBC",
+   "client_general_description": "AI safety and research company that builds frontier AI systems.",
+   "client_effective_date": "2026-01-01",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Science/Technology",
+     "description": "Issues relating to safety, development and use of artificial intelligence.",
+     "lobbyists": [
+      {
+       "first_name": "JORDAN",
+       "last_name": "LACROSSE",
+       "covered_position": null
+      },
+      {
+       "first_name": "AMY",
+       "last_name": "TEJRAL",
+       "covered_position": null
+      }
+     ]
+    },
+    {
+     "general_issue_code_display": "Computer Industry",
+     "description": "Artificial intelligence (AI) safety and wellbeing initiatives.",
+     "lobbyists": [
+      {
+       "first_name": "JORDAN",
+       "last_name": "LACROSSE",
+       "covered_position": null
+      },
+      {
+       "first_name": "AMY",
+       "last_name": "TEJRAL",
+       "covered_position": null
+      }
+     ]
+    },
+    {
+     "general_issue_code_display": "Defense",
+     "description": "Issues relating to the application of AI acceptable use policies; NDAA",
+     "lobbyists": [
+      {
+       "first_name": "JORDAN",
+       "last_name": "LACROSSE",
+       "covered_position": null
+      },
+      {
+       "first_name": "AMY",
+       "last_name": "TEJRAL",
+       "covered_position": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "filing_uuid": "d0b9f104-2212-4fcc-8304-5c978c366768",
+   "filing_type_display": "3rd Quarter - Report",
+   "filing_year": 2026,
+   "filing_period": "third_quarter",
+   "dt_posted": "2026-10-20T19:50:56-04:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/d0b9f104-2212-4fcc-8304-5c978c366768/print/",
+   "registrant": "ANTHROPIC",
+   "client": "ANTHROPIC",
+   "client_general_description": "Anthropic is an AI safety and research company that builds frontier AI systems.",
+   "client_effective_date": "2024-03-19",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Computer Industry",
+     "description": "H.R.5360 - AWARE Act; provisions related to Artificial Intelligence H.R.6875 - AI OVERWATCH Act; provisions related to export controls and distillation H.R.7688 - DPA Modernization Act of 2026; provisions related to Artificial Intelligence H.R.8170 - MATCH Act; provisions related to export controls H.R.8800 - National Defense Authorization Act for Fiscal Year 2027; provisions related to Artificial Intelligence H.R.9340 - Ratepayer Protection Act; provisions related to Artificial Intelligence, Data Centers, and Energy H.R.9925 - FRONTIER Act; provisions related to Artificial Intelligence S.1705 - Chip Security Act; provisions related to Artificial Intelligence S.1748 - Kids Online Safety Act; provisions related to Artificial Intelligence S.3062 - GUARD Act; provisions related to Artificial Intelligence S.3741 - Biosecurity Modernization and Innovation Act of 2026; provisions related to Artificial Intelligence S.4281 - Multilateral Alignment of Technology Controls on Hardware (MATCH) Act; provisions related to export controls S.4784 - National Defense Authorization Act for Fiscal Year 2027; provisions related to Artificial Intelligence S.5028 - Ratepayer Protection Act; provisions related to Artificial Intelligence, Data Centers, and Energy S.5051 - AI AGENT Act of 2026; provisions related to Artificial Intelligence S.5061 - Secure A.I. Development Act of 2026; provisions related to Artificial Intelligence S.5105 - Collaboration on Adversarial Threats and Security Risks Act; provisions related to Artificial Intelligence S.5252 - BLADE Act; provisions related to Artificial Intelligence S.Amdt.6561 to S.4784; provisions related to Artificial Intelligence Artificial Intelligence National Security Safeguards Act; provisions related to Artificial Intelligence BIS-2025-0001: Artificial Intelligence Diffusion Rule and Export Controls Executive Order 14409 - Promoting Advanced Artificial Intelligence Innovation and Security Executive Order 14434 - Inaugurating the Era of Super Intelligence Matters related to Artificial Intelligence, Reliability, Cybersecurity, Infrastructure, and National Security Matters related to Artificial Intelligence Legislation, Regulations, and Standards Matters related to Export Controls and Distillation Matters related to Artificial Intelligence Procurement Matters related to Artificial Intelligence Safeguards and Security",
+     "lobbyists": [
+      {
+       "first_name": "MARY",
+       "last_name": "CROGHAN",
+       "covered_position": null
+      },
+      {
+       "first_name": "LEAH",
+       "last_name": "GRAHAM",
+       "covered_position": null
+      },
+      {
+       "first_name": "JARED",
+       "last_name": "POWELL",
+       "covered_position": null
+      },
+      {
+       "first_name": "ANTHONY",
+       "last_name": "CIMINO",
+       "covered_position": null
+      },
+      {
+       "first_name": "BENJAMIN",
+       "last_name": "MERKEL",
+       "covered_position": null
+      },
+      {
+       "first_name": "JUSTIN",
+       "last_name": "MATURO",
+       "covered_position": null
+      },
+      {
+       "first_name": "BRIAN",
+       "last_name": "PETERS",
+       "covered_position": null
+      },
+      {
+       "first_name": "HOLLI",
+       "last_name": "PANDOL",
+       "covered_position": "Intern; Sen Boozman Feb2011-May2011 Staff; Rep Griffin Jun2012-Jan2014 Staff; House Comm on Financial Services May2017-Jan2018 Staff; Rep Hill; Jan2015-May2017 Staff; Rep Griffin; Jul2014-Jan2015 Staff; US Securities&Exchange Comm Jan2018-Mar2021"
+      },
+      {
+       "first_name": "BRIANNE",
+       "last_name": "MILLER",
+       "covered_position": "Staff; Sen Martinez Jan2005-Sep2007 Staff; House Rep Conf Sep2007-Dec2008 Staff; Rep Olson Jan2009-Dec2009 Staff; Rep Hastings Jan2010-Nov2011 Staff; Sen Risch Nov2011-Feb2015 Staff; US Senate Cmte on Energy&Natural Resources Feb2015-Jul2020"
+      }
+     ]
+    },
+    {
+     "general_issue_code_display": "Science/Technology",
+     "description": "H.R.5360 - AWARE Act; provisions related to Artificial Intelligence H.R.6875 - AI OVERWATCH Act; provisions related to export controls and distillation H.R.7688 - DPA Modernization Act of 2026; provisions related to Artificial Intelligence H.R.8170 - MATCH Act; provisions related to export controls H.R.8800 - National Defense Authorization Act for Fiscal Year 2027; provisions related to Artificial Intelligence H.R.9340 - Ratepayer Protection Act; provisions related to Artificial Intelligence, Data Centers, and Energy H.R.9925 - FRONTIER Act; provisions related to Artificial Intelligence S.1705 - Chip Security Act; provisions related to Artificial Intelligence S.1748 - Kids Online Safety Act; provisions related to Artificial Intelligence S.3062 - GUARD Act; provisions related to Artificial Intelligence S.3741 - Biosecurity Modernization and Innovation Act of 2026; provisions related to Artificial Intelligence S.4281 - Multilateral Alignment of Technology Controls on Hardware (MATCH) Act; provisions related to export controls S.4784 - National Defense Authorization Act for Fiscal Year 2027; provisions related to Artificial Intelligence S.5028 - Ratepayer Protection Act; provisions related to Artificial Intelligence, Data Centers, and Energy S.5051 - AI AGENT Act of 2026; provisions related to Artificial Intelligence S.5061 - Secure A.I. Development Act of 2026; provisions related to Artificial Intelligence S.5105 - Collaboration on Adversarial Threats and Security Risks Act; provisions related to Artificial Intelligence S.5252 - BLADE Act; provisions related to Artificial Intelligence S.Amdt.6561 to S.4784; provisions related to Artificial Intelligence Artificial Intelligence National Security Safeguards Act; provisions related to Artificial Intelligence BIS-2025-0001: Artificial Intelligence Diffusion Rule and Export Controls Executive Order 14409 - Promoting Advanced Artificial Intelligence Innovation and Security Executive Order 14434 - Inaugurating the Era of Super Intelligence Matters related to Artificial Intelligence, Reliability, Cybersecurity, Infrastructure, and National Security Matters related to Artificial Intelligence Legislation, Regulations, and Standards Matters related to Export Controls and Distillation Matters related to Artificial Intelligence Procurement Matters related to Artificial Intelligence Safeguards and Security",
+     "lobbyists": [
+      {
+       "first_name": "MARY",
+       "last_name": "CROGHAN",
+       "covered_position": null
+      },
+      {
+       "first_name": "LEAH",
+       "last_name": "GRAHAM",
+       "covered_position": null
+      },
+      {
+       "first_name": "JARED",
+       "last_name": "POWELL",
+       "covered_position": null
+      },
+      {
+       "first_name": "ANTHONY",
+       "last_name": "CIMINO",
+       "covered_position": null
+      },
+      {
+       "first_name": "BENJAMIN",
+       "last_name": "MERKEL",
+       "covered_position": null
+      },
+      {
+       "first_name": "JUSTIN",
+       "last_name": "MATURO",
+       "covered_position": null
+      },
+      {
+       "first_name": "BRIAN",
+       "last_name": "PETERS",
+       "covered_position": null
+      },
+      {
+       "first_name": "HOLLI",
+       "last_name": "PANDOL",
+       "covered_position": "Intern; Sen Boozman Feb2011-May2011 Staff; Rep Griffin Jun2012-Jan2014 Staff; House Comm on Financial Services May2017-Jan2018 Staff; Rep Hill; Jan2015-May2017 Staff; Rep Griffin; Jul2014-Jan2015 Staff; US Securities&Exchange Comm Jan2018-Mar2021"
+      },
+      {
+       "first_name": "BRIANNE",
+       "last_name": "MILLER",
+       "covered_position": "Staff; Sen Martinez Jan2005-Sep2007 Staff; House Rep Conf Sep2007-Dec2008 Staff; Rep Olson Jan2009-Dec2009 Staff; Rep Hastings Jan2010-Nov2011 Staff; Sen Risch Nov2011-Feb2015 Staff; US Senate Cmte on Energy&Natural Resources Feb2015-Jul2020"
+      }
+     ]
+    },
+    {
+     "general_issue_code_display": "Defense",
+     "description": "H.R.6875 - AI OVERWATCH Act; provisions related to export controls and distillation H.R.7688 - DPA Modernization Act of 2026; provisions related to Artificial Intelligence H.R.8170 - MATCH Act; provisions related to export controls H.R.8800 - National Defense Authorization Act for Fiscal Year 2027; provisions related to Artificial Intelligence S.4281 - Multilateral Alignment of Technology Controls on Hardware (MATCH) Act; provisions related to export controls S.4784 - National Defense Authorization Act for Fiscal Year 2027; provisions related to Artificial Intelligence S.5061 - Secure A.I. Development Act of 2026; provisions related to Artificial Intelligence S.5105 - Collaboration on Adversarial Threats and Security Risks Act; provisions related to Artificial Intelligence S.5252 - BLADE Act; provisions related to Artificial Intelligence S.1705 - Chip Security Act; provisions related to Artificial Intelligence S.Amdt.6561 to S.4784; provisions related to Artificial Intelligence Artificial Intelligence National Security Safeguards Act; provisions related to Artificial Intelligence BIS-2025-0001: Artificial Intelligence Diffusion Rule and Export Controls Executive Order 14409 - Promoting Advanced Artificial Intelligence Innovation and Security Executive Order 14434 - Inaugurating the Era of Super Intelligence Matters related to Artificial Intelligence, Reliability, Cybersecurity, Infrastructure and National Security Matters related to Artificial Intelligence Legislation, Regulations and Standards Matters related to Export Controls and Distillation Matters related to Artificial Intelligence Procurement Matters related to Artificial Intelligence Safeguards and Security",
+     "lobbyists": [
+      {
+       "first_name": "MARY",
+       "last_name": "CROGHAN",
+       "covered_position": null
+      },
+      {
+       "first_name": "BENJAMIN",
+       "last_name": "MERKEL",
+       "covered_position": null
+      },
+      {
+       "first_name": "JUSTIN",
+       "last_name": "MATURO",
+       "covered_position": null
+      },
+      {
+       "first_name": "LEAH",
+       "last_name": "GRAHAM",
+       "covered_position": null
+      },
+      {
+       "first_name": "JARED",
+       "last_name": "POWELL",
+       "covered_position": null
+      },
+      {
+       "first_name": "ANTHONY",
+       "last_name": "CIMINO",
+       "covered_position": null
+      },
+      {
+       "first_name": "BRIAN",
+       "last_name": "PETERS",
+       "covered_position": null
+      },
+      {
+       "first_name": "HOLLI",
+       "last_name": "PANDOL",
+       "covered_position": "Intern; Sen Boozman Feb2011-May2011 Staff; Rep Griffin Jun2012-Jan2014 Staff; House Comm on Financial Services May2017-Jan2018 Staff; Rep Hill; Jan2015-May2017 Staff; Rep Griffin; Jul2014-Jan2015 Staff; US Securities&Exchange Comm Jan2018-Mar2021"
+      },
+      {
+       "first_name": "BRIANNE",
+       "last_name": "MILLER",
+       "covered_position": "Staff; Sen Martinez Jan2005-Sep2007 Staff; House Rep Conf Sep2007-Dec2008 Staff; Rep Olson Jan2009-Dec2009 Staff; Rep Hastings Jan2010-Nov2011 Staff; Sen Risch Nov2011-Feb2015 Staff; US Senate Cmte on Energy&Natural Resources Feb2015-Jul2020"
+      }
+     ]
+    },
+    {
+     "general_issue_code_display": "Consumer Issues/Safety/Products",
+     "description": "S.1748 - Kids Online Safety Act; provisions related to Artificial Intelligence S.3062 - GUARD Act; provisions related to Artificial Intelligence",
+     "lobbyists": [
+      {
+       "first_name": "LEAH",
+       "last_name": "GRAHAM",
+       "covered_position": null
+      },
+      {
+       "first_name": "BENJAMIN",
+       "last_name": "MERKEL",
+       "covered_position": null
+      }
+     ]
+    },
+    {
+     "general_issue_code_display": "Energy/Nuclear",
+     "description": "H.R.9340 - Ratepayer Protection Act; provisions related to Artificial Intelligence, Data Centers, and Energy S.5028 - Ratepayer Protection Act; provisions related to Artificial Intelligence, Data Centers, and Energy Matters related to Artificial Intelligence Energy Infrastructure",
+     "lobbyists": [
+      {
+       "first_name": "JARED",
+       "last_name": "POWELL",
+       "covered_position": null
+      },
+      {
+       "first_name": "BENJAMIN",
+       "last_name": "MERKEL",
+       "covered_position": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "filing_uuid": "7b077098-cf19-45e1-a46c-f609c31f41de",
+   "filing_type_display": "3rd Quarter - Report",
+   "filing_year": 2026,
+   "filing_period": "third_quarter",
+   "dt_posted": "2026-10-21T19:45:02-04:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/7b077098-cf19-45e1-a46c-f609c31f41de/print/",
+   "registrant": "NAVIGATORS GLOBAL LLC (FORMERLY DC NAVIGATORS, LLC)",
+   "client": "ANTHROPIC PBC",
+   "client_general_description": "Artificial intelligence safety and research company.",
+   "client_effective_date": "2026-02-11",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Computer Industry",
+     "description": "Issues related to artificial intelligence policy, including issues related to AI safety, national security, development, and acceptable use. National Defense Authorization Act for Fiscal Year 2027 (H.R.8800 / S. 4784), including provisions related to artificial intelligence, the Defense Production Act, and export controls.",
+     "lobbyists": [
+      {
+       "first_name": "CHRISTOPHER",
+       "last_name": "COX",
+       "covered_position": null
+      },
+      {
+       "first_name": "ANDY",
+       "last_name": "KEISER",
+       "covered_position": null
+      },
+      {
+       "first_name": "RYAN",
+       "last_name": "BERGER",
+       "covered_position": null
+      },
+      {
+       "first_name": "SARAH",
+       "last_name": "(BEATTY) ROGERS",
+       "covered_position": null
+      }
+     ]
+    },
+    {
+     "general_issue_code_display": "Science/Technology",
+     "description": "Issues related to artificial intelligence policy, including issues related to AI safety, national security, development, and acceptable use. National Defense Authorization Act for Fiscal Year 2027 (H.R.8800 / S. 4784), including provisions related to artificial intelligence, the Defense Production Act, and export controls.",
+     "lobbyists": [
+      {
+       "first_name": "CHRISTOPHER",
+       "last_name": "COX",
+       "covered_position": null
+      },
+      {
+       "first_name": "ANDY",
+       "last_name": "KEISER",
+       "covered_position": null
+      },
+      {
+       "first_name": "RYAN",
+       "last_name": "BERGER",
+       "covered_position": null
+      },
+      {
+       "first_name": "SARAH",
+       "last_name": "(BEATTY) ROGERS",
+       "covered_position": null
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

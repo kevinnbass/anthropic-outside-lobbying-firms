@@ -1,0 +1,63 @@
+{
+ "cut_from": {
+  "address": "https://lda.gov/api/v1/filings/?registrant_name=openai+opco&filing_year=2023&ordering=dt_posted&page_size=25",
+  "read_utc": "2026-12-24T06:35:45Z",
+  "bytes": 8806,
+  "sha256": "037b114aa62802e1b3aa054f14514aa15f0db22dc5a95de68dce68f93e71562a"
+ },
+ "count": 2,
+ "results": [
+  {
+   "filing_uuid": "2343a623-780b-4992-881e-39c5683543f0",
+   "filing_type_display": "Registration",
+   "filing_year": 2023,
+   "filing_period": "fourth_quarter",
+   "dt_posted": "2023-11-16T15:02:01-05:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/2343a623-780b-4992-881e-39c5683543f0/print/",
+   "registrant": "OPENAI OPCO, LLC",
+   "client": "OPENAI OPCO, LLC",
+   "client_general_description": "Build and deploy safe artificial general intelligence (AGI) to ensure it benefits everyone",
+   "client_effective_date": "2023-10-03",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Computer Industry",
+     "description": "Artificial intelligence research and deployment."
+    },
+    {
+     "general_issue_code_display": "Copyright/Patent/Trademark",
+     "description": "Artificial intelligence research and deployment."
+    },
+    {
+     "general_issue_code_display": "Science/Technology",
+     "description": "Artificial intelligence research and deployment."
+    }
+   ]
+  },
+  {
+   "filing_uuid": "5d928e9c-a1a2-4688-baf6-837d1abb6492",
+   "filing_type_display": "4th Quarter - Report",
+   "filing_year": 2023,
+   "filing_period": "fourth_quarter",
+   "dt_posted": "2024-01-22T16:53:42-05:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/5d928e9c-a1a2-4688-baf6-837d1abb6492/print/",
+   "registrant": "OPENAI OPCO, LLC",
+   "client": "OPENAI OPCO, LLC",
+   "client_general_description": "Build and deploy safe artificial general intelligence (AGI) to ensure it benefits everyone",
+   "client_effective_date": "2023-10-03",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Computer Industry",
+     "description": "Artificial intelligence, cloud computing and infrastructure, cybersecurity, privacy. Legislation: S.3312 - Artificial Intelligence Research, Innovation, and Accountability Act S.2770 - Protect Elections from Deceptive AI Act H.R. 6881 - AI Foundation Model Transparency Act"
+    },
+    {
+     "general_issue_code_display": "Copyright/Patent/Trademark",
+     "description": "Artificial intelligence, copyright, journalism."
+    },
+    {
+     "general_issue_code_display": "Science/Technology",
+     "description": "Artificial intelligence, cloud computing and infrastructure, cybersecurity, privacy. Legislation: S.3312 - Artificial Intelligence Research, Innovation, and Accountability Act S.2770 - Protect Elections from Deceptive AI Act H.R. 6881 - AI Foundation Model Transparency Act"
+    }
+   ]
+  }
+ ]
+}

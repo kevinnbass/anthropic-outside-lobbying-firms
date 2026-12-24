@@ -1,0 +1,1418 @@
+{
+ "cut_from": {
+  "address": "https://lda.gov/api/v1/filings/?client_name=anthropic&ordering=dt_posted&page=3&page_size=25",
+  "read_utc": "2026-12-24T06:14:39Z",
+  "bytes": 119545,
+  "sha256": "c390cc82643d45dc639b81301a1ebaef21ad6b1c6682228ecd9f72d75357d07c"
+ },
+ "count": 80,
+ "results": [
+  {
+   "filing_uuid": "ca8b4015-a7ac-47e8-a198-9c6ffd429694",
+   "filing_type_display": "1st Quarter - Report",
+   "filing_year": 2026,
+   "filing_period": "first_quarter",
+   "dt_posted": "2026-04-14T17:58:54-04:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/ca8b4015-a7ac-47e8-a198-9c6ffd429694/print/",
+   "registrant": "BALLARD PARTNERS",
+   "client": "ANTHROPIC, PBC",
+   "client_general_description": "AI company",
+   "client_effective_date": "2026-03-09",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Defense",
+     "description": "Advocacy regarding DOW procurement.",
+     "lobbyists": [
+      {
+       "first_name": "BRIAN",
+       "last_name": "BALLARD",
+       "covered_position": null
+      },
+      {
+       "first_name": "SYLVESTER",
+       "last_name": "LUKIS",
+       "covered_position": null
+      },
+      {
+       "first_name": "MICAH",
+       "last_name": "KETCHEL",
+       "covered_position": "Senior Advisor, State Dept. 2025; Special Assistant to the President & Senior Advisor to the NSA, White House 2025;Chief of Staff, US Rep. Mike Waltz 2019-2025;Counsel, House Vet. Affairs Comm. 2011-2012;Staff Assistant, House Vet.AffairsComm.2011"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "filing_uuid": "7f7435b4-526f-4004-99d2-83d9becd5186",
+   "filing_type_display": "1st Quarter - Report",
+   "filing_year": 2026,
+   "filing_period": "first_quarter",
+   "dt_posted": "2026-04-17T16:07:33-04:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/7f7435b4-526f-4004-99d2-83d9becd5186/print/",
+   "registrant": "CONTINENTAL STRATEGY, LLC",
+   "client": "ANTHROPIC, PBC",
+   "client_general_description": "AI safety and research company, to build reliable, interpretable, and steerable AI systems",
+   "client_effective_date": "2025-04-24",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Science/Technology",
+     "description": "AI development and national security",
+     "lobbyists": [
+      {
+       "first_name": "ALBERTO",
+       "last_name": "MARTINEZ",
+       "covered_position": "Former Chief of Staff to Marco Rubio"
+      },
+      {
+       "first_name": "PAUL",
+       "last_name": "CALKINS",
+       "covered_position": null
+      },
+      {
+       "first_name": "CARLOS",
+       "last_name": "TRUJILLO",
+       "covered_position": "Former US OAS Ambassador"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "filing_uuid": "0bc9d5cf-72dd-4b5a-a252-d6401aff48dc",
+   "filing_type_display": "1st Quarter - Report",
+   "filing_year": 2026,
+   "filing_period": "first_quarter",
+   "dt_posted": "2026-04-18T12:50:41-04:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/0bc9d5cf-72dd-4b5a-a252-d6401aff48dc/print/",
+   "registrant": "THORN RUN PARTNERS",
+   "client": "ANTHROPIC PBC",
+   "client_general_description": "AI safety and research company.",
+   "client_effective_date": "2025-12-01",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Computer Industry",
+     "description": "Artificial intelligence (AI) safety initiatives.",
+     "lobbyists": [
+      {
+       "first_name": "STUART",
+       "last_name": "CHAPMAN",
+       "covered_position": "Chief of Staff, Representative Carolyn McCarthy; Chief of Staff, Representative Zack Space; Press Secretary, Senator Jay Rockefeller; Press Secretary, Representative Barbara Lee"
+      },
+      {
+       "first_name": "ADRIAN",
+       "last_name": "JEWETT",
+       "covered_position": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "filing_uuid": "342832c2-08e4-49cf-99d3-8c0a79549a6c",
+   "filing_type_display": "1st Quarter - Report",
+   "filing_year": 2026,
+   "filing_period": "first_quarter",
+   "dt_posted": "2026-04-19T22:09:16-04:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/342832c2-08e4-49cf-99d3-8c0a79549a6c/print/",
+   "registrant": "AQUIA GROUP INC.",
+   "client": "ANTHROPIC, PBC",
+   "client_general_description": "AI safety and research company",
+   "client_effective_date": "2023-01-23",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Science/Technology",
+     "description": "Artificial Intelligence Issues in the FY27 Appropriations and FY27 NDAA Export Control issues - H.R.6875 - AI OVERWATCH Act",
+     "lobbyists": [
+      {
+       "first_name": "RYAN",
+       "last_name": "DATTILO",
+       "covered_position": "Counsel, House Judiciary Committee, Regulatory Reform, Commercial and Antitrust Law Subcommittee (2017-2018) Senior Counsel, Senate Judiciary Committee (2018-2019) Chief Counsel for Antitrust and Bankruptcy, Senate Judiciary (2019 -2021)"
+      },
+      {
+       "first_name": "STONEY",
+       "last_name": "BURKE",
+       "covered_position": "Legislative Assistant, Rep. Chet Edwards (2006-2008) Chief of Staff, Rep. Will Hurd (2015-2018)"
+      },
+      {
+       "first_name": "AUSTIN",
+       "last_name": "AGRELLA",
+       "covered_position": "Leg Dir, Rep. Will Hurd (2015-2019) Congressional Liaison, NTIA (2019-2020); Special Asst to the President and Deputy Cabinet Secretary, EEOP (2020-2021); Staff Dir for Cyber Sub, House Homeland (2021-2022); Parliamentarian, House Approps (2022-2024)"
+      },
+      {
+       "first_name": "SARAH",
+       "last_name": "BURKE",
+       "covered_position": "Director of Member Services House Republican Conference (2015-2018), Deputy Chief of Staff Representative Jason Smith (2018-2020), Deputy Staff Director, Energy and Commerce Majority (2020-2025)"
+      },
+      {
+       "first_name": "AUSTIN",
+       "last_name": "HIGGINBOTHAM",
+       "covered_position": "Chief of Staff for Rep. Pat Fallon (June 2024-February 2026), Deputy Chief of Staff for Rep. Mark Alford (March 2023-June 2024), Press Secretary for Rep. Ralph Norman (May 2020-October 2021), Staff Assistant for Sen. Martha McSally (2020)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "filing_uuid": "2af89927-4a25-4f9b-86d4-d63de40bb85c",
+   "filing_type_display": "1st Quarter - Report",
+   "filing_year": 2026,
+   "filing_period": "first_quarter",
+   "dt_posted": "2026-04-20T10:09:31-04:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/2af89927-4a25-4f9b-86d4-d63de40bb85c/print/",
+   "registrant": "KOUNTOUPES DENHAM CARR & REID, LLC",
+   "client": "ANTHROPIC, PBC",
+   "client_general_description": "Artificial Intelligence",
+   "client_effective_date": "2025-12-17",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Science/Technology",
+     "description": "Issues relating to safety, development and use of artificial intelligence.",
+     "lobbyists": [
+      {
+       "first_name": "LISA",
+       "last_name": "KOUNTOUPES",
+       "covered_position": null
+      },
+      {
+       "first_name": "LESLIE",
+       "last_name": "ZELENKO",
+       "covered_position": "Deputy Assistant Secretary for Legislation, Senior Advisor/Congressional Liaison-HHS; Legislative Director,Senior Legislative Assistant,Legislative Assistant,Legislative Correspondent-Cong. Mark Pocan, D-WI; Staff Assistant-Cong. Tammy Baldwin, D-WI"
+      },
+      {
+       "first_name": "MJ",
+       "last_name": "KENNY",
+       "covered_position": "Deputy Floor Director, Floor Assistant - Office of the Senate Democratic Whip; Legislative Aide, Legislative Correspondent - Senator Richard J. Durbin , D-IL"
+      }
+     ]
+    },
+    {
+     "general_issue_code_display": "Budget/Appropriations",
+     "description": "Issues related to artificial intelligence in the Fiscal Year 2027 Appropriations bills.",
+     "lobbyists": [
+      {
+       "first_name": "MJ",
+       "last_name": "KENNY",
+       "covered_position": "Deputy Floor Director, Floor Assistant - Office of the Senate Democratic Whip; Legislative Aide, Legislative Correspondent - Senator Richard J. Durbin , D-IL"
+      },
+      {
+       "first_name": "LESLIE",
+       "last_name": "ZELENKO",
+       "covered_position": "Deputy Assistant Secretary for Legislation, Senior Advisor/Congressional Liaison-HHS; Legislative Director,Senior Legislative Assistant,Legislative Assistant,Legislative Correspondent-Cong. Mark Pocan, D-WI; Staff Assistant-Cong. Tammy Baldwin, D-WI"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "filing_uuid": "8fa765f2-dcfb-4741-8fd7-9b0856c5b417",
+   "filing_type_display": "1st Quarter - Report",
+   "filing_year": 2026,
+   "filing_period": "first_quarter",
+   "dt_posted": "2026-04-20T10:22:36-04:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/8fa765f2-dcfb-4741-8fd7-9b0856c5b417/print/",
+   "registrant": "FIERCE GOVERNMENT RELATIONS",
+   "client": "ANTHROPIC",
+   "client_general_description": "Artificial Intelligence",
+   "client_effective_date": "2025-11-01",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Computer Industry",
+     "description": "General Business Issues; Artificial Intelligence Moratorium; Artificial Intelligence (AI) Federal Framework; Export Controls; Issues on Supply Chain Risk Designations; Artificial Intelligence Safety and Governance; Department of War Artificial Intelligence Acceptable Use Policy; Kids Safety; Artificial Intelligence Jobs Impact; Ratepayer Protection Pledge.",
+     "lobbyists": [
+      {
+       "first_name": "JACOBUS",
+       "last_name": "VREEBURG",
+       "covered_position": null
+      },
+      {
+       "first_name": "KATE",
+       "last_name": "HULL",
+       "covered_position": null
+      },
+      {
+       "first_name": "WILLIAM",
+       "last_name": "BLALOCK",
+       "covered_position": null
+      },
+      {
+       "first_name": "KIRSTEN",
+       "last_name": "CHADWICK",
+       "covered_position": null
+      },
+      {
+       "first_name": "MICHAEL",
+       "last_name": "CHAPPELL",
+       "covered_position": null
+      },
+      {
+       "first_name": "PATRICK",
+       "last_name": "CLIFTON",
+       "covered_position": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "filing_uuid": "c6733db4-0079-4046-9e73-2755bb4f4879",
+   "filing_type_display": "1st Quarter - Report",
+   "filing_year": 2026,
+   "filing_period": "first_quarter",
+   "dt_posted": "2026-04-20T18:05:47-04:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/c6733db4-0079-4046-9e73-2755bb4f4879/print/",
+   "registrant": "AVENUE SOLUTIONS",
+   "client": "ANTHROPIC, PBC",
+   "client_general_description": "AI safety and research company that builds frontier AI systems.",
+   "client_effective_date": "2026-01-01",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Science/Technology",
+     "description": "Issues relating to safety, development and use of artificial intelligence.",
+     "lobbyists": [
+      {
+       "first_name": "JORDAN",
+       "last_name": "LACROSSE",
+       "covered_position": null
+      },
+      {
+       "first_name": "AMY",
+       "last_name": "TEJRAL",
+       "covered_position": null
+      }
+     ]
+    },
+    {
+     "general_issue_code_display": "Computer Industry",
+     "description": "Artificial intelligence (AI) safety and wellbeing initiatives.",
+     "lobbyists": [
+      {
+       "first_name": "AMY",
+       "last_name": "TEJRAL",
+       "covered_position": null
+      },
+      {
+       "first_name": "JORDAN",
+       "last_name": "LACROSSE",
+       "covered_position": null
+      }
+     ]
+    },
+    {
+     "general_issue_code_display": "Defense",
+     "description": "Issues relating to the application of AI acceptable use policies",
+     "lobbyists": [
+      {
+       "first_name": "AMY",
+       "last_name": "TEJRAL",
+       "covered_position": null
+      },
+      {
+       "first_name": "JORDAN",
+       "last_name": "LACROSSE",
+       "covered_position": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "filing_uuid": "2797e93c-4d13-4570-aee7-d61488b3023e",
+   "filing_type_display": "1st Quarter - Report",
+   "filing_year": 2026,
+   "filing_period": "first_quarter",
+   "dt_posted": "2026-04-20T20:13:05-04:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/2797e93c-4d13-4570-aee7-d61488b3023e/print/",
+   "registrant": "NAVIGATORS GLOBAL LLC (FORMERLY DC NAVIGATORS, LLC)",
+   "client": "ANTHROPIC PBC",
+   "client_general_description": "Artificial intelligence safety and research company.",
+   "client_effective_date": "2026-02-11",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Computer Industry",
+     "description": "General issues related to artificial intelligence policy.",
+     "lobbyists": [
+      {
+       "first_name": "CHRISTOPHER",
+       "last_name": "COX",
+       "covered_position": "Deputy Assistant to the President for Legislative Affairs, White House"
+      },
+      {
+       "first_name": "ANDY",
+       "last_name": "KEISER",
+       "covered_position": "Chief of Staff, Rep. Mike Rogers (MI)"
+      },
+      {
+       "first_name": "RYAN",
+       "last_name": "BERGER",
+       "covered_position": "Deputy Chief of Staff and Legislative Director, Sen. Joni Ernst; Legislative Director, Sen. Jeff Chiesa; Special Policy Advisor, Sen. Bob Corker; Sr. Legislative Assistant, Rep. Steven LaTourette"
+      },
+      {
+       "first_name": "SARAH",
+       "last_name": "(BEATTY) ROGERS",
+       "covered_position": "Chief of Staff, Rep. Pat Meehan; Sr. Legislative Assistant, Rep. Mike Conaway; Legislative Assistant, Rep. Randy Forbes; Legislative Assistant, Rep. Curt Weldon"
+      },
+      {
+       "first_name": "JAMES",
+       "last_name": "CARTER",
+       "covered_position": "Chief Economist & Senior Tax Advisor, U.S. Senate Budget Committee; Senior Advisor to the Secretary, U.S. Department of Labor; Deputy Assistant Secretary for Economic Policy, U.S. Department of Treasury"
+      }
+     ]
+    },
+    {
+     "general_issue_code_display": "Science/Technology",
+     "description": "General issues related to artificial intelligence policy.",
+     "lobbyists": [
+      {
+       "first_name": "CHRISTOPHER",
+       "last_name": "COX",
+       "covered_position": null
+      },
+      {
+       "first_name": "ANDY",
+       "last_name": "KEISER",
+       "covered_position": null
+      },
+      {
+       "first_name": "RYAN",
+       "last_name": "BERGER",
+       "covered_position": null
+      },
+      {
+       "first_name": "SARAH",
+       "last_name": "(BEATTY) ROGERS",
+       "covered_position": null
+      },
+      {
+       "first_name": "JAMES",
+       "last_name": "CARTER",
+       "covered_position": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "filing_uuid": "90cc74f3-1bd5-40c1-bba0-8d6e00fbb200",
+   "filing_type_display": "1st Quarter - Report",
+   "filing_year": 2026,
+   "filing_period": "first_quarter",
+   "dt_posted": "2026-04-20T20:55:32-04:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/90cc74f3-1bd5-40c1-bba0-8d6e00fbb200/print/",
+   "registrant": "ANTHROPIC",
+   "client": "ANTHROPIC",
+   "client_general_description": "Anthropic is an AI safety and research company that builds frontier AI systems.",
+   "client_effective_date": "2024-03-19",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Computer Industry",
+     "description": "Matters related to Artificial Intelligence Reliability, Infrastructure and National Security Matters related to Export Controls and Distillation Matters related to Artificial Intelligence Legislation, Regulations and Standards Matters related to Artificial Intelligence Energy Infrastructure Matters related to Artificial Intelligence Supply Chain, Interconnection, Permitting BIS-2025-0001: Artificial Intelligence Diffusion Rule and Export Controls Matters related to Artificial Intelligence Procurement, DOW Procurement, Supply Chain Risk and Acceptable Use Policy H.R.7757 - KIDS Act; provisions related to Kids Online Safety Package Matters related to Artificial Intelligence and National Security Matters related to Artificial Intelligence in Health Care Matters related to Artificial Intelligence User Wellbeing Matters related to Artificial Intelligence Workforce and Economy S. 4046 - Economy of the Future Commission Act of 2026; provisions related to economy of the future H.R.6875 - AI OVERWATCH Act; matters related to export controls and model distillation FY2027 National Defense Authorization Act and Defense Appropriations; provisions related to Artificial Intelligence national security and DOW acceptable use policy FY2027 U.S. Government Budget; matters related to U.S. Census Bureau, Food and Drug Administration, Bureau of Labor Statistics, and DoE Genesis Mission Funding",
+     "lobbyists": [
+      {
+       "first_name": "MARY",
+       "last_name": "CROGHAN",
+       "covered_position": null
+      },
+      {
+       "first_name": "LEAH",
+       "last_name": "GRAHAM",
+       "covered_position": null
+      },
+      {
+       "first_name": "JARED",
+       "last_name": "POWELL",
+       "covered_position": null
+      },
+      {
+       "first_name": "BRIAN",
+       "last_name": "PETERS",
+       "covered_position": null
+      },
+      {
+       "first_name": "ANTHONY",
+       "last_name": "CIMINO",
+       "covered_position": "Financial Services Committee (Aug 2007-Feb 2012)"
+      },
+      {
+       "first_name": "BENJAMIN",
+       "last_name": "MERKEL",
+       "covered_position": "Special Asst, President and Senate Liaison (Jan 2024 - Jan 2025); Leg Director, Sen. Murray (May 2019 - Feb 2024); Leg Asst, Sen. Murray (Mar 2015 - Apr 2019); Leg Aide, Sen. Murray (June 2012 - Feb 2015); Staff Asst, Sen. Murray (Feb 2012-June 2012)"
+      },
+      {
+       "first_name": "JUSTIN",
+       "last_name": "MATURO",
+       "covered_position": "DepCOS RepTran(Jan25Jan26);SpAsst USDOD(May24Jan25);DepCOS RepTakano(Jun23May24);LDir RepTakano(Aug18Jun23);LAsst RepJohnson(Sep15Aug18);LAsst RepJohnson(Aug11Jun14);SAsst RepJohnson(Feb11Aug11);Int USHouseCmte(Jan10May10);Int RepEngel(Aug07Apr08)"
+      }
+     ]
+    },
+    {
+     "general_issue_code_display": "Science/Technology",
+     "description": "Matters related to Artificial Intelligence Reliability, Infrastructure and National Security Matters related to Export Controls and Distillation Matters related to Artificial Intelligence Legislation, Regulations and Standards Matters related to Artificial Intelligence Energy Infrastructure Matters related to Artificial Intelligence Supply Chain, Interconnection, Permitting BIS-2025-0001: Artificial Intelligence Diffusion Rule and Export Controls Matters related to Artificial Intelligence Procurement, DOW Procurement, Supply Chain Risk and Acceptable Use Policy H.R.7757 - KIDS Act; provisions related to Kids Online Safety Package Matters related to Artificial Intelligence and National Security Matters related to Artificial Intelligence in Health Care Matters related to Artificial Intelligence User Wellbeing Matters related to Artificial Intelligence Workforce and Economy S. 4046 - Economy of the Future Commission Act of 2026; provisions related to economy of the future H.R.6875 - AI OVERWATCH Act; matters related to export controls and model distillation FY2027 National Defense Authorization Act and Defense Appropriations; provisions related to Artificial Intelligence national security and DOW acceptable use policy FY2027 U.S. Government Budget; matters related to U.S. Census Bureau, Food and Drug Administration, Bureau of Labor Statistics, and DoE Genesis Mission Funding",
+     "lobbyists": [
+      {
+       "first_name": "MARY",
+       "last_name": "CROGHAN",
+       "covered_position": null
+      },
+      {
+       "first_name": "LEAH",
+       "last_name": "GRAHAM",
+       "covered_position": null
+      },
+      {
+       "first_name": "JARED",
+       "last_name": "POWELL",
+       "covered_position": null
+      },
+      {
+       "first_name": "BRIAN",
+       "last_name": "PETERS",
+       "covered_position": null
+      },
+      {
+       "first_name": "ANTHONY",
+       "last_name": "CIMINO",
+       "covered_position": "Financial Services Committee (Aug 2007-Feb 2012)"
+      },
+      {
+       "first_name": "BENJAMIN",
+       "last_name": "MERKEL",
+       "covered_position": "Special Asst, President and Senate Liaison (Jan 2024 - Jan 2025); Leg Director, Sen. Murray (May 2019 - Feb 2024); Leg Asst, Sen. Murray (Mar 2015 - Apr 2019); Leg Aide, Sen. Murray (June 2012 - Feb 2015); Staff Asst, Sen. Murray (Feb 2012-June 2012)"
+      },
+      {
+       "first_name": "JUSTIN",
+       "last_name": "MATURO",
+       "covered_position": "DepCOS RepTran(Jan25Jan26);SpAsst USDOD(May24Jan25);DepCOS RepTakano(Jun23May24);LDir RepTakano(Aug18Jun23);LAsst RepJohnson(Sep15Aug18);LAsst RepJohnson(Aug11Jun14);SAsst RepJohnson(Feb11Aug11);Int USHouseCmte(Jan10May10);Int RepEngel(Aug07Apr08)"
+      }
+     ]
+    },
+    {
+     "general_issue_code_display": "Defense",
+     "description": "Matters related to Artificial Intelligence Reliability, Infrastructure and National Security Matters related to Export Controls and Distillation Matters related to Artificial Intelligence Legislation, Regulations and Standards Matters related to Artificial Intelligence Energy Infrastructure Matters related to Artificial Intelligence Supply Chain, Interconnection, Permitting BIS-2025-0001: Artificial Intelligence Diffusion Rule and Export Controls Matters related to Artificial Intelligence Procurement, DOW Procurement, Supply Chain Risk and Acceptable Use Policy Matters related to Artificial Intelligence and National Security H.R.6875 - AI OVERWATCH Act; matters related to export controls and model distillation FY2027 National Defense Authorization Act and Defense Appropriations; provisions related to Artificial Intelligence national security and DOW acceptable use policy FY2027 U.S. Government Budget; matters related to U.S. Census Bureau, Food and Drug Administration, Bureau of Labor Statistics, and DoE Genesis Mission Funding",
+     "lobbyists": [
+      {
+       "first_name": "MARY",
+       "last_name": "CROGHAN",
+       "covered_position": null
+      },
+      {
+       "first_name": "LEAH",
+       "last_name": "GRAHAM",
+       "covered_position": null
+      },
+      {
+       "first_name": "JARED",
+       "last_name": "POWELL",
+       "covered_position": null
+      },
+      {
+       "first_name": "BRIAN",
+       "last_name": "PETERS",
+       "covered_position": null
+      },
+      {
+       "first_name": "ANTHONY",
+       "last_name": "CIMINO",
+       "covered_position": "Financial Services Committee (Aug 2007-Feb 2012)"
+      },
+      {
+       "first_name": "BENJAMIN",
+       "last_name": "MERKEL",
+       "covered_position": "Special Asst, President and Senate Liaison (Jan 2024 - Jan 2025); Leg Director, Sen. Murray (May 2019 - Feb 2024); Leg Asst, Sen. Murray (Mar 2015 - Apr 2019); Leg Aide, Sen. Murray (June 2012 - Feb 2015); Staff Asst, Sen. Murray (Feb 2012-June 2012)"
+      },
+      {
+       "first_name": "JUSTIN",
+       "last_name": "MATURO",
+       "covered_position": "DepCOS RepTran(Jan25Jan26);SpAsst USDOD(May24Jan25);DepCOS RepTakano(Jun23May24);LDir RepTakano(Aug18Jun23);LAsst RepJohnson(Sep15Aug18);LAsst RepJohnson(Aug11Jun14);SAsst RepJohnson(Feb11Aug11);Int USHouseCmte(Jan10May10);Int RepEngel(Aug07Apr08)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "filing_uuid": "5bff38a9-0656-42de-a27e-7958ec1f5005",
+   "filing_type_display": "1st Quarter - Report",
+   "filing_year": 2026,
+   "filing_period": "first_quarter",
+   "dt_posted": "2026-04-20T23:26:10-04:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/5bff38a9-0656-42de-a27e-7958ec1f5005/print/",
+   "registrant": "TOWER 19",
+   "client": "AQUIA GROUP ON BEHALF OF ANTHROPIC, PBC",
+   "client_general_description": "Government affairs and consulting firm on behalf of AI Safety and Research Firm",
+   "client_effective_date": "2023-01-23",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Science/Technology",
+     "description": "Issues related to Artificial Intelligence, generally;",
+     "lobbyists": [
+      {
+       "first_name": "JED",
+       "last_name": "BHUTA",
+       "covered_position": "NC-11- Legislative Director; TN-8- Legislative Assistant; Senate FL- Staff Assistant"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "filing_uuid": "8db3955e-600c-4e0a-8944-91a7878ae110",
+   "filing_type_display": "2nd Quarter - Report",
+   "filing_year": 2026,
+   "filing_period": "second_quarter",
+   "dt_posted": "2026-07-14T12:47:00-04:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/8db3955e-600c-4e0a-8944-91a7878ae110/print/",
+   "registrant": "BALLARD PARTNERS",
+   "client": "ANTHROPIC, PBC",
+   "client_general_description": "AI company",
+   "client_effective_date": "2026-03-09",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Defense",
+     "description": "Advocacy regarding DOW procurement.",
+     "lobbyists": [
+      {
+       "first_name": "BRIAN",
+       "last_name": "BALLARD",
+       "covered_position": null
+      },
+      {
+       "first_name": "SYLVESTER",
+       "last_name": "LUKIS",
+       "covered_position": null
+      },
+      {
+       "first_name": "MICAH",
+       "last_name": "KETCHEL",
+       "covered_position": "Senior Advisor, State Dept. 2025; Special Assistant to the President & Senior Advisor to the NSA, White House 2025;Chief of Staff, US Rep. Mike Waltz 2019-2025;Counsel, House Vet. Affairs Comm. 2011-2012;Staff Assistant, House Vet.AffairsComm.2011"
+      },
+      {
+       "first_name": "RICHARD",
+       "last_name": "HASELWOOD",
+       "covered_position": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "filing_uuid": "038ace8c-a981-4a85-91b2-a1bc556ab8dd",
+   "filing_type_display": "2nd Quarter - Report",
+   "filing_year": 2026,
+   "filing_period": "second_quarter",
+   "dt_posted": "2026-07-17T17:10:21-04:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/038ace8c-a981-4a85-91b2-a1bc556ab8dd/print/",
+   "registrant": "KOUNTOUPES DENHAM CARR & REID, LLC",
+   "client": "ANTHROPIC, PBC",
+   "client_general_description": "Artificial Intelligence",
+   "client_effective_date": "2025-12-17",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Budget/Appropriations",
+     "description": "Issues related to artificial intelligence in the Fiscal Year 2027 Appropriations bills.",
+     "lobbyists": [
+      {
+       "first_name": "MJ",
+       "last_name": "KENNY",
+       "covered_position": null
+      },
+      {
+       "first_name": "LESLIE",
+       "last_name": "ZELENKO",
+       "covered_position": null
+      }
+     ]
+    },
+    {
+     "general_issue_code_display": "Science/Technology",
+     "description": "Issues relating to safety, development, economic impact, and use of artificial intelligence.",
+     "lobbyists": [
+      {
+       "first_name": "LISA",
+       "last_name": "KOUNTOUPES",
+       "covered_position": null
+      },
+      {
+       "first_name": "LESLIE",
+       "last_name": "ZELENKO",
+       "covered_position": null
+      },
+      {
+       "first_name": "MJ",
+       "last_name": "KENNY",
+       "covered_position": null
+      },
+      {
+       "first_name": "DAVID",
+       "last_name": "PELUSO",
+       "covered_position": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "filing_uuid": "94ed28d3-d272-40ba-994d-34045d92c6da",
+   "filing_type_display": "2nd Quarter - Report",
+   "filing_year": 2026,
+   "filing_period": "second_quarter",
+   "dt_posted": "2026-07-19T13:17:29-04:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/94ed28d3-d272-40ba-994d-34045d92c6da/print/",
+   "registrant": "CONTINENTAL STRATEGY, LLC",
+   "client": "ANTHROPIC, PBC",
+   "client_general_description": "AI safety and research company, to build reliable, interpretable, and steerable AI systems",
+   "client_effective_date": "2025-04-24",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Science/Technology",
+     "description": "AI development and national security",
+     "lobbyists": [
+      {
+       "first_name": "ALBERTO",
+       "last_name": "MARTINEZ",
+       "covered_position": "Former Chief of Staff to Marco Rubio"
+      },
+      {
+       "first_name": "PAUL",
+       "last_name": "CALKINS",
+       "covered_position": null
+      },
+      {
+       "first_name": "CARLOS",
+       "last_name": "TRUJILLO",
+       "covered_position": "Former US OAS Ambassador"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "filing_uuid": "049ae75f-8e37-4de2-8d0b-0010cef2fc17",
+   "filing_type_display": "2nd Quarter - Report",
+   "filing_year": 2026,
+   "filing_period": "second_quarter",
+   "dt_posted": "2026-07-19T20:21:47-04:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/049ae75f-8e37-4de2-8d0b-0010cef2fc17/print/",
+   "registrant": "THORN RUN PARTNERS",
+   "client": "ANTHROPIC PBC",
+   "client_general_description": "AI safety and research company.",
+   "client_effective_date": "2025-12-01",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Computer Industry",
+     "description": "Artificial intelligence (AI) safety initiatives.",
+     "lobbyists": [
+      {
+       "first_name": "STUART",
+       "last_name": "CHAPMAN",
+       "covered_position": "Chief of Staff, Representative Carolyn McCarthy; Chief of Staff, Representative Zack Space; Press Secretary, Senator Jay Rockefeller; Press Secretary, Representative Barbara Lee"
+      },
+      {
+       "first_name": "ADRIAN",
+       "last_name": "JEWETT",
+       "covered_position": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "filing_uuid": "eae91755-71b5-4876-89fa-b65a1e0fb75a",
+   "filing_type_display": "2nd Quarter - Report",
+   "filing_year": 2026,
+   "filing_period": "second_quarter",
+   "dt_posted": "2026-07-19T21:37:56-04:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/eae91755-71b5-4876-89fa-b65a1e0fb75a/print/",
+   "registrant": "AQUIA GROUP INC.",
+   "client": "ANTHROPIC, PBC",
+   "client_general_description": "AI safety and research company",
+   "client_effective_date": "2023-01-23",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Science/Technology",
+     "description": "Artificial Intelligence Issues in the FY27 Appropriations and FY27 NDAA Export Control issues - H.R.6875 - AI OVERWATCH Act",
+     "lobbyists": [
+      {
+       "first_name": "RYAN",
+       "last_name": "DATTILO",
+       "covered_position": "Counsel, House Judiciary Committee, Regulatory Reform, Commercial and Antitrust Law Subcommittee (2017-2018) Senior Counsel, Senate Judiciary Committee (2018-2019) Chief Counsel for Antitrust and Bankruptcy, Senate Judiciary (2019 -2021)"
+      },
+      {
+       "first_name": "STONEY",
+       "last_name": "BURKE",
+       "covered_position": "Legislative Assistant, Rep. Chet Edwards (2006-2008) Chief of Staff, Rep. Will Hurd (2015-2018)"
+      },
+      {
+       "first_name": "AUSTIN",
+       "last_name": "AGRELLA",
+       "covered_position": "Leg Dir, Rep. Will Hurd (2015-2019) Congressional Liaison, NTIA (2019-2020); Special Asst to the President and Deputy Cabinet Secretary, EEOP (2020-2021); Staff Dir for Cyber Sub, House Homeland (2021-2022); Parliamentarian, House Approps (2022-2024)"
+      },
+      {
+       "first_name": "SARAH",
+       "last_name": "BURKE",
+       "covered_position": "Director of Member Services House Republican Conference (2015-2018), Deputy Chief of Staff Representative Jason Smith (2018-2020), Deputy Staff Director, Energy and Commerce Majority (2020-2025)"
+      },
+      {
+       "first_name": "AUSTIN",
+       "last_name": "HIGGINBOTHAM",
+       "covered_position": "Chief of Staff for Rep. Pat Fallon (June 2024-February 2026), Deputy Chief of Staff for Rep. Mark Alford (March 2023-June 2024), Press Secretary for Rep. Ralph Norman (May 2020-October 2021), Staff Assistant for Sen. Martha McSally (2020)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "filing_uuid": "9389667a-a5ea-4572-bf77-a71207627990",
+   "filing_type_display": "2nd Quarter - Report",
+   "filing_year": 2026,
+   "filing_period": "second_quarter",
+   "dt_posted": "2026-07-20T12:07:40-04:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/9389667a-a5ea-4572-bf77-a71207627990/print/",
+   "registrant": "FIERCE GOVERNMENT RELATIONS",
+   "client": "ANTHROPIC",
+   "client_general_description": "Artificial Intelligence",
+   "client_effective_date": "2025-11-01",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Computer Industry",
+     "description": "Artificial intelligence policy; Impact of artificial intelligence on workforce; Cyber security policy; P.L.115-232 - The Defense Production Act of 1950; Department of War artificial intelligence acceptable use policy; Export controls; S.4456/H.R.6875 - AI OVERWATCH Act; S.4281/H.R.8170 - The MATCH Act; S.1705/H.R.3447 - Chip Security Act; General business issues.",
+     "lobbyists": [
+      {
+       "first_name": "JACOBUS",
+       "last_name": "VREEBURG",
+       "covered_position": null
+      },
+      {
+       "first_name": "KATE",
+       "last_name": "HULL",
+       "covered_position": null
+      },
+      {
+       "first_name": "WILLIAM",
+       "last_name": "BLALOCK",
+       "covered_position": null
+      },
+      {
+       "first_name": "KIRSTEN",
+       "last_name": "CHADWICK",
+       "covered_position": null
+      },
+      {
+       "first_name": "PATRICK",
+       "last_name": "CLIFTON",
+       "covered_position": null
+      },
+      {
+       "first_name": "JAMES",
+       "last_name": "WILLIAMS",
+       "covered_position": "Sen. Finance Cmte: Sr Tax/Econ Policy Adv & Tax/IRS Subcmte Staff Dir | Sen. Thune: Sr Policy/Tax/Trade Policy Adv | Sen. Roberts: Dep Leg Dir/Sr Econ Policy Adv | Sen. Hatch: Dep Leg Dir/Sr Policy Adv | Rep. Marchant: Leg Dir/Sr Policy Adv"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "filing_uuid": "4ebe1bae-e70b-4df7-83d1-bd39890b565c",
+   "filing_type_display": "2nd Quarter - Report",
+   "filing_year": 2026,
+   "filing_period": "second_quarter",
+   "dt_posted": "2026-07-20T13:57:22-04:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/4ebe1bae-e70b-4df7-83d1-bd39890b565c/print/",
+   "registrant": "AVENUE SOLUTIONS",
+   "client": "ANTHROPIC, PBC",
+   "client_general_description": "AI safety and research company that builds frontier AI systems.",
+   "client_effective_date": "2026-01-01",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Computer Industry",
+     "description": "Artificial intelligence (AI) safety and wellbeing initiatives.",
+     "lobbyists": [
+      {
+       "first_name": "JORDAN",
+       "last_name": "LACROSSE",
+       "covered_position": null
+      },
+      {
+       "first_name": "AMY",
+       "last_name": "TEJRAL",
+       "covered_position": null
+      }
+     ]
+    },
+    {
+     "general_issue_code_display": "Defense",
+     "description": "Issues relating to the application of AI acceptable use policies",
+     "lobbyists": [
+      {
+       "first_name": "JORDAN",
+       "last_name": "LACROSSE",
+       "covered_position": null
+      },
+      {
+       "first_name": "AMY",
+       "last_name": "TEJRAL",
+       "covered_position": null
+      }
+     ]
+    },
+    {
+     "general_issue_code_display": "Science/Technology",
+     "description": "Issues relating to safety, development and use of artificial intelligence.",
+     "lobbyists": [
+      {
+       "first_name": "JORDAN",
+       "last_name": "LACROSSE",
+       "covered_position": null
+      },
+      {
+       "first_name": "TRACY",
+       "last_name": "SPICER",
+       "covered_position": null
+      },
+      {
+       "first_name": "AMY",
+       "last_name": "TEJRAL",
+       "covered_position": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "filing_uuid": "e9f20834-c97d-47da-bf85-890683dca9f1",
+   "filing_type_display": "2nd Quarter - Report",
+   "filing_year": 2026,
+   "filing_period": "second_quarter",
+   "dt_posted": "2026-07-20T15:33:31-04:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/e9f20834-c97d-47da-bf85-890683dca9f1/print/",
+   "registrant": "NAVIGATORS GLOBAL LLC (FORMERLY DC NAVIGATORS, LLC)",
+   "client": "ANTHROPIC PBC",
+   "client_general_description": "Artificial intelligence safety and research company.",
+   "client_effective_date": "2026-02-11",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Science/Technology",
+     "description": "General issues related to artificial intelligence policy.",
+     "lobbyists": [
+      {
+       "first_name": "CHRISTOPHER",
+       "last_name": "COX",
+       "covered_position": null
+      },
+      {
+       "first_name": "ANDY",
+       "last_name": "KEISER",
+       "covered_position": null
+      },
+      {
+       "first_name": "RYAN",
+       "last_name": "BERGER",
+       "covered_position": null
+      },
+      {
+       "first_name": "SARAH",
+       "last_name": "(BEATTY) ROGERS",
+       "covered_position": null
+      },
+      {
+       "first_name": "JAMES",
+       "last_name": "CARTER",
+       "covered_position": null
+      }
+     ]
+    },
+    {
+     "general_issue_code_display": "Computer Industry",
+     "description": "General issues related to artificial intelligence policy.",
+     "lobbyists": [
+      {
+       "first_name": "CHRISTOPHER",
+       "last_name": "COX",
+       "covered_position": null
+      },
+      {
+       "first_name": "ANDY",
+       "last_name": "KEISER",
+       "covered_position": null
+      },
+      {
+       "first_name": "RYAN",
+       "last_name": "BERGER",
+       "covered_position": null
+      },
+      {
+       "first_name": "SARAH",
+       "last_name": "(BEATTY) ROGERS",
+       "covered_position": null
+      },
+      {
+       "first_name": "JAMES",
+       "last_name": "CARTER",
+       "covered_position": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "filing_uuid": "812e5787-90df-48ef-a801-500468d63047",
+   "filing_type_display": "2nd Quarter - Report",
+   "filing_year": 2026,
+   "filing_period": "second_quarter",
+   "dt_posted": "2026-07-20T20:52:04-04:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/812e5787-90df-48ef-a801-500468d63047/print/",
+   "registrant": "ANTHROPIC",
+   "client": "ANTHROPIC",
+   "client_general_description": "Anthropic is an AI safety and research company that builds frontier AI systems.",
+   "client_effective_date": "2024-03-19",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Computer Industry",
+     "description": "Matters related to Artificial Intelligence, Reliability, Cybersecurity, Infrastructure and National Security Matters related to Artificial Intelligence Workforce and Economy Matters related to Artificial Intelligence Legislation, Regulations and Standards Matters related to Export Controls and Distillation Matters related to Artificial Intelligence Energy Infrastructure Matters related to Artificial Intelligence in Health Care Matters related to Artificial Intelligence Procurement, DOW Procurement, Supply Chain Risk and Acceptable Use Policy Matters related to Artificial Intelligence Oversight Matters related to Artificial Intelligence Distillation BIS-2025-0001: Artificial Intelligence Diffusion Rule and Export Controls H.R.8170 - MATCH Act; matters related to export controls H.R.6875 - AI OVERWATCH Act; matters related to export controls and distillation S.3062 - GUARD Act; provisions related to Artificial Intelligence H.R.7757 - KIDS Act; provisions related to Artificial Intelligence and Kids Online Safety Package FY2027 National Defense Authorization Act; provisions related to Artificial Intelligence, national security, export controls, Defense Production Act reauthorization FY2027 U.S. Government Budget; provisions related to Artificial Intelligence, DoE Genesis Funding S.4707 - Responsible Artificial Intelligence Defense Act of 2026; matters related to Artificial Intelligence S.4656 - Secure and Accountable Military AI Act of 2026; provisions related to Artificial Intelligence S.4615 - Intelligence Authorization Act for Fiscal Year 2027; provisions related to Artificial Intelligence S.1705 - Chip Security Act; provisions related to Artificial Intelligence S.4476 - Workforce Transparency Act of 2026; provisions related to Artificial Intelligence S.4046 - Economy of the Future Commission Act of 2026; provisions related to Artificial Intelligence S.3108 - AI-Related Job Impacts Clarity Act; provisions related to Artificial Intelligence S. 4728 - Combat Emerging Threats to Critical Infrastructure Act; provisions related to Artificial Intelligence AI National Security Safeguards Act; provisions related to Artificial Intelligence",
+     "lobbyists": [
+      {
+       "first_name": "MARY",
+       "last_name": "CROGHAN",
+       "covered_position": null
+      },
+      {
+       "first_name": "LEAH",
+       "last_name": "GRAHAM",
+       "covered_position": null
+      },
+      {
+       "first_name": "JARED",
+       "last_name": "POWELL",
+       "covered_position": null
+      },
+      {
+       "first_name": "ANTHONY",
+       "last_name": "CIMINO",
+       "covered_position": null
+      },
+      {
+       "first_name": "BENJAMIN",
+       "last_name": "MERKEL",
+       "covered_position": null
+      },
+      {
+       "first_name": "JUSTIN",
+       "last_name": "MATURO",
+       "covered_position": null
+      },
+      {
+       "first_name": "BRIAN",
+       "last_name": "PETERS",
+       "covered_position": null
+      }
+     ]
+    },
+    {
+     "general_issue_code_display": "Science/Technology",
+     "description": "Matters related to Artificial Intelligence, Reliability, Cybersecurity, Infrastructure and National Security Matters related to Artificial Intelligence Workforce and Economy Matters related to Artificial Intelligence Legislation, Regulations and Standards Matters related to Export Controls and Distillation Matters related to Artificial Intelligence Energy Infrastructure Matters related to Artificial Intelligence in Health Care Matters related to Artificial Intelligence Procurement, DOW Procurement, Supply Chain Risk and Acceptable Use Policy Matters related to Artificial Intelligence Oversight Matters related to Artificial Intelligence Distillation BIS-2025-0001: Artificial Intelligence Diffusion Rule and Export Controls H.R.8170 - MATCH Act; matters related to export controls H.R.6875 - AI OVERWATCH Act; matters related to export controls and distillation S.3062 - GUARD Act; provisions related to Artificial Intelligence H.R.7757 - KIDS Act; provisions related to Artificial Intelligence and Kids Online Safety Package FY2027 National Defense Authorization Act; provisions related to Artificial Intelligence, national security, export controls, Defense Production Act reauthorization FY2027 U.S. Government Budget; provisions related to Artificial Intelligence, DoE Genesis Funding S.4707 - Responsible Artificial Intelligence Defense Act of 2026; matters related to Artificial Intelligence S.4656 - Secure and Accountable Military AI Act of 2026; provisions related to Artificial Intelligence S.4615 - Intelligence Authorization Act for Fiscal Year 2027; provisions related to Artificial Intelligence S.1705 - Chip Security Act; provisions related to Artificial Intelligence S.4476 - Workforce Transparency Act of 2026; provisions related to Artificial Intelligence S.4046 - Economy of the Future Commission Act of 2026; provisions related to Artificial Intelligence S.3108 - AI-Related Job Impacts Clarity Act; provisions related to Artificial Intelligence S. 4728 - Combat Emerging Threats to Critical Infrastructure Act; provisions related to Artificial Intelligence AI National Security Safeguards Act; provisions related to Artificial Intelligence",
+     "lobbyists": [
+      {
+       "first_name": "MARY",
+       "last_name": "CROGHAN",
+       "covered_position": null
+      },
+      {
+       "first_name": "LEAH",
+       "last_name": "GRAHAM",
+       "covered_position": null
+      },
+      {
+       "first_name": "JARED",
+       "last_name": "POWELL",
+       "covered_position": null
+      },
+      {
+       "first_name": "ANTHONY",
+       "last_name": "CIMINO",
+       "covered_position": null
+      },
+      {
+       "first_name": "BENJAMIN",
+       "last_name": "MERKEL",
+       "covered_position": null
+      },
+      {
+       "first_name": "JUSTIN",
+       "last_name": "MATURO",
+       "covered_position": null
+      },
+      {
+       "first_name": "BRIAN",
+       "last_name": "PETERS",
+       "covered_position": null
+      }
+     ]
+    },
+    {
+     "general_issue_code_display": "Defense",
+     "description": "Matters related to Artificial Intelligence, Reliability, Cybersecurity, Infrastructure and National Security Matters related to Artificial Intelligence Legislation, Regulations and Standards Matters related to Export Controls and Distillation Matters related to Artificial Intelligence Energy Infrastructure Matters related to Artificial Intelligence Procurement, DOW Procurement, Supply Chain Risk and Acceptable Use Policy Matters related to Artificial Intelligence Oversight Matters related to Artificial Intelligence Distillation BIS-2025-0001: Artificial Intelligence Diffusion Rule and Export Controls H.R.8170 - MATCH Act; matters related to export controls H.R.6875 - AI OVERWATCH Act; matters related to export controls and distillation FY2027 National Defense Authorization Act; provisions related to Artificial Intelligence, national security, export controls, Defense Production Act reauthorization FY2027 U.S. Government Budget; provisions related to Artificial Intelligence, DoE Genesis Funding S.4707 - Responsible Artificial Intelligence Defense Act of 2026; matters related to Artificial Intelligence S.4656 - Secure and Accountable Military AI Act of 2026; provisions related to Artificial Intelligence S.4615 - Intelligence Authorization Act for Fiscal Year 2027; provisions related to Artificial Intelligence S.1705 - Chip Security Act; provisions related to Artificial Intelligence S. 4728 - Combat Emerging Threats to Critical Infrastructure Act; provisions related to Artificial Intelligence AI National Security Safeguards Act; provisions related to Artificial Intelligence",
+     "lobbyists": [
+      {
+       "first_name": "MARY",
+       "last_name": "CROGHAN",
+       "covered_position": null
+      },
+      {
+       "first_name": "BENJAMIN",
+       "last_name": "MERKEL",
+       "covered_position": null
+      },
+      {
+       "first_name": "JUSTIN",
+       "last_name": "MATURO",
+       "covered_position": null
+      },
+      {
+       "first_name": "LEAH",
+       "last_name": "GRAHAM",
+       "covered_position": null
+      },
+      {
+       "first_name": "JARED",
+       "last_name": "POWELL",
+       "covered_position": null
+      },
+      {
+       "first_name": "ANTHONY",
+       "last_name": "CIMINO",
+       "covered_position": null
+      },
+      {
+       "first_name": "BRIAN",
+       "last_name": "PETERS",
+       "covered_position": null
+      }
+     ]
+    },
+    {
+     "general_issue_code_display": "Health Issues",
+     "description": "Matters related to Artificial Intelligence in Health Care",
+     "lobbyists": [
+      {
+       "first_name": "JARED",
+       "last_name": "POWELL",
+       "covered_position": null
+      },
+      {
+       "first_name": "ANTHONY",
+       "last_name": "CIMINO",
+       "covered_position": null
+      },
+      {
+       "first_name": "LEAH",
+       "last_name": "GRAHAM",
+       "covered_position": null
+      }
+     ]
+    },
+    {
+     "general_issue_code_display": "Consumer Issues/Safety/Products",
+     "description": "H.R.7757 - KIDS Act; provisions related to Artificial Intelligence and Kids Online Safety Package S.3062 - GUARD Act; provisions related to Artificial Intelligence",
+     "lobbyists": [
+      {
+       "first_name": "LEAH",
+       "last_name": "GRAHAM",
+       "covered_position": null
+      },
+      {
+       "first_name": "ANTHONY",
+       "last_name": "CIMINO",
+       "covered_position": null
+      }
+     ]
+    },
+    {
+     "general_issue_code_display": "Energy/Nuclear",
+     "description": "Matters related to Artificial Intelligence Energy Infrastructure",
+     "lobbyists": [
+      {
+       "first_name": "JARED",
+       "last_name": "POWELL",
+       "covered_position": null
+      },
+      {
+       "first_name": "JUSTIN",
+       "last_name": "MATURO",
+       "covered_position": null
+      },
+      {
+       "first_name": "ANTHONY",
+       "last_name": "CIMINO",
+       "covered_position": null
+      }
+     ]
+    },
+    {
+     "general_issue_code_display": "Labor Issues/Antitrust/Workplace",
+     "description": "Matters related to Artificial Intelligence Workforce and Economy S.4476 - Workforce Transparency Act of 2026; provisions related to Artificial Intelligence S.4046 - Economy of the Future Commission Act of 2026; provisions related to Artificial Intelligence S.3108 - AI-Related Job Impacts Clarity Act; provisions related to Artificial Intelligence",
+     "lobbyists": [
+      {
+       "first_name": "LEAH",
+       "last_name": "GRAHAM",
+       "covered_position": null
+      },
+      {
+       "first_name": "JARED",
+       "last_name": "POWELL",
+       "covered_position": null
+      },
+      {
+       "first_name": "JUSTIN",
+       "last_name": "MATURO",
+       "covered_position": null
+      },
+      {
+       "first_name": "BENJAMIN",
+       "last_name": "MERKEL",
+       "covered_position": null
+      },
+      {
+       "first_name": "ANTHONY",
+       "last_name": "CIMINO",
+       "covered_position": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "filing_uuid": "398ea05d-8027-49d7-910d-a7d2ae768250",
+   "filing_type_display": "2nd Quarter - Report",
+   "filing_year": 2026,
+   "filing_period": "second_quarter",
+   "dt_posted": "2026-07-20T22:43:07-04:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/398ea05d-8027-49d7-910d-a7d2ae768250/print/",
+   "registrant": "TOWER 19",
+   "client": "AQUIA GROUP ON BEHALF OF ANTHROPIC, PBC",
+   "client_general_description": "Government affairs and consulting firm on behalf of AI Safety and Research Firm",
+   "client_effective_date": "2023-01-23",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Science/Technology",
+     "description": "Issues related to Artificial Intelligence, generally;",
+     "lobbyists": [
+      {
+       "first_name": "JED",
+       "last_name": "BHUTA",
+       "covered_position": "NC-11- Legislative Director; TN-8- Legislative Assistant; Senate FL- Staff Assistant"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "filing_uuid": "53c96e3d-6604-4e42-91bb-12f51686106c",
+   "filing_type_display": "3rd Quarter - Report",
+   "filing_year": 2026,
+   "filing_period": "third_quarter",
+   "dt_posted": "2026-10-15T12:40:29-04:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/53c96e3d-6604-4e42-91bb-12f51686106c/print/",
+   "registrant": "KOUNTOUPES DENHAM CARR & REID, LLC",
+   "client": "ANTHROPIC, PBC",
+   "client_general_description": "Artificial Intelligence",
+   "client_effective_date": "2025-12-17",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Science/Technology",
+     "description": "Issues relating to safety, development, economic impact, and use of artificial intelligence.",
+     "lobbyists": [
+      {
+       "first_name": "LISA",
+       "last_name": "KOUNTOUPES",
+       "covered_position": null
+      },
+      {
+       "first_name": "LESLIE",
+       "last_name": "ZELENKO",
+       "covered_position": null
+      },
+      {
+       "first_name": "MJ",
+       "last_name": "KENNY",
+       "covered_position": null
+      },
+      {
+       "first_name": "DAVID",
+       "last_name": "PELUSO",
+       "covered_position": null
+      }
+     ]
+    },
+    {
+     "general_issue_code_display": "Budget/Appropriations",
+     "description": "Issues related to artificial intelligence in the Fiscal Year 2027 Appropriations bills.",
+     "lobbyists": [
+      {
+       "first_name": "MJ",
+       "last_name": "KENNY",
+       "covered_position": null
+      },
+      {
+       "first_name": "LESLIE",
+       "last_name": "ZELENKO",
+       "covered_position": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "filing_uuid": "62079cf1-23ea-4988-918e-c690b0f61217",
+   "filing_type_display": "3rd Quarter - Report",
+   "filing_year": 2026,
+   "filing_period": "third_quarter",
+   "dt_posted": "2026-10-15T20:16:51-04:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/62079cf1-23ea-4988-918e-c690b0f61217/print/",
+   "registrant": "BALLARD PARTNERS",
+   "client": "ANTHROPIC, PBC",
+   "client_general_description": "AI company",
+   "client_effective_date": "2026-03-09",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Defense",
+     "description": "Advocacy regarding US policy regarding AI.",
+     "lobbyists": [
+      {
+       "first_name": "BRIAN",
+       "last_name": "BALLARD",
+       "covered_position": null
+      },
+      {
+       "first_name": "SYLVESTER",
+       "last_name": "LUKIS",
+       "covered_position": null
+      },
+      {
+       "first_name": "MICAH",
+       "last_name": "KETCHEL",
+       "covered_position": "Senior Advisor, State Dept. 2025; Special Assistant to the President & Senior Advisor to the NSA, White House 2025;Chief of Staff, US Rep. Mike Waltz 2019-2025;Counsel, House Vet. Affairs Comm. 2011-2012;Staff Assistant, House Vet.AffairsComm.2011"
+      },
+      {
+       "first_name": "RICHARD",
+       "last_name": "HASELWOOD",
+       "covered_position": null
+      },
+      {
+       "first_name": "AMARYLLIS",
+       "last_name": "FOX KENNEDY",
+       "covered_position": "Clandestine Service Officer, CIA 2003-2009; Deputy Director, National Intelligence 2025-2026; OMB Program Associate Director, Intelligence & International Affairs 2025-2026; President's Intelligence Advisory Board 2025-2026."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "filing_uuid": "7c921e66-2c9a-4838-afc6-82fc4633c673",
+   "filing_type_display": "3rd Quarter - Report",
+   "filing_year": 2026,
+   "filing_period": "third_quarter",
+   "dt_posted": "2026-10-18T21:20:48-04:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/7c921e66-2c9a-4838-afc6-82fc4633c673/print/",
+   "registrant": "AQUIA GROUP INC.",
+   "client": "ANTHROPIC, PBC",
+   "client_general_description": "AI safety and research company",
+   "client_effective_date": "2023-01-23",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Science/Technology",
+     "description": "Artificial Intelligence Issues in the FY27 Appropriations and FY27 NDAA Export Control issues - H.R.6875 - AI OVERWATCH Act; The MATCH Act (Multilateral Alignment of Technology Controls on Hardware Act, H.R. 8170 / S. 4281; The Chip Security Act, H.R. 3447 / S. 1705",
+     "lobbyists": [
+      {
+       "first_name": "RYAN",
+       "last_name": "DATTILO",
+       "covered_position": "Counsel, House Judiciary Committee, Regulatory Reform, Commercial and Antitrust Law Subcommittee (2017-2018) Senior Counsel, Senate Judiciary Committee (2018-2019) Chief Counsel for Antitrust and Bankruptcy, Senate Judiciary (2019 -2021)"
+      },
+      {
+       "first_name": "STONEY",
+       "last_name": "BURKE",
+       "covered_position": "Legislative Assistant, Rep. Chet Edwards (2006-2008) Chief of Staff, Rep. Will Hurd (2015-2018)"
+      },
+      {
+       "first_name": "AUSTIN",
+       "last_name": "AGRELLA",
+       "covered_position": "Leg Dir, Rep. Will Hurd (2015-2019) Congressional Liaison, NTIA (2019-2020); Special Asst to the President and Deputy Cabinet Secretary, EEOP (2020-2021); Staff Dir for Cyber Sub, House Homeland (2021-2022); Parliamentarian, House Approps (2022-2024)"
+      },
+      {
+       "first_name": "SARAH",
+       "last_name": "BURKE",
+       "covered_position": "Director of Member Services House Republican Conference (2015-2018), Deputy Chief of Staff Representative Jason Smith (2018-2020), Deputy Staff Director, Energy and Commerce Majority (2020-2025)"
+      },
+      {
+       "first_name": "AUSTIN",
+       "last_name": "HIGGINBOTHAM",
+       "covered_position": "Chief of Staff for Rep. Pat Fallon (June 2024-February 2026), Deputy Chief of Staff for Rep. Mark Alford (March 2023-June 2024), Press Secretary for Rep. Ralph Norman (May 2020-October 2021), Staff Assistant for Sen. Martha McSally (2020)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "filing_uuid": "abc974e3-a2b3-41a8-aa82-08e2fae4756c",
+   "filing_type_display": "3rd Quarter - Report",
+   "filing_year": 2026,
+   "filing_period": "third_quarter",
+   "dt_posted": "2026-10-19T11:24:58-04:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/abc974e3-a2b3-41a8-aa82-08e2fae4756c/print/",
+   "registrant": "CONTINENTAL STRATEGY, LLC",
+   "client": "ANTHROPIC, PBC",
+   "client_general_description": "AI safety and research company, to build reliable, interpretable, and steerable AI systems",
+   "client_effective_date": "2025-04-24",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Science/Technology",
+     "description": "AI development and national security",
+     "lobbyists": [
+      {
+       "first_name": "CARLOS",
+       "last_name": "TRUJILLO",
+       "covered_position": "Former US OAS Ambassador"
+      },
+      {
+       "first_name": "CAROLINE",
+       "last_name": "FARR",
+       "covered_position": "Senior Advisor, Department of Treasury"
+      },
+      {
+       "first_name": "ALBERTO",
+       "last_name": "MARTINEZ",
+       "covered_position": "Former Chief of Staff to Marco Rubio"
+      },
+      {
+       "first_name": "PAUL",
+       "last_name": "CALKINS",
+       "covered_position": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "filing_uuid": "1643d159-7d88-4054-9411-bac151815127",
+   "filing_type_display": "3rd Quarter - Report",
+   "filing_year": 2026,
+   "filing_period": "third_quarter",
+   "dt_posted": "2026-10-19T15:09:22-04:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/1643d159-7d88-4054-9411-bac151815127/print/",
+   "registrant": "TOWER 19",
+   "client": "AQUIA GROUP ON BEHALF OF ANTHROPIC, PBC",
+   "client_general_description": "Government affairs and consulting firm on behalf of AI Safety and Research Firm",
+   "client_effective_date": "2023-01-23",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Science/Technology",
+     "description": "Issues related to Artificial Intelligence, generally;",
+     "lobbyists": [
+      {
+       "first_name": "JED",
+       "last_name": "BHUTA",
+       "covered_position": "NC-11- Legislative Director; TN-8- Legislative Assistant; Senate FL- Staff Assistant"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

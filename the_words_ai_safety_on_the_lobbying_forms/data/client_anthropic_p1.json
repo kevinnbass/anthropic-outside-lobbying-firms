@@ -1,0 +1,826 @@
+{
+ "cut_from": {
+  "address": "https://lda.gov/api/v1/filings/?client_name=anthropic&ordering=dt_posted&page=1&page_size=25",
+  "read_utc": "2026-12-24T06:14:27Z",
+  "bytes": 82429,
+  "sha256": "66e90a9ca4093da558215f085365a5da997e1b6fb7d6f7e49a2e2f5b9c910174"
+ },
+ "count": 80,
+ "results": [
+  {
+   "filing_uuid": "824de74a-8545-4798-83dc-ff84b4621082",
+   "filing_type_display": "Registration",
+   "filing_year": 2023,
+   "filing_period": "first_quarter",
+   "dt_posted": "2023-03-02T15:25:52-05:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/824de74a-8545-4798-83dc-ff84b4621082/print/",
+   "registrant": "AQUIA GROUP INC.",
+   "client": "ANTHROPIC, PBC",
+   "client_general_description": "AI safety and research company",
+   "client_effective_date": "2023-01-23",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Computer Industry",
+     "description": "Issues related to AI research and safety.",
+     "lobbyists": [
+      {
+       "first_name": "STONEY",
+       "last_name": "BURKE",
+       "covered_position": "Chief of Staff, Rep. Will Hurd (2015-2018); Legislative Assistant, Rep. Chet Edwards (2006-2008)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "filing_uuid": "f90cf8c2-deb6-4c57-b9e6-15ea79c961fb",
+   "filing_type_display": "Registration",
+   "filing_year": 2023,
+   "filing_period": "first_quarter",
+   "dt_posted": "2023-03-06T15:10:46-05:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/f90cf8c2-deb6-4c57-b9e6-15ea79c961fb/print/",
+   "registrant": "TOWER 19",
+   "client": "AQUIA GROUP ON BEHALF OF ANTHROPIC, PBC",
+   "client_general_description": "Government affairs and consulting firm on behalf of AI Safety and Research Firm",
+   "client_effective_date": "2023-01-23",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Computer Industry",
+     "description": "Issues related to AI research and safety.",
+     "lobbyists": [
+      {
+       "first_name": "JED",
+       "last_name": "BHUTA",
+       "covered_position": "NC-11- Legislative Director; TN-8- Legislative Assistant; Senate FL- Staff Assistant"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "filing_uuid": "d336367a-b4c0-4ef7-98a4-71f4cd844d76",
+   "filing_type_display": "1st Quarter - Report",
+   "filing_year": 2023,
+   "filing_period": "first_quarter",
+   "dt_posted": "2023-04-20T21:18:12-04:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/d336367a-b4c0-4ef7-98a4-71f4cd844d76/print/",
+   "registrant": "AQUIA GROUP INC.",
+   "client": "ANTHROPIC, PBC",
+   "client_general_description": "AI safety and research company",
+   "client_effective_date": "2023-01-23",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Defense",
+     "description": "Issues related to Artificial Intelligence in the FY24 National Defense Authorization Act.",
+     "lobbyists": [
+      {
+       "first_name": "RYAN",
+       "last_name": "DATTILO",
+       "covered_position": "Counsel, House Judiciary Committee, Regulatory Reform, Commercial and Antitrust Law Subcommittee (2017-2018) Senior Counsel, Senate Judiciary Committee (2018-2019) Chief Counsel for Antitrust and Bankruptcy, Senate Judiciary (2019 -2021)"
+      },
+      {
+       "first_name": "STONEY",
+       "last_name": "BURKE",
+       "covered_position": "Legislative Assistant, Rep. Chet Edwards (2006-2008) Chief of Staff, Rep. Will Hurd (2015-2018)"
+      }
+     ]
+    },
+    {
+     "general_issue_code_display": "Science/Technology",
+     "description": "Issues related to Artificial Intelligence and increased funding for NIST in the FY24 Commerce, Justice, State Appropriations Bill.",
+     "lobbyists": [
+      {
+       "first_name": "RYAN",
+       "last_name": "DATTILO",
+       "covered_position": "Counsel, House Judiciary Committee, Regulatory Reform, Commercial and Antitrust Law Subcommittee (2017-2018) Senior Counsel, Senate Judiciary Committee (2018-2019) Chief Counsel for Antitrust and Bankruptcy, Senate Judiciary (2019 -2021)"
+      },
+      {
+       "first_name": "STONEY",
+       "last_name": "BURKE",
+       "covered_position": "Legislative Assistant, Rep. Chet Edwards (2006-2008) Chief of Staff, Rep. Will Hurd (2015-2018)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "filing_uuid": "5db34ca2-7ffb-415d-8052-f58363d4dc50",
+   "filing_type_display": "1st Quarter - Report",
+   "filing_year": 2023,
+   "filing_period": "first_quarter",
+   "dt_posted": "2023-04-21T07:48:55-04:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/5db34ca2-7ffb-415d-8052-f58363d4dc50/print/",
+   "registrant": "TOWER 19",
+   "client": "AQUIA GROUP ON BEHALF OF ANTHROPIC, PBC",
+   "client_general_description": "Government affairs and consulting firm on behalf of AI Safety and Research Firm",
+   "client_effective_date": "2023-01-23",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Science/Technology",
+     "description": "Issues related to Artificial Intelligence, generally; increased funding for NIST in the FY24 Commerce, Justice, State Appropriations Bill.",
+     "lobbyists": [
+      {
+       "first_name": "JED",
+       "last_name": "BHUTA",
+       "covered_position": "NC-11- Legislative Director; TN-8- Legislative Assistant; Senate FL- Staff Assistant"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "filing_uuid": "b660ab90-acc4-43df-8c79-b37f1906a92a",
+   "filing_type_display": "2nd Quarter - Report",
+   "filing_year": 2023,
+   "filing_period": "second_quarter",
+   "dt_posted": "2023-07-20T16:33:38-04:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/b660ab90-acc4-43df-8c79-b37f1906a92a/print/",
+   "registrant": "TOWER 19",
+   "client": "AQUIA GROUP ON BEHALF OF ANTHROPIC, PBC",
+   "client_general_description": "Government affairs and consulting firm on behalf of AI Safety and Research Firm",
+   "client_effective_date": "2023-01-23",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Science/Technology",
+     "description": "Issues related to Artificial Intelligence, generally; increased funding for NIST in the FY24 Commerce, Justice, State Appropriations Bill.",
+     "lobbyists": [
+      {
+       "first_name": "JED",
+       "last_name": "BHUTA",
+       "covered_position": "NC-11- Legislative Director; TN-8- Legislative Assistant; Senate FL- Staff Assistant"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "filing_uuid": "fb186278-c30e-468f-ab11-d6a8b4d03323",
+   "filing_type_display": "2nd Quarter - Report",
+   "filing_year": 2023,
+   "filing_period": "second_quarter",
+   "dt_posted": "2023-07-20T21:37:51-04:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/fb186278-c30e-468f-ab11-d6a8b4d03323/print/",
+   "registrant": "AQUIA GROUP INC.",
+   "client": "ANTHROPIC, PBC",
+   "client_general_description": "AI safety and research company",
+   "client_effective_date": "2023-01-23",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Science/Technology",
+     "description": "Issues related to Artificial Intelligence and increased funding for NIST in the FY24 Commerce, Justice, State Appropriations Bill (S. 2321)",
+     "lobbyists": [
+      {
+       "first_name": "RYAN",
+       "last_name": "DATTILO",
+       "covered_position": "Counsel, House Judiciary Committee, Regulatory Reform, Commercial and Antitrust Law Subcommittee (2017-2018) Senior Counsel, Senate Judiciary Committee (2018-2019) Chief Counsel for Antitrust and Bankruptcy, Senate Judiciary (2019 -2021)"
+      },
+      {
+       "first_name": "STONEY",
+       "last_name": "BURKE",
+       "covered_position": "Legislative Assistant, Rep. Chet Edwards (2006-2008) Chief of Staff, Rep. Will Hurd (2015-2018)"
+      }
+     ]
+    },
+    {
+     "general_issue_code_display": "Defense",
+     "description": "Issues related to Artificial Intelligence in the FY24 National Defense Authorization Act (H.R 2670 & S. 2226)",
+     "lobbyists": [
+      {
+       "first_name": "RYAN",
+       "last_name": "DATTILO",
+       "covered_position": "Counsel, House Judiciary Committee, Regulatory Reform, Commercial and Antitrust Law Subcommittee (2017-2018) Senior Counsel, Senate Judiciary Committee (2018-2019) Chief Counsel for Antitrust and Bankruptcy, Senate Judiciary (2019 -2021)"
+      },
+      {
+       "first_name": "STONEY",
+       "last_name": "BURKE",
+       "covered_position": "Legislative Assistant, Rep. Chet Edwards (2006-2008) Chief of Staff, Rep. Will Hurd (2015-2018)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "filing_uuid": "0698f7f0-5485-46a6-893f-83e1004e1249",
+   "filing_type_display": "3rd Quarter - Report",
+   "filing_year": 2023,
+   "filing_period": "third_quarter",
+   "dt_posted": "2023-10-20T09:16:41-04:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/0698f7f0-5485-46a6-893f-83e1004e1249/print/",
+   "registrant": "AQUIA GROUP INC.",
+   "client": "ANTHROPIC, PBC",
+   "client_general_description": "AI safety and research company",
+   "client_effective_date": "2023-01-23",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Science/Technology",
+     "description": "Issues related to Artificial Intelligence and increased funding for NIST in the FY24 Commerce, Justice, State Appropriations Bill (S. 2321) S. 2714/H.R. 5077 - Creating Resources for Every American To Experiment with Artificial Intelligence Act of 2023 (CREATE AI ACT)",
+     "lobbyists": [
+      {
+       "first_name": "RYAN",
+       "last_name": "DATTILO",
+       "covered_position": "Counsel, House Judiciary Committee, Regulatory Reform, Commercial and Antitrust Law Subcommittee (2017-2018) Senior Counsel, Senate Judiciary Committee (2018-2019) Chief Counsel for Antitrust and Bankruptcy, Senate Judiciary (2019 -2021)"
+      },
+      {
+       "first_name": "STONEY",
+       "last_name": "BURKE",
+       "covered_position": "Legislative Assistant, Rep. Chet Edwards (2006-2008) Chief of Staff, Rep. Will Hurd (2015-2018)"
+      }
+     ]
+    },
+    {
+     "general_issue_code_display": "Defense",
+     "description": "Issues related to Artificial Intelligence in the FY24 National Defense Authorization Act (H.R 2670 & S. 2226)",
+     "lobbyists": [
+      {
+       "first_name": "STONEY",
+       "last_name": "BURKE",
+       "covered_position": "Legislative Assistant, Rep. Chet Edwards (2006-2008) Chief of Staff, Rep. Will Hurd (2015-2018)"
+      },
+      {
+       "first_name": "RYAN",
+       "last_name": "DATTILO",
+       "covered_position": "Counsel, House Judiciary Committee, Regulatory Reform, Commercial and Antitrust Law Subcommittee (2017-2018) Senior Counsel, Senate Judiciary Committee (2018-2019) Chief Counsel for Antitrust and Bankruptcy, Senate Judiciary (2019 -2021)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "filing_uuid": "005a6c86-a73c-4b92-9b5a-1d4591ea4960",
+   "filing_type_display": "3rd Quarter - Report",
+   "filing_year": 2023,
+   "filing_period": "third_quarter",
+   "dt_posted": "2023-10-23T11:28:05-04:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/005a6c86-a73c-4b92-9b5a-1d4591ea4960/print/",
+   "registrant": "TOWER 19",
+   "client": "AQUIA GROUP ON BEHALF OF ANTHROPIC, PBC",
+   "client_general_description": "Government affairs and consulting firm on behalf of AI Safety and Research Firm",
+   "client_effective_date": "2023-01-23",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Science/Technology",
+     "description": "Issues related to Artificial Intelligence, generally; increased funding for NIST in the FY24 Commerce, Justice, State Appropriations Bill.",
+     "lobbyists": [
+      {
+       "first_name": "JED",
+       "last_name": "BHUTA",
+       "covered_position": "NC-11- Legislative Director; TN-8- Legislative Assistant; Senate FL- Staff Assistant"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "filing_uuid": "f1b3cf6b-21d4-4f8b-a0e1-675ecb15ca9c",
+   "filing_type_display": "4th Quarter - Report",
+   "filing_year": 2023,
+   "filing_period": "fourth_quarter",
+   "dt_posted": "2024-01-22T10:34:15-05:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/f1b3cf6b-21d4-4f8b-a0e1-675ecb15ca9c/print/",
+   "registrant": "AQUIA GROUP INC.",
+   "client": "ANTHROPIC, PBC",
+   "client_general_description": "AI safety and research company",
+   "client_effective_date": "2023-01-23",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Science/Technology",
+     "description": "Issues related to Artificial Intelligence and increased funding for NIST in the FY24 Commerce, Justice, State Appropriations Bill (S. 2321) S. 2714/H.R. 5077 - Creating Resources for Every American To Experiment with Artificial Intelligence Act of 2023 (CREATE AI ACT)",
+     "lobbyists": [
+      {
+       "first_name": "RYAN",
+       "last_name": "DATTILO",
+       "covered_position": "Counsel, House Judiciary Committee, Regulatory Reform, Commercial and Antitrust Law Subcommittee (2017-2018) Senior Counsel, Senate Judiciary Committee (2018-2019) Chief Counsel for Antitrust and Bankruptcy, Senate Judiciary (2019 -2021)"
+      },
+      {
+       "first_name": "STONEY",
+       "last_name": "BURKE",
+       "covered_position": "Legislative Assistant, Rep. Chet Edwards (2006-2008) Chief of Staff, Rep. Will Hurd (2015-2018)"
+      }
+     ]
+    },
+    {
+     "general_issue_code_display": "Defense",
+     "description": "Issues related to Artificial Intelligence in the FY24 National Defense Authorization Act (H.R 2670 & S. 2226)",
+     "lobbyists": [
+      {
+       "first_name": "RYAN",
+       "last_name": "DATTILO",
+       "covered_position": "Counsel, House Judiciary Committee, Regulatory Reform, Commercial and Antitrust Law Subcommittee (2017-2018) Senior Counsel, Senate Judiciary Committee (2018-2019) Chief Counsel for Antitrust and Bankruptcy, Senate Judiciary (2019 -2021)"
+      },
+      {
+       "first_name": "STONEY",
+       "last_name": "BURKE",
+       "covered_position": "Legislative Assistant, Rep. Chet Edwards (2006-2008) Chief of Staff, Rep. Will Hurd (2015-2018)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "filing_uuid": "c397a154-4413-4d66-bb8d-0ba5ef49e59a",
+   "filing_type_display": "4th Quarter - Report",
+   "filing_year": 2023,
+   "filing_period": "fourth_quarter",
+   "dt_posted": "2024-01-22T11:59:37-05:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/c397a154-4413-4d66-bb8d-0ba5ef49e59a/print/",
+   "registrant": "TOWER 19",
+   "client": "AQUIA GROUP ON BEHALF OF ANTHROPIC, PBC",
+   "client_general_description": "Government affairs and consulting firm on behalf of AI Safety and Research Firm",
+   "client_effective_date": "2023-01-23",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Science/Technology",
+     "description": "Issues related to Artificial Intelligence, generally; increased funding for NIST in the FY24 Commerce, Justice, State Appropriations Bill.",
+     "lobbyists": [
+      {
+       "first_name": "JED",
+       "last_name": "BHUTA",
+       "covered_position": "NC-11- Legislative Director; TN-8- Legislative Assistant; Senate FL- Staff Assistant"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "filing_uuid": "7f576e06-d7cc-4fb4-bab5-592aff21a232",
+   "filing_type_display": "Registration",
+   "filing_year": 2024,
+   "filing_period": "first_quarter",
+   "dt_posted": "2024-03-19T15:01:31-04:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/7f576e06-d7cc-4fb4-bab5-592aff21a232/print/",
+   "registrant": "ANTHROPIC",
+   "client": "ANTHROPIC",
+   "client_general_description": "Anthropic is an AI safety and research company that builds frontier AI systems.",
+   "client_effective_date": "2024-03-19",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Computer Industry",
+     "description": "Artificial intelligence policy",
+     "lobbyists": [
+      {
+       "first_name": "RACHEL",
+       "last_name": "APPLETON",
+       "covered_position": "Legislative Counsel, Rep. Derek Kilmer (2017-2018); Counsel, Senate Judiciary Committee (2018-2021); Counsel, U.S. Department of Justice Office of Legislative Affairs (2021); Chief Policy Officer, U.S. Drug Enforcement Administration (2021-2022)"
+      }
+     ]
+    },
+    {
+     "general_issue_code_display": "Science/Technology",
+     "description": "Artificial intelligence policy",
+     "lobbyists": [
+      {
+       "first_name": "RACHEL",
+       "last_name": "APPLETON",
+       "covered_position": "Legislative Counsel, Rep. Derek Kilmer (2017-2018); Counsel, Senate Judiciary Committee (2018-2021); Counsel, U.S. Department of Justice Office of Legislative Affairs (2021); Chief Policy Officer, U.S. Drug Enforcement Administration (2021-2022)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "filing_uuid": "28913e45-e929-40d7-882d-4bad45445577",
+   "filing_type_display": "Registration - Amendment",
+   "filing_year": 2024,
+   "filing_period": "first_quarter",
+   "dt_posted": "2024-03-19T17:07:47-04:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/28913e45-e929-40d7-882d-4bad45445577/print/",
+   "registrant": "ANTHROPIC",
+   "client": "ANTHROPIC",
+   "client_general_description": "Anthropic is an AI safety and research company that builds frontier AI systems.",
+   "client_effective_date": "2024-03-19",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Science/Technology",
+     "description": "Artificial intelligence policy",
+     "lobbyists": [
+      {
+       "first_name": "RACHEL",
+       "last_name": "APPLETON",
+       "covered_position": "Legislative Counsel, Rep. Derek Kilmer (2017-2018); Counsel, Senate Judiciary Committee (2018-2021); Counsel, U.S. Department of Justice Office of Legislative Affairs (2021); Chief Policy Officer, U.S. Drug Enforcement Administration (2021-2022)"
+      }
+     ]
+    },
+    {
+     "general_issue_code_display": "Computer Industry",
+     "description": "Artificial intelligence policy",
+     "lobbyists": [
+      {
+       "first_name": "RACHEL",
+       "last_name": "APPLETON",
+       "covered_position": "Legislative Counsel, Rep. Derek Kilmer (2017-2018); Counsel, Senate Judiciary Committee (2018-2021); Counsel, U.S. Department of Justice Office of Legislative Affairs (2021); Chief Policy Officer, U.S. Drug Enforcement Administration (2021-2022)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "filing_uuid": "79e6b861-17cd-48ab-9df8-f7bc4d45589f",
+   "filing_type_display": "1st Quarter - Report",
+   "filing_year": 2024,
+   "filing_period": "first_quarter",
+   "dt_posted": "2024-04-22T19:17:07-04:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/79e6b861-17cd-48ab-9df8-f7bc4d45589f/print/",
+   "registrant": "ANTHROPIC",
+   "client": "ANTHROPIC",
+   "client_general_description": "Anthropic is an AI safety and research company that builds frontier AI systems.",
+   "client_effective_date": "2024-03-19",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Computer Industry",
+     "description": "Issues relating to: the National Institute of Standards and Technology, the National Artificial Intelligence Research Resource, Artificial Intelligence Safety and Governance, and Artificial Intelligence Infrastructure and Resources",
+     "lobbyists": [
+      {
+       "first_name": "RACHEL",
+       "last_name": "APPLETON",
+       "covered_position": null
+      }
+     ]
+    },
+    {
+     "general_issue_code_display": "Science/Technology",
+     "description": "Commerce Justice and Science Appropriations; Issues relating to: the National Institute of Standards and Technology, the National Artificial Intelligence Research Resource, Artificial Intelligence Safety and Governance, and Artificial Intelligence Infrastructure and Resources",
+     "lobbyists": [
+      {
+       "first_name": "RACHEL",
+       "last_name": "APPLETON",
+       "covered_position": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "filing_uuid": "0f064ecf-ce2e-47be-b7ab-fc5a8f7cc217",
+   "filing_type_display": "1st Quarter - Report",
+   "filing_year": 2024,
+   "filing_period": "first_quarter",
+   "dt_posted": "2024-04-22T21:42:24-04:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/0f064ecf-ce2e-47be-b7ab-fc5a8f7cc217/print/",
+   "registrant": "AQUIA GROUP INC.",
+   "client": "ANTHROPIC, PBC",
+   "client_general_description": "AI safety and research company",
+   "client_effective_date": "2023-01-23",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Science/Technology",
+     "description": "Issues related to Artificial Intelligence Creating Resource for Every American To Experiment with Artificial Intelligence Act of 2023 (CREATE AI ACT)",
+     "lobbyists": [
+      {
+       "first_name": "RYAN",
+       "last_name": "DATTILO",
+       "covered_position": "Counsel, House Judiciary Committee, Regulatory Reform, Commercial and Antitrust Law Subcommittee (2017-2018) Senior Counsel, Senate Judiciary Committee (2018-2019) Chief Counsel for Antitrust and Bankruptcy, Senate Judiciary (2019 -2021)"
+      },
+      {
+       "first_name": "STONEY",
+       "last_name": "BURKE",
+       "covered_position": "Legislative Assistant, Rep. Chet Edwards (2006-2008) Chief of Staff, Rep. Will Hurd (2015-2018)"
+      },
+      {
+       "first_name": "AUSTIN",
+       "last_name": "AGRELLA",
+       "covered_position": "Leg Dir, Rep. Will Hurd (2015-2019) Congressional Liaison, NTIA (2019-2020); Special Asst to the President and Deputy Cabinet Secretary, EEOP (2020-2021); Staff Dir for Cyber Sub, House Homeland (2021-2022); Parliamentarian, House Approps (2022-2024)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "filing_uuid": "24706f2c-6477-4c12-b61c-344abc140c4f",
+   "filing_type_display": "1st Quarter - Report",
+   "filing_year": 2024,
+   "filing_period": "first_quarter",
+   "dt_posted": "2024-04-22T23:22:42-04:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/24706f2c-6477-4c12-b61c-344abc140c4f/print/",
+   "registrant": "TOWER 19",
+   "client": "AQUIA GROUP ON BEHALF OF ANTHROPIC, PBC",
+   "client_general_description": "Government affairs and consulting firm on behalf of AI Safety and Research Firm",
+   "client_effective_date": "2023-01-23",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Science/Technology",
+     "description": "Issues related to Artificial Intelligence, generally; Creating Resource for Every American To Experiment with Artificial Intelligence Act of 2023 (CREATE AI ACT)",
+     "lobbyists": [
+      {
+       "first_name": "JED",
+       "last_name": "BHUTA",
+       "covered_position": "NC-11- Legislative Director; TN-8- Legislative Assistant; Senate FL- Staff Assistant"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "filing_uuid": "1729d5ce-e176-4e23-a7e9-22c497278342",
+   "filing_type_display": "2nd Quarter - Report",
+   "filing_year": 2024,
+   "filing_period": "second_quarter",
+   "dt_posted": "2024-07-19T15:24:00-04:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/1729d5ce-e176-4e23-a7e9-22c497278342/print/",
+   "registrant": "TOWER 19",
+   "client": "AQUIA GROUP ON BEHALF OF ANTHROPIC, PBC",
+   "client_general_description": "Government affairs and consulting firm on behalf of AI Safety and Research Firm",
+   "client_effective_date": "2023-01-23",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Science/Technology",
+     "description": "Issues related to Artificial Intelligence, generally;",
+     "lobbyists": [
+      {
+       "first_name": "JED",
+       "last_name": "BHUTA",
+       "covered_position": "NC-11- Legislative Director; TN-8- Legislative Assistant; Senate FL- Staff Assistant"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "filing_uuid": "8261f60c-7ed9-4e84-8d7c-30d8628a0874",
+   "filing_type_display": "2nd Quarter - Report",
+   "filing_year": 2024,
+   "filing_period": "second_quarter",
+   "dt_posted": "2024-07-20T21:39:53-04:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/8261f60c-7ed9-4e84-8d7c-30d8628a0874/print/",
+   "registrant": "AQUIA GROUP INC.",
+   "client": "ANTHROPIC, PBC",
+   "client_general_description": "AI safety and research company",
+   "client_effective_date": "2023-01-23",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Science/Technology",
+     "description": "Issues related to Artificial Intelligence Creating Resource for Every American To Experiment with Artificial Intelligence Act of 2023 (CREATE AI ACT)",
+     "lobbyists": [
+      {
+       "first_name": "RYAN",
+       "last_name": "DATTILO",
+       "covered_position": "Counsel, House Judiciary Committee, Regulatory Reform, Commercial and Antitrust Law Subcommittee (2017-2018) Senior Counsel, Senate Judiciary Committee (2018-2019) Chief Counsel for Antitrust and Bankruptcy, Senate Judiciary (2019 -2021)"
+      },
+      {
+       "first_name": "STONEY",
+       "last_name": "BURKE",
+       "covered_position": "Legislative Assistant, Rep. Chet Edwards (2006-2008) Chief of Staff, Rep. Will Hurd (2015-2018)"
+      },
+      {
+       "first_name": "AUSTIN",
+       "last_name": "AGRELLA",
+       "covered_position": "Leg Dir, Rep. Will Hurd (2015-2019) Congressional Liaison, NTIA (2019-2020); Special Asst to the President and Deputy Cabinet Secretary, EEOP (2020-2021); Staff Dir for Cyber Sub, House Homeland (2021-2022); Parliamentarian, House Approps (2022-2024)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "filing_uuid": "7f6e8694-cfc1-4ea2-b798-e54b7575afdb",
+   "filing_type_display": "2nd Quarter - Report",
+   "filing_year": 2024,
+   "filing_period": "second_quarter",
+   "dt_posted": "2024-07-22T17:49:00-04:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/7f6e8694-cfc1-4ea2-b798-e54b7575afdb/print/",
+   "registrant": "ANTHROPIC",
+   "client": "ANTHROPIC",
+   "client_general_description": "Anthropic is an AI safety and research company that builds frontier AI systems.",
+   "client_effective_date": "2024-03-19",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Computer Industry",
+     "description": "Issues relating to: the National Institute of Standards and Technology, the National Artificial Intelligence Research Resource, Artificial Intelligence Safety and Governance, and Artificial Intelligence Infrastructure and Resources",
+     "lobbyists": [
+      {
+       "first_name": "RACHEL",
+       "last_name": "APPLETON",
+       "covered_position": null
+      }
+     ]
+    },
+    {
+     "general_issue_code_display": "Science/Technology",
+     "description": "Commerce Justice and Science Appropriations; Issues relating to: the National Institute of Standards and Technology, the National Artificial Intelligence Research Resource, Artificial Intelligence Safety and Governance, and Artificial Intelligence Infrastructure and Resources",
+     "lobbyists": [
+      {
+       "first_name": "RACHEL",
+       "last_name": "APPLETON",
+       "covered_position": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "filing_uuid": "35798b6e-a853-45e4-8c5e-e344c91e45ca",
+   "filing_type_display": "3rd Quarter - Report",
+   "filing_year": 2024,
+   "filing_period": "third_quarter",
+   "dt_posted": "2024-10-17T15:36:14-04:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/35798b6e-a853-45e4-8c5e-e344c91e45ca/print/",
+   "registrant": "TOWER 19",
+   "client": "AQUIA GROUP ON BEHALF OF ANTHROPIC, PBC",
+   "client_general_description": "Government affairs and consulting firm on behalf of AI Safety and Research Firm",
+   "client_effective_date": "2023-01-23",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Science/Technology",
+     "description": "Issues related to Artificial Intelligence, generally;",
+     "lobbyists": [
+      {
+       "first_name": "JED",
+       "last_name": "BHUTA",
+       "covered_position": "NC-11- Legislative Director; TN-8- Legislative Assistant; Senate FL- Staff Assistant"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "filing_uuid": "7faf57ef-0e44-46c9-811e-072803e04924",
+   "filing_type_display": "3rd Quarter - Report",
+   "filing_year": 2024,
+   "filing_period": "third_quarter",
+   "dt_posted": "2024-10-18T15:10:42-04:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/7faf57ef-0e44-46c9-811e-072803e04924/print/",
+   "registrant": "ANTHROPIC",
+   "client": "ANTHROPIC",
+   "client_general_description": "Anthropic is an AI safety and research company that builds frontier AI systems.",
+   "client_effective_date": "2024-03-19",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Computer Industry",
+     "description": "H.R.9497 - AI Advancement and Reliability Act; All Provisions H.R.5077/S.2714 - CREATE AI Act; All Provisions S.4178 - Future of Artificial Intelligence Innovation Act; All Provisions Issues relating to: Artificial Intelligence Safety and Governance and Artificial Intelligence Infrastructure and Resources",
+     "lobbyists": [
+      {
+       "first_name": "RACHEL",
+       "last_name": "APPLETON",
+       "covered_position": null
+      }
+     ]
+    },
+    {
+     "general_issue_code_display": "Science/Technology",
+     "description": "H.R.9497 - AI Advancement and Reliability Act; All Provisions H.R.5077/S.2714 - CREATE AI Act; All Provisions S.4178 - Future of Artificial Intelligence Innovation Act; All Provisions Issues relating to: Artificial Intelligence Safety and Governance and Artificial Intelligence Infrastructure and Resources",
+     "lobbyists": [
+      {
+       "first_name": "RACHEL",
+       "last_name": "APPLETON",
+       "covered_position": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "filing_uuid": "b2c9b667-ca08-41e4-a098-a435a8407c32",
+   "filing_type_display": "3rd Quarter - Report",
+   "filing_year": 2024,
+   "filing_period": "third_quarter",
+   "dt_posted": "2024-10-21T14:40:33-04:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/b2c9b667-ca08-41e4-a098-a435a8407c32/print/",
+   "registrant": "AQUIA GROUP INC.",
+   "client": "ANTHROPIC, PBC",
+   "client_general_description": "AI safety and research company",
+   "client_effective_date": "2023-01-23",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Science/Technology",
+     "description": "Issues related to Artificial Intelligence Creating Resource for Every American To Experiment with Artificial Intelligence Act of 2023 (CREATE AI ACT)",
+     "lobbyists": [
+      {
+       "first_name": "RYAN",
+       "last_name": "DATTILO",
+       "covered_position": "Counsel, House Judiciary Committee, Regulatory Reform, Commercial and Antitrust Law Subcommittee (2017-2018) Senior Counsel, Senate Judiciary Committee (2018-2019) Chief Counsel for Antitrust and Bankruptcy, Senate Judiciary (2019 -2021)"
+      },
+      {
+       "first_name": "STONEY",
+       "last_name": "BURKE",
+       "covered_position": "Legislative Assistant, Rep. Chet Edwards (2006-2008) Chief of Staff, Rep. Will Hurd (2015-2018)"
+      },
+      {
+       "first_name": "AUSTIN",
+       "last_name": "AGRELLA",
+       "covered_position": "Leg Dir, Rep. Will Hurd (2015-2019) Congressional Liaison, NTIA (2019-2020); Special Asst to the President and Deputy Cabinet Secretary, EEOP (2020-2021); Staff Dir for Cyber Sub, House Homeland (2021-2022); Parliamentarian, House Approps (2022-2024)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "filing_uuid": "f1ed972c-83de-47aa-b1d1-a72f9dfae7c0",
+   "filing_type_display": "4th Quarter - Report",
+   "filing_year": 2024,
+   "filing_period": "fourth_quarter",
+   "dt_posted": "2025-01-21T12:39:01-05:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/f1ed972c-83de-47aa-b1d1-a72f9dfae7c0/print/",
+   "registrant": "TOWER 19",
+   "client": "AQUIA GROUP ON BEHALF OF ANTHROPIC, PBC",
+   "client_general_description": "Government affairs and consulting firm on behalf of AI Safety and Research Firm",
+   "client_effective_date": "2023-01-23",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Science/Technology",
+     "description": "Issues related to Artificial Intelligence, generally;",
+     "lobbyists": [
+      {
+       "first_name": "JED",
+       "last_name": "BHUTA",
+       "covered_position": "NC-11- Legislative Director; TN-8- Legislative Assistant; Senate FL- Staff Assistant"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "filing_uuid": "1c17fdd1-10f1-465f-8368-06fa84557e1d",
+   "filing_type_display": "4th Quarter - Report",
+   "filing_year": 2024,
+   "filing_period": "fourth_quarter",
+   "dt_posted": "2025-01-21T14:41:51-05:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/1c17fdd1-10f1-465f-8368-06fa84557e1d/print/",
+   "registrant": "ANTHROPIC",
+   "client": "ANTHROPIC",
+   "client_general_description": "Anthropic is an AI safety and research company that builds frontier AI systems.",
+   "client_effective_date": "2024-03-19",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Computer Industry",
+     "description": "H.R.9497 - AI Advancement and Reliability Act; All Provisions H.R.5077/S.2714 - CREATE AI Act; All Provisions S.4178 - Future of Artificial Intelligence Innovation Act; All Provisions Artificial Intelligence Safety and Governance and Artificial Intelligence Infrastructure and Resources",
+     "lobbyists": [
+      {
+       "first_name": "RACHEL",
+       "last_name": "APPLETON",
+       "covered_position": null
+      }
+     ]
+    },
+    {
+     "general_issue_code_display": "Science/Technology",
+     "description": "H.R.9497 - AI Advancement and Reliability Act; All Provisions H.R.5077/S.2714 - CREATE AI Act; All Provisions S.4178 - Future of Artificial Intelligence Innovation Act; All Provisions Artificial Intelligence Safety and Governance and Artificial Intelligence Infrastructure and Resources",
+     "lobbyists": [
+      {
+       "first_name": "RACHEL",
+       "last_name": "APPLETON",
+       "covered_position": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "filing_uuid": "e6eb1ed6-321e-4b77-ae7b-0426a7da2113",
+   "filing_type_display": "4th Quarter - Report",
+   "filing_year": 2024,
+   "filing_period": "fourth_quarter",
+   "dt_posted": "2025-01-21T20:30:27-05:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/e6eb1ed6-321e-4b77-ae7b-0426a7da2113/print/",
+   "registrant": "AQUIA GROUP INC.",
+   "client": "ANTHROPIC, PBC",
+   "client_general_description": "AI safety and research company",
+   "client_effective_date": "2023-01-23",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Science/Technology",
+     "description": "Issues related to Artificial Intelligence Creating Resource for Every American To Experiment with Artificial Intelligence Act of 2023 (CREATE AI ACT)",
+     "lobbyists": [
+      {
+       "first_name": "RYAN",
+       "last_name": "DATTILO",
+       "covered_position": "Counsel, House Judiciary Committee, Regulatory Reform, Commercial and Antitrust Law Subcommittee (2017-2018) Senior Counsel, Senate Judiciary Committee (2018-2019) Chief Counsel for Antitrust and Bankruptcy, Senate Judiciary (2019 -2021)"
+      },
+      {
+       "first_name": "STONEY",
+       "last_name": "BURKE",
+       "covered_position": "Legislative Assistant, Rep. Chet Edwards (2006-2008) Chief of Staff, Rep. Will Hurd (2015-2018)"
+      },
+      {
+       "first_name": "AUSTIN",
+       "last_name": "AGRELLA",
+       "covered_position": "Leg Dir, Rep. Will Hurd (2015-2019) Congressional Liaison, NTIA (2019-2020); Special Asst to the President and Deputy Cabinet Secretary, EEOP (2020-2021); Staff Dir for Cyber Sub, House Homeland (2021-2022); Parliamentarian, House Approps (2022-2024)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "filing_uuid": "6b66df89-98f9-4c32-9547-c833a1246308",
+   "filing_type_display": "1st Quarter - Report",
+   "filing_year": 2025,
+   "filing_period": "first_quarter",
+   "dt_posted": "2025-04-21T16:14:14-04:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/6b66df89-98f9-4c32-9547-c833a1246308/print/",
+   "registrant": "TOWER 19",
+   "client": "AQUIA GROUP ON BEHALF OF ANTHROPIC, PBC",
+   "client_general_description": "Government affairs and consulting firm on behalf of AI Safety and Research Firm",
+   "client_effective_date": "2023-01-23",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Science/Technology",
+     "description": "Issues related to Artificial Intelligence, generally;",
+     "lobbyists": [
+      {
+       "first_name": "JED",
+       "last_name": "BHUTA",
+       "covered_position": "NC-11- Legislative Director; TN-8- Legislative Assistant; Senate FL- Staff Assistant"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

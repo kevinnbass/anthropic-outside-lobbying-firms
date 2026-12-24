@@ -1,6 +1,12 @@
 # Anthropic's two outside lobbying firms, from the filings
 
-## Newest: Anthropic and the group that asks Congress for AI rules have the same three lobbyists (Dec. 24, 2026)
+## Newest: "AI safety" is on Google's, Amazon's and OpenAI's own lobbying reports, and no longer on Anthropic's (Dec. 24, 2026)
+
+![A box for every quarter from 2024 to September 2026 for the lobbying reports of Google, Amazon, OpenAI and Anthropic, filled where the report has the words "AI safety" and open where it doesn't](the_words_ai_safety_on_the_lobbying_forms/CARD.png)
+
+[Every report of seven companies since 2023, 90 in all, with the exact words](the_words_ai_safety_on_the_lobbying_forms/) · "Artificial Intelligence Safety and Governance" is on seven of Anthropic's own eight reports for 2024 and 2025 and on none of three in 2026. "National Security" is on none of the four for 2024 and on all seven since. Three firms that Anthropic hired last winter write "safety" on every report. A form gives a subject and no reason, and what else speaks against a big reading stands on the page.
+
+## Anthropic and the group that asks Congress for AI rules have the same three lobbyists (Dec. 24, 2026)
 
 ![Two lobbying reports of the third quarter of 2026 side by side, one for Anthropic and one for Americans for Responsible Innovation, with the same sentence and the same three names marked](the_same_three_lobbyists/CARD.png)
 
