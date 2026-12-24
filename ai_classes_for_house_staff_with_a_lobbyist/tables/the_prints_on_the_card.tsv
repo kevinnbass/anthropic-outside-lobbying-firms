@@ -1,0 +1,6 @@
+id	words	where_the_words_stand_in_the_tables
+P1	4:30 pm - 5:30 pm AI TRAINING SESSION: Anthropic, Claude Mary Croghan and Dylan Shields, Anthropic, Claude	Q11 and Q12 in quotations.tsv, the hour in sessions.tsv
+P2	18. Name of each individual who acted as a lobbyist in this issue area	Q44 in quotations.tsv
+P3	Mary Croghan	the_two_reports_line_by_line.tsv
+P4	For all other trips, a lobbyist or foreign agent may not accompany a Senate traveler at any point throughout the trip.	Q21 in quotations.tsv
+P5	Segment of a Trip. During the transportation to or from the city of departure, or return, and a Trip Destination.	Q26 in quotations.tsv

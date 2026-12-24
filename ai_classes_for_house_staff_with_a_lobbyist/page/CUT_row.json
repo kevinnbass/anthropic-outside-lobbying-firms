@@ -1,0 +1,41 @@
+{
+ "sha256": "d4c70a1b10c59c352f824887e27fa0d753c5a1e7b001da4d7bb9b3710f3e0add",
+ "document": "Lobbying report of Anthropic for July to September 2026, filed October 20, 2026, line 18",
+ "box": [
+  64,
+  51,
+  2448,
+  229
+ ],
+ "words": "Mary Croghan",
+ "marked_words": "Mary ... Croghan",
+ "marks": [
+  [
+   16,
+   18,
+   236,
+   130
+  ],
+  [
+   602,
+   18,
+   944,
+   130
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2384,
+   178
+  ]
+ ],
+ "row_words": [
+  "Mary Croghan"
+ ],
+ "address": "https://lda.gov/filings/public/filing/d0b9f104-2212-4fcc-8304-5c978c366768/print/",
+ "page_sha256": "aed1ed64fc012677ec815509b63b0a13734405e5130c70a7ea72815ba1ff1cbe",
+ "how": "as the page shows it in a narrow window, with the lines of the form, nothing set anew",
+ "seen": "2026-12-24T08:22:36Z"
+}

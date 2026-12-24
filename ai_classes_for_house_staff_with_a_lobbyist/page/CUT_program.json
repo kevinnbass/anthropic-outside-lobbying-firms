@@ -1,0 +1,35 @@
+{
+ "sha256": "f82e89dd8b26b013a0a6f7236501e8d3238af09854076441e41e6321a6b70a27",
+ "document": "Congressional Institute, 2026 Schedulers and Operations Directors Conference, conference agenda, page 8 of the filing",
+ "box": [
+  1624,
+  7088,
+  5892,
+  7589
+ ],
+ "words": "4:30 pm - 5:30 pm AI TRAINING SESSION: Anthropic, Claude Mary Croghan and Dylan Shields, Anthropic, Claude",
+ "marked_words": "Mary Croghan",
+ "marks": [
+  [
+   907,
+   243,
+   1837,
+   398
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   4268,
+   501
+  ]
+ ],
+ "row_words": [
+  "4:30 pm - 5:30 pm AI TRAINING SESSION: Anthropic, Claude Mary Croghan and Dylan Shields, Anthropic, Claude"
+ ],
+ "address": "https://disclosures-clerk.house.gov/gtimages/ST/2026/600009303.pdf",
+ "page_sha256": "3780369343bca497b9edbfc48129b67c2ea5128ea1f8ba0f6c24242375df63ac",
+ "how": "the row of the table on page 8, from line to line, rendered from the PDF at 864 dots an inch, nothing set anew",
+ "page": 8
+}

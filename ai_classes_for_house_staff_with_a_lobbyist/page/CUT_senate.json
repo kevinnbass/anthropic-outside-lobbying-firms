@@ -1,0 +1,75 @@
+{
+ "sha256": "b27ae0f4e0145dbada978849057af595fdbaf5cafde04926321648de72a781b0",
+ "document": "Senate Select Committee on Ethics, Regulations and Guidelines for Privately-Sponsored Travel, Trip Accompaniment",
+ "box": [
+  68,
+  103,
+  1816,
+  1233
+ ],
+ "words": "For all other trips, a lobbyist or foreign agent may not accompany a Senate traveler at any point throughout the trip.",
+ "marked_words": "may not accompany a ... Senate traveler at any point throughout the trip",
+ "marks": [
+  [
+   4,
+   503,
+   1488,
+   642
+  ],
+  [
+   4,
+   736,
+   1482,
+   890
+  ],
+  [
+   4,
+   976,
+   1740,
+   1130
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   1335,
+   154
+  ],
+  [
+   0,
+   239,
+   1668,
+   394
+  ],
+  [
+   0,
+   503,
+   1496,
+   642
+  ],
+  [
+   0,
+   736,
+   1490,
+   890
+  ],
+  [
+   0,
+   976,
+   1748,
+   1130
+  ]
+ ],
+ "row_words": [
+  "For all other trips, a",
+  "lobbyist or foreign agent",
+  "may not accompany a",
+  "Senate traveler at any",
+  "point throughout the trip."
+ ],
+ "address": "https://www.ethics.senate.gov/public/index.cfm/regulations-and-guidelines-for-privately-sponsored-travel",
+ "page_sha256": "8a1a9108ec7fc532c5aa4cc94e4078990d68c9564a5cdc7df4eddfc10db8c340",
+ "how": "as the page shows it in a narrow window, nothing set anew",
+ "seen": "2026-12-24T08:24:50Z"
+}

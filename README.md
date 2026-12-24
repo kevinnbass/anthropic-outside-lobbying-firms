@@ -1,6 +1,12 @@
 # Anthropic's two outside lobbying firms, from the filings
 
-## Newest: Anthropic's last two lobbying reports name an AI bill without a number, and we found no bill of that name (Dec. 24, 2026)
+## Newest: On the program to train House staff on Claude and ChatGPT: a registered lobbyist of Anthropic and one of OpenAI (Dec. 24, 2026)
+
+![The hour of the Claude class on the program for House staff of August 12, 2026, and line 18 of Anthropic's lobbying report for the same three months, both with the name Mary Croghan. Under them the Senate's and the House's travel rules on lobbyists, side by side.](ai_classes_for_house_staff_with_a_lobbyist/CARD.png)
+
+[The programs, the lobbying reports and both chambers' rules side by side](ai_classes_for_house_staff_with_a_lobbyist/) · OpenAI, Google and Anthropic each had an hour at two conferences for the staff of House Republicans in August 2026. The House's rule on lobbyists who go along covers only the ride there and back, and no House rule that we read forbids this. The Senate's rule for a trip longer than a day also covers the events. The program is a plan and doesn't prove who stood there.
+
+## Anthropic's last two lobbying reports name an AI bill without a number, and we found no bill of that name (Dec. 24, 2026)
 
 ![The numbers of the 18 bills on Anthropic's lobbying report of October 2026, and under them the one that has only a name, cut from the printed form](the_ai_bill_without_a_number/CARD.png)
 

@@ -1,0 +1,83 @@
+{
+ "sha256": "5f24118b173973ba498b5eaa3053b50a35314063e779bc0599768e2de3c7ff52",
+ "document": "House Committee on Ethics, Travel Regulations effective April 1, 2021, section 104(aa), page 5",
+ "box": null,
+ "words": "Segment of a Trip. During the transportation to or from the city of departure, or return, and a Trip Destination.",
+ "marked_words": "transportation to or from the ... city of departure,",
+ "marks": [
+  [
+   4,
+   168,
+   1667,
+   305
+  ],
+  [
+   4,
+   335,
+   971,
+   472
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   1886,
+   138
+  ],
+  [
+   0,
+   168,
+   1671,
+   305
+  ],
+  [
+   0,
+   335,
+   1179,
+   472
+  ],
+  [
+   0,
+   502,
+   1897,
+   639
+  ]
+ ],
+ "row_words": [
+  "Segment of a Trip. During the",
+  "transportation to or from the",
+  "city of departure, or",
+  "return, and a Trip Destination."
+ ],
+ "address": "https://ethics.house.gov/wp-content/uploads/2023/12/TRAVEL-REGULATIONS-eff-4-1-21_0.pdf",
+ "page_sha256": "baf979aa53b33d3a3e265fdca5f99a4c42b9cc110bb96ce0936c7bf4b77ebc90",
+ "how": "whole words of two lines of page 5, rendered from the PDF at 864 dots an inch and shown in four pieces one under the other, nothing set anew. The file doesn't carry its own typeface, so the program drew the letters in its stand-in for Times",
+ "page": 5,
+ "places": [
+  [
+   1717,
+   894,
+   3603,
+   1032
+  ],
+  [
+   3621,
+   895,
+   5292,
+   1032
+  ],
+  [
+   5312,
+   895,
+   6491,
+   1032
+  ],
+  [
+   1717,
+   1061,
+   3614,
+   1198
+  ]
+ ]
+}

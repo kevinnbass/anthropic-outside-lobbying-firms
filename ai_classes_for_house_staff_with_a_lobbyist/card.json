@@ -1,0 +1,372 @@
+{
+ "card": {
+  "foot": [
+   "The Congressional Institute, a nonprofit, paid for the conference. OpenAI and",
+   "Google had an hour, too. OpenAI’s Meghan Dorn is a registered lobbyist as well.",
+   "A program is a plan, it doesn’t show who spoke. Sources: House Clerk, filing",
+   "600009303; lda.gov; both chambers’ ethics rules."
+  ],
+  "high": 3310,
+  "kind": "houseclass",
+  "papers": [
+   {
+    "cuts": [
+     {
+      "cut": "CUT_program",
+      "marks": [
+       [
+        907,
+        243,
+        1837,
+        398
+       ]
+      ],
+      "rows": [
+       [
+        0,
+        0,
+        4268,
+        501
+       ]
+      ],
+      "size": 0.608,
+      "words": "4:30 pm - 5:30 pm AI TRAINING SESSION: Anthropic, Claude Mary Croghan and Dylan Shields, Anthropic, Claude"
+     }
+    ],
+    "label": [
+     "On the program for House staff, August 12, 2026:"
+    ]
+   },
+   {
+    "cuts": [
+     {
+      "cut": "CUT_who",
+      "marks": [
+       [
+        1705,
+        0,
+        2028,
+        98
+       ]
+      ],
+      "rows": [
+       [
+        0,
+        0,
+        2298,
+        98
+       ],
+       [
+        0,
+        124,
+        402,
+        198
+       ]
+      ],
+      "size": 1.08,
+      "words": "18. Name of each individual who acted as a lobbyist in this issue area"
+     },
+     {
+      "cut": "CUT_row",
+      "marks": [
+       [
+        16,
+        18,
+        236,
+        130
+       ],
+       [
+        602,
+        18,
+        944,
+        130
+       ]
+      ],
+      "rows": [
+       [
+        0,
+        0,
+        2384,
+        178
+       ]
+      ],
+      "size": 1.08,
+      "words": "Mary Croghan"
+     }
+    ],
+    "label": [
+     "On Anthropic’s lobbying report for the same three months:"
+    ]
+   },
+   {
+    "label": [
+     "Is a lobbyist allowed on the program?"
+    ],
+    "pair": [
+     {
+      "cuts": [
+       {
+        "cut": "CUT_senate",
+        "marks": [
+         [
+          4,
+          503,
+          1488,
+          642
+         ],
+         [
+          4,
+          736,
+          1482,
+          890
+         ],
+         [
+          4,
+          976,
+          1740,
+          1130
+         ]
+        ],
+        "rows": [
+         [
+          0,
+          0,
+          1335,
+          154
+         ],
+         [
+          0,
+          239,
+          1668,
+          394
+         ],
+         [
+          0,
+          503,
+          1496,
+          642
+         ],
+         [
+          0,
+          736,
+          1490,
+          890
+         ],
+         [
+          0,
+          976,
+          1748,
+          1130
+         ]
+        ],
+        "size": 0.7,
+        "words": "For all other trips, a lobbyist or foreign agent may not accompany a Senate traveler at any point throughout the trip."
+       }
+      ],
+      "label": [
+       "Senate, trip longer than a day: no."
+      ]
+     },
+     {
+      "cuts": [
+       {
+        "cut": "CUT_segment",
+        "marks": [
+         [
+          4,
+          168,
+          1667,
+          305
+         ],
+         [
+          4,
+          335,
+          971,
+          472
+         ]
+        ],
+        "rows": [
+         [
+          0,
+          0,
+          1886,
+          138
+         ],
+         [
+          0,
+          168,
+          1671,
+          305
+         ],
+         [
+          0,
+          335,
+          1179,
+          472
+         ],
+         [
+          0,
+          502,
+          1897,
+          639
+         ]
+        ],
+        "size": 0.645,
+        "words": "Segment of a Trip. During the transportation to or from the city of departure, or return, and a Trip Destination."
+       }
+      ],
+      "label": [
+       "House: the rule only covers the ride."
+      ]
+     }
+    ]
+   }
+  ],
+  "title": [
+   "A class on Claude for House staff.",
+   "Anthropic’s lobbyist is on the program."
+  ],
+  "title_size": 150,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2447,
+    238
+   ],
+   "text": "A class on Claude for House staff."
+  },
+  {
+   "box": [
+    130,
+    272,
+    2781,
+    414
+   ],
+   "text": "Anthropic’s lobbyist is on the program."
+  },
+  {
+   "box": [
+    130,
+    3127,
+    1688,
+    3195
+   ],
+   "text": "600009303; lda.gov; both chambers’ ethics rules."
+  },
+  {
+   "box": [
+    130,
+    3033,
+    2477,
+    3101
+   ],
+   "text": "A program is a plan, it doesn’t show who spoke. Sources: House Clerk, filing"
+  },
+  {
+   "box": [
+    130,
+    2939,
+    2592,
+    3007
+   ],
+   "text": "Google had an hour, too. OpenAI’s Meghan Dorn is a registered lobbyist as well."
+  },
+  {
+   "box": [
+    130,
+    2845,
+    2521,
+    2913
+   ],
+   "text": "The Congressional Institute, a nonprofit, paid for the conference. OpenAI and"
+  },
+  {
+   "box": [
+    130,
+    518,
+    2190,
+    607
+   ],
+   "text": "On the program for House staff, August 12, 2026:"
+  },
+  {
+   "box": [
+    130,
+    1124,
+    2589,
+    1213
+   ],
+   "text": "On Anthropic’s lobbying report for the same three months:"
+  },
+  {
+   "box": [
+    130,
+    1845,
+    1702,
+    1934
+   ],
+   "text": "Is a lobbyist allowed on the program?"
+  },
+  {
+   "box": [
+    130,
+    1970,
+    1354,
+    2046
+   ],
+   "text": "Senate, trip longer than a day: no."
+  },
+  {
+   "box": [
+    1530,
+    1970,
+    2842,
+    2045
+   ],
+   "text": "House: the rule only covers the ride."
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    643,
+    2870,
+    1036
+   ],
+   "name": "the print CUT_program"
+  },
+  {
+   "box": [
+    130,
+    1249,
+    2870,
+    1757
+   ],
+   "name": "the print CUT_who"
+  },
+  {
+   "box": [
+    130,
+    2076,
+    1470,
+    2741
+   ],
+   "name": "the print CUT_senate"
+  },
+  {
+   "box": [
+    1530,
+    2076,
+    2870,
+    2741
+   ],
+   "name": "the print CUT_segment"
+  }
+ ],
+ "size": 1
+}

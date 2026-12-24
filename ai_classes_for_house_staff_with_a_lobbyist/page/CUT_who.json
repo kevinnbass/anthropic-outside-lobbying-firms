@@ -1,0 +1,42 @@
+{
+ "sha256": "adb49ed89d71e827045d59868d5de8e47d562f373cfe90bd8748a62e72c980f3",
+ "document": "Lobbying report of Anthropic for July to September 2026, filed October 20, 2026, line 18",
+ "box": [
+  52,
+  52,
+  2350,
+  250
+ ],
+ "words": "18. Name of each individual who acted as a lobbyist in this issue area",
+ "marked_words": "lobbyist",
+ "marks": [
+  [
+   1705,
+   0,
+   2028,
+   98
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2298,
+   98
+  ],
+  [
+   0,
+   124,
+   402,
+   198
+  ]
+ ],
+ "row_words": [
+  "18. Name of each individual who acted as a lobbyist in this",
+  "issue area"
+ ],
+ "address": "https://lda.gov/filings/public/filing/d0b9f104-2212-4fcc-8304-5c978c366768/print/",
+ "page_sha256": "aed1ed64fc012677ec815509b63b0a13734405e5130c70a7ea72815ba1ff1cbe",
+ "how": "as the page shows it in a narrow window, nothing set anew",
+ "seen": "2026-12-24T08:22:37Z"
+}
