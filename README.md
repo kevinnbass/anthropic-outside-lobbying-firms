@@ -12,6 +12,8 @@
 
 [The two reports side by side, and the four quarters before](the_same_three_lobbyists/) · Kountoupes Denham Carr & Reid lobbies for Americans for Responsible Innovation since March 2024 and for Anthropic since December 2025. Three lobbyists stand on both accounts in the second and third quarter of 2026. When the sentence that describes the work changed in July 2026, it changed in both reports, about five minutes apart. What speaks against a big reading stands on the page.
 
+Corrected on Dec. 24, 2026: the page the_same_three_lobbyists has two new parts, on Lisa Kountoupes and on who has to say which client is calling. Nothing else changed there.
+
 ## Anthropic's reports named 7 lobbyists at the start of 2025 and 42 in the third quarter of 2026 (Dec. 22, 2026)
 
 ![Anthropic's reports named 7 lobbyists at the start of 2025 and 42 in the third quarter of 2026](anthropic_lobbyists_by_quarter_2025_and_2026/CARD.png)

@@ -31,6 +31,16 @@ Times are Washington time. The new words are "economic impact". The two reports 
 
 The older sentence was in the group's reports first. It stands there since [the report of October 15, 2024](https://lda.gov/api/v1/filings/?registrant_name=kountoupes&client_name=responsible+innovation): "Issues relating to safety, development and use of artificial intelligence." The firm's [registration for Anthropic](https://lda.gov/api/v1/filings/?registrant_name=kountoupes&client_name=anthropic), filed on January 16, 2026, has it word for word.
 
+## Lisa Kountoupes stood on the group's reports, too, until the end of 2025
+
+Lisa Kountoupes is the founder and president of the firm. Its page has it so: "Since founding KDCR Partners in 2007" ([the firm](https://kdcrpartners.com/team/lisa-kountoupes/)). The name is on the firm's registration for the group and on all of its reports for the group for 2024 and 2025, and on none for 2026. It is on all five papers of the firm for Anthropic. The reports give no reason why a name comes or goes.
+
+So all four lobbyists on the firm's reports for Anthropic for 2026 have also stood on reports for the group: Lisa Kountoupes, Leslie Zelenko, MJ Kenny and David Peluso. The registration for Anthropic has two more names. Adam Hechavarria is on the group's reports, too. Lori Denham is on no paper for the group.
+
+## Who has to say which client is calling
+
+The law is in the [United States Code, title 2, section 1609](https://uscode.house.gov/us/usc/t2/chapter26.html). A lobbyist who speaks with a member of Congress or their staff has to "identify the client on whose behalf the lobbying contact is made", but only "on the request of the official at the time of the lobbying contact".
+
 ## All 69 papers of the firm
 
 The firm filed 69 papers for the third quarter of 2026: 67 quarterly reports and 2 registrations, for 67 clients. The three names stand together on two of them, the one for Anthropic and the one for the group. The sentence stands on the same two and on no other. 5 of the 69 name artificial intelligence. The other 3 are for AdvaMed Imaging, Mozilla and Pinterest.
@@ -65,6 +75,8 @@ It reads the reports in data again and holds this page and its tables against th
 ## Who read it
 
 The recording was transcribed by gemini-3.8-flash. Everything else was read by Claude, an AI model made by Anthropic, one of the two clients on this page. So please open the two printed reports yourself. They are short.
+
+Corrected on Dec. 24, 2026: the two parts on Lisa Kountoupes and on who has to say which client is calling are new. Nothing else changed.
 
 ## Draw the card again
 

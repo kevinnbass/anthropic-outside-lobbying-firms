@@ -21,13 +21,13 @@ def flat(t): return re.sub(r'\s+',' ',t.replace('’',"'").replace('\u200b','').
 # the files
 S={s['source_id']:s for s in rows('sources.tsv')}; Q=rows('tables/quotations.tsv'); T={z['id']:z['words'] for z in Q}
 A={k:v['address'] for k,v in S.items()}
-if list(S)!=[f'S{i}' for i in range(1,21)]: bad('the ids of the sources')
+if list(S)!=[f'S{i}' for i in range(1,23)]: bad('the ids of the sources')
 FILES='anthropic_2026q3.html ari_2026q3.html lda_kdcr_anthropic.json lda_kdcr_ari.json kdcr_2026q3_p1.json kdcr_2026q3_p2.json kdcr_2026q3_p3.json nav_ari.json nav_anthropic.json ari_all_p1.json ari_all_p2.json ari_all_p3.json anthropic_firms_2026q3.json pfa_990ez_2025.xml'.split()
 sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
-if [s['file_in_data'] for s in S.values()]!=['data/'+f for f in FILES]+['']*6: bad('the files of the sources')
+if [s['file_in_data'] for s in S.values()]!=['data/'+f for f in FILES]+['']*8: bad('the files of the sources')
 for k,s in S.items():
     if s['file_in_data'] and sha(O/s['file_in_data'])!=s['sha256_of_the_saved_file']: bad('sha256 of '+k)
-    if not re.fullmatch('[0-9a-f]{64}',s['sha256_of_the_saved_file']) or not s['address'].startswith('https://') or s['day_read'] not in ('2026-12-23','2026-11-30'): bad('source '+k)
+    if not re.fullmatch('[0-9a-f]{64}',s['sha256_of_the_saved_file']) or not s['address'].startswith('https://') or s['day_read'] not in ('2026-12-23','2026-11-30','2026-12-24'): bad('source '+k)
 if (O/'SHA256SUMS').exists():                                   # the finished folder has MANIFEST.sha256 in its place
     SUM=dict(reversed(l.split('  ',1)) for l in (O/'SHA256SUMS').read_text().splitlines())
     have={p.relative_to(O).as_posix() for p in O.rglob('*') if p.is_file()}-{'SHA256SUMS'}
@@ -124,8 +124,8 @@ need(f"Navigators Global worked for the group from [{day(W[0][1])} to {day(W[0][
 need('The group has had four outside firms. Navigators Global and Kountoupes Denham Carr & Reid were the first two.')
 def months(p,q): p,q=date.fromisoformat(p),date.fromisoformat(q); return (q.year-p.year)*12+q.month-p.month-(q.day<p.day)
 # passages
-AD='S1 S2 S4 S3 S15 S15 S15 S18 S18 S19 S20'.split(); FI='Kountoupes Denham Carr & Reid'
-if [(z['id'],z['source_id'],z['day'],z['who']) for z in Q]!=[(f'Q{i+1}',AD[i],*z) for i,z in enumerate([('2026-10-15',FI),('2026-10-15',FI),('2024-10-15',FI),('2026-01-16',FI)]+[('2026-03-19','Brad Carson')]*3+[('2026-10-19','Brad Carson')]*2+[('2026-02-12','Anthropic'),('2026-07-21','Anthropic')])]: bad('who, when and where of a passage')
+AD='S1 S2 S4 S3 S15 S15 S15 S18 S18 S19 S20 S21 S22 S22'.split(); FI='Kountoupes Denham Carr & Reid'
+if [(z['id'],z['source_id'],z['day'],z['who']) for z in Q]!=[(f'Q{i+1}',AD[i],*z) for i,z in enumerate([('2026-10-15',FI),('2026-10-15',FI),('2024-10-15',FI),('2026-01-16',FI)]+[('2026-03-19','Brad Carson')]*3+[('2026-10-19','Brad Carson')]*2+[('2026-02-12','Anthropic'),('2026-07-21','Anthropic'),('2026-12-24',FI),('2026-12-24','United States Code'),('2026-12-24','United States Code')])]: bad('who, when and where of a passage')
 for z in Q:
     if z['source_id'] in S and (z['address'],z['sha256_of_the_saved_file'])!=(A[z['source_id']],S[z['source_id']]['sha256_of_the_saved_file']): bad('address or sha256 of '+z['id'])
     if z['source_id'] in S and z['source_id'] not in ('S1','S2','S3','S4') and day(z['day']) not in S[z['source_id']]['what']: bad('day of '+z['id'])
@@ -134,11 +134,18 @@ need(f"On [The Chuck ToddCast, March 19, 2026]({A.get('S15')}), Brad Carson said
 need('Anthropic announced $20 million for Public First Action on Feb. 12, 2026, and another $20 million on July 21.'); need(f"[February 12]({A.get('S19')}): \"{T.get('Q10')}\". [July 21]({A.get('S20')}): \"{T.get('Q11')}\"")
 need(f"Brad Carson is also the president of [Public First Action]({A.get('S14')}), by its tax return for 2025."); p=(O/'data'/FILES[13]).read_text()
 if not re.search(r'<PersonNm>BRAD CARSON</PersonNm>\s*<TitleTxt>PRESIDENT</TitleTxt>',p) or 'PUBLIC FIRST ACTION' not in p or '<TaxPeriodEndDt>2025-12-31<' not in p: bad('the tax return')
-KEEP='We take no money from the tech sector at all.|We don\'t take any kind of corporate contributions like you might see in other groups in Washington|you should know that that super PAC network of which Anthropic is a contributor, I actually run that as well|the bill text that\'s circulating does not meet the minimum requirements necessary for federal guardrails to keep AI development safe|It\'s worth acknowledging the seriousness with which Anthropic has approached this issue and some strong sections in their draft text|Anthropic is contributing $20 million to Public First Action|We\'re contributing an additional $20 million to Public First Action, bringing our total support to $40 million.'.split('|')
+KEEP='We take no money from the tech sector at all.|We don\'t take any kind of corporate contributions like you might see in other groups in Washington|you should know that that super PAC network of which Anthropic is a contributor, I actually run that as well|the bill text that\'s circulating does not meet the minimum requirements necessary for federal guardrails to keep AI development safe|It\'s worth acknowledging the seriousness with which Anthropic has approached this issue and some strong sections in their draft text|Anthropic is contributing $20 million to Public First Action|We\'re contributing an additional $20 million to Public First Action, bringing our total support to $40 million.'.split('|')+['Since founding KDCR Partners in 2007','on the request of the official at the time of the lobbying contact','identify the client on whose behalf the lobbying contact is made']
 if [z['words'] for z in Q[4:]]!=KEEP: bad('a passage from a talk or a web page')
 for t in (R,X):
     for x in re.findall(r'"([^"\n]+)"',t):
         if not any(x in w for w in T.values()): bad('a passage that is in no table: '+x[:80])
+# Lisa Kountoupes, and who has to say which client is calling
+LK='Lisa Kountoupes'; g25=[x for x in GR if x['filing_year']<2026]; g26=[x for x in GR if x['filing_year']==2026]; a26=[x for x in AN if x['filing_year']==2026]
+if not g25 or not all(LK in who(x) for x in g25) or not g26 or any(LK in who(x) for x in g26) or len(AN)!=5 or not all(LK in who(x) for x in AN): bad('where Lisa Kountoupes stands')
+four={n for x in a26 for n in who(x)}
+if four!={LK,*A3} or not four<={n for x in GR for n in who(x)} or set(who(AN[0]))-four!={'Adam Hechavarria','Lori Denham'} or set(who(AN[0]))-{n for x in GR for n in who(x)}!={'Lori Denham'}: bad('the four, and the two more names')
+need("The name is on the firm's registration for the group and on all of its reports for the group for 2024 and 2025, and on none for 2026. It is on all five papers of the firm for Anthropic."); need('So all four lobbyists on the firm\'s reports for Anthropic for 2026 have also stood on reports for the group: Lisa Kountoupes, Leslie Zelenko, MJ Kenny and David Peluso. The registration for Anthropic has two more names. Adam Hechavarria is on the group\'s reports, too. Lori Denham is on no paper for the group.')
+need(f"\"{T.get('Q12')}\" ([the firm]({A.get('S21')}))"); need(f"[United States Code, title 2, section 1609]({A.get('S22')}). A lobbyist who speaks with a member of Congress or their staff has to \"{T.get('Q14')}\", but only \"{T.get('Q13')}\".")
 # the other sentences
 for w in ('# Anthropic and the group that asks Congress for AI rules have the same three lobbyists, and their reports describe the work in the same sentence','Kountoupes Denham Carr & Reid is a lobbying firm in Washington.','Leslie Zelenko, David Peluso and MJ Kenny stand on both accounts in the second and the third quarter of 2026. In July 2026 the sentence that describes the work changed. It changed in both reports on one day, about five minutes apart.','Each report has a second entry on the federal budget. The table shows the first.','a busy firm may use one text for two clients in one field.','Times are Washington time. The new words are "economic impact".',"The older sentence was in the group's reports first.",'Brad Carson is the president of Americans for Responsible Innovation.','are two organizations. That money went to the first.','The last line is `PASS`.','an AI model made by Anthropic, one of the two clients on this page.'): need(w)
 from collections import defaultdict
