@@ -1,0 +1,34 @@
+{
+ "sha256": "ffdac4a14672e08fdb665aa99e9b5056d9b033fedef2c8bceeb2328880df4686",
+ "box": [
+  40,
+  0,
+  1672,
+  456
+ ],
+ "words": "Issues relating to safety, development, economic impact, and use of artificial intelligence.",
+ "marks": [
+  [
+   42,
+   50,
+   1519,
+   158
+  ],
+  [
+   42,
+   170,
+   1504,
+   278
+  ],
+  [
+   42,
+   290,
+   526,
+   398
+  ]
+ ],
+ "address": "https://lda.gov/filings/public/filing/53c96e3d-6604-4e42-91bb-12f51686106c/print/",
+ "page_sha256": "39a5bd5200e7a10f64c78f7772cc09f04aa92e1846e49321f4fb627f4447c76e",
+ "seen": "2026-12-24T05:58:54Z",
+ "how": "line 16 of the report, whole, in a narrow window"
+}

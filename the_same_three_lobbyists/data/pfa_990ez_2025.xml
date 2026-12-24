@@ -1,0 +1,188 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Return xmlns="http://www.irs.gov/efile" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.irs.gov/efile" returnVersion="2025v4.1">
+  <ReturnHeader binaryAttachmentCnt="0">
+    <ReturnTs>2026-11-17T10:59:05-00:00</ReturnTs>
+    <TaxPeriodEndDt>2025-12-31</TaxPeriodEndDt>
+    <PreparerFirmGrp>
+      <PreparerFirmEIN>821650312</PreparerFirmEIN>
+      <PreparerFirmName>
+        <BusinessNameLine1Txt>Alta CPA GroupLLC</BusinessNameLine1Txt>
+      </PreparerFirmName>
+      <PreparerUSAddress>
+        <AddressLine1Txt>59 Franklin St 2nd Floor</AddressLine1Txt>
+        <CityNm>Annapolis</CityNm>
+        <StateAbbreviationCd>MD</StateAbbreviationCd>
+        <ZIPCd>21401</ZIPCd>
+      </PreparerUSAddress>
+    </PreparerFirmGrp>
+    <ReturnTypeCd>990EZ</ReturnTypeCd>
+    <TaxPeriodBeginDt>2025-01-01</TaxPeriodBeginDt>
+    <Filer>
+      <EIN>412857315</EIN>
+      <BusinessName>
+        <BusinessNameLine1Txt>PUBLIC FIRST ACTION</BusinessNameLine1Txt>
+      </BusinessName>
+      <BusinessNameControlTxt>PUBL</BusinessNameControlTxt>
+      <USAddress>
+        <AddressLine1Txt>1930 18TH ST NW STE B2 2368</AddressLine1Txt>
+        <CityNm>WASHINGTON</CityNm>
+        <StateAbbreviationCd>DC</StateAbbreviationCd>
+        <ZIPCd>20009</ZIPCd>
+      </USAddress>
+    </Filer>
+    <BusinessOfficerGrp>
+      <PersonNm>BRAD CARSON</PersonNm>
+      <PersonTitleTxt>DIRECTOR</PersonTitleTxt>
+      <SignatureDt>2026-11-17</SignatureDt>
+      <DiscussWithPaidPreparerInd>true</DiscussWithPaidPreparerInd>
+    </BusinessOfficerGrp>
+    <PreparerPersonGrp>
+      <PreparerPersonNm>Jeffrey S Griffith</PreparerPersonNm>
+      <PTIN>P01081433</PTIN>
+      <PhoneNum>4103495101</PhoneNum>
+      <PreparationDt>2026-11-17</PreparationDt>
+    </PreparerPersonGrp>
+    <TaxYr>2025</TaxYr>
+  </ReturnHeader>
+  <ReturnData documentCnt="4">
+    <IRS990EZ documentId="990EZ" softwareId="25022248" softwareVersionNum="25.0.1.0">
+      <InitialReturnInd>X</InitialReturnInd>
+      <MethodOfAccountingAccrualInd>X</MethodOfAccountingAccrualInd>
+      <WebsiteAddressTxt>https//publicfirstaction.us</WebsiteAddressTxt>
+      <Organization501cInd organization501cTypeTxt="4">X</Organization501cInd>
+      <TypeOfOrganizationCorpInd>X</TypeOfOrganizationCorpInd>
+      <GrossReceiptsAmt>150000</GrossReceiptsAmt>
+      <InfoInScheduleOPartIInd>X</InfoInScheduleOPartIInd>
+      <ContributionsGiftsGrantsEtcAmt>150000</ContributionsGiftsGrantsEtcAmt>
+      <TotalRevenueAmt>150000</TotalRevenueAmt>
+      <GrantsAndSimilarAmountsPaidAmt>50000</GrantsAndSimilarAmountsPaidAmt>
+      <FeesAndOtherPymtToIndCntrctAmt>81053</FeesAndOtherPymtToIndCntrctAmt>
+      <TotalExpensesAmt>131053</TotalExpensesAmt>
+      <ExcessOrDeficitForYearAmt>18947</ExcessOrDeficitForYearAmt>
+      <NetAssetsOrFundBalancesEOYAmt>18947</NetAssetsOrFundBalancesEOYAmt>
+      <InfoInScheduleOPartIIInd>X</InfoInScheduleOPartIIInd>
+      <CashSavingsAndInvestmentsGrp>
+        <EOYAmt>48947</EOYAmt>
+      </CashSavingsAndInvestmentsGrp>
+      <Form990TotalAssetsGrp>
+        <BOYAmt>0</BOYAmt>
+        <EOYAmt>48947</EOYAmt>
+      </Form990TotalAssetsGrp>
+      <SumOfTotalLiabilitiesGrp>
+        <EOYAmt>30000</EOYAmt>
+      </SumOfTotalLiabilitiesGrp>
+      <NetAssetsOrFundBalancesGrp>
+        <BOYAmt>0</BOYAmt>
+        <EOYAmt>18947</EOYAmt>
+      </NetAssetsOrFundBalancesGrp>
+      <InfoInScheduleOPartIIIInd>X</InfoInScheduleOPartIIIInd>
+      <PrimaryExemptPurposeTxt>SEE SCH O</PrimaryExemptPurposeTxt>
+      <ProgramSrvcAccomplishmentGrp>
+        <DescriptionProgramSrvcAccomTxt>PUBLIC FIRST ACTION IS A 501C4 ORGANIZATION DEDICATED TO EDUCATING AMERICANS ON KEY AI ISSUES AND ADVANCING AN AI POLICY AGENDA IN WASHINGTON D.C. AND ACROSS THE COUNTRY THAT PRIORITIZES CONTINUED IN SCH O</DescriptionProgramSrvcAccomTxt>
+        <GrantsAndAllocationsAmt>50000</GrantsAndAllocationsAmt>
+        <ProgramServiceExpensesAmt>84000</ProgramServiceExpensesAmt>
+      </ProgramSrvcAccomplishmentGrp>
+      <TotalProgramServiceExpensesAmt>84000</TotalProgramServiceExpensesAmt>
+      <OfficerDirectorTrusteeEmplGrp>
+        <PersonNm>BRAD CARSON</PersonNm>
+        <TitleTxt>PRESIDENT</TitleTxt>
+        <AverageHrsPerWkDevotedToPosRt>005.00</AverageHrsPerWkDevotedToPosRt>
+        <CompensationAmt>0</CompensationAmt>
+      </OfficerDirectorTrusteeEmplGrp>
+      <OfficerDirectorTrusteeEmplGrp>
+        <PersonNm>JULIE CARSON</PersonNm>
+        <TitleTxt>SECRETARY</TitleTxt>
+        <AverageHrsPerWkDevotedToPosRt>002.00</AverageHrsPerWkDevotedToPosRt>
+        <CompensationAmt>0</CompensationAmt>
+      </OfficerDirectorTrusteeEmplGrp>
+      <OfficerDirectorTrusteeEmplGrp>
+        <PersonNm>CHRIS STEWART</PersonNm>
+        <TitleTxt>TREASURER</TitleTxt>
+        <AverageHrsPerWkDevotedToPosRt>002.00</AverageHrsPerWkDevotedToPosRt>
+        <CompensationAmt>0</CompensationAmt>
+      </OfficerDirectorTrusteeEmplGrp>
+      <ActivitiesNotPreviouslyRptInd>false</ActivitiesNotPreviouslyRptInd>
+      <ChgMadeToOrgnzngDocNotRptInd>false</ChgMadeToOrgnzngDocNotRptInd>
+      <OrganizationHadUBIInd>false</OrganizationHadUBIInd>
+      <SubjectToProxyTaxInd>false</SubjectToProxyTaxInd>
+      <OrganizationDissolvedEtcInd>false</OrganizationDissolvedEtcInd>
+      <Form1120PolFiledInd>false</Form1120PolFiledInd>
+      <MadeLoansToFromOfficersInd>false</MadeLoansToFromOfficersInd>
+      <EngagedInExcessBenefitTransInd>false</EngagedInExcessBenefitTransInd>
+      <ProhibitedTaxShelterTransInd>false</ProhibitedTaxShelterTransInd>
+      <BooksInCareOfDetail>
+        <PersonNm>THE MONEY WHEEL</PersonNm>
+        <USAddress>
+          <AddressLine1Txt>1325 W HOLLY STREET</AddressLine1Txt>
+          <CityNm>PHOENIX</CityNm>
+          <StateAbbreviationCd>AZ</StateAbbreviationCd>
+          <ZIPCd>85007</ZIPCd>
+        </USAddress>
+        <PhoneNum>4803755363</PhoneNum>
+      </BooksInCareOfDetail>
+      <ForeignFinancialAccountInd>false</ForeignFinancialAccountInd>
+      <ForeignOfficeInd>false</ForeignOfficeInd>
+      <DonorAdvisedFndsInd>false</DonorAdvisedFndsInd>
+      <OperateHospitalInd>false</OperateHospitalInd>
+      <TanningServicesProvidedInd>false</TanningServicesProvidedInd>
+      <RelatedOrganizationCtrlEntInd>false</RelatedOrganizationCtrlEntInd>
+      <PoliticalCampaignActyInd referenceDocumentId="990C">true</PoliticalCampaignActyInd>
+      <PartVIOfCompOfHghstPdEmplTxt>NONE</PartVIOfCompOfHghstPdEmplTxt>
+      <PartVIHghstPdCntrctProfSrvcTxt>NONE</PartVIHghstPdCntrctProfSrvcTxt>
+      <FiledScheduleAInd>false</FiledScheduleAInd>
+    </IRS990EZ>
+    <IRS990ScheduleB documentId="990B" softwareId="25022248" softwareVersionNum="25.0.1.0">
+      <ContributorInformationGrp>
+        <ContributorNum>RESTRICTED</ContributorNum>
+        <ContributorBusinessName>
+          <BusinessNameLine1>RESTRICTED</BusinessNameLine1>
+        </ContributorBusinessName>
+        <ContributorUSAddress>
+          <AddressLine1>RESTRICTED</AddressLine1>
+          <AddressLine2>RESTRICTED</AddressLine2>
+          <City>RESTRICTED</City>
+          <State>RESTRICTED</State>
+          <ZIPCode>RESTRICTED</ZIPCode>
+        </ContributorUSAddress>
+        <TotalContributionsAmt>RESTRICTED</TotalContributionsAmt>
+      </ContributorInformationGrp>
+    </IRS990ScheduleB>
+    <IRS990ScheduleC documentId="990C" softwareId="25022248" softwareVersionNum="25.0.1.0">
+      <PoliticalExpendituresAmt>50000</PoliticalExpendituresAmt>
+      <Expended527ActivitiesAmt>50000</Expended527ActivitiesAmt>
+      <TotalExemptFunctionExpendAmt>50000</TotalExemptFunctionExpendAmt>
+      <Form1120POLFiledInd>false</Form1120POLFiledInd>
+      <Section527PoliticalOrgGrp>
+        <OrganizationBusinessName>
+          <BusinessNameLine1Txt>DEFENDING OUR VALUES PAC</BusinessNameLine1Txt>
+        </OrganizationBusinessName>
+        <USAddress>
+          <AddressLine1Txt>2345 E THOMAS RD</AddressLine1Txt>
+          <CityNm>PHOENIX</CityNm>
+          <StateAbbreviationCd>AZ</StateAbbreviationCd>
+          <ZIPCd>85016</ZIPCd>
+        </USAddress>
+        <EIN>412948762</EIN>
+        <PaidInternalFundsAmt>50000</PaidInternalFundsAmt>
+      </Section527PoliticalOrgGrp>
+    </IRS990ScheduleC>
+    <IRS990ScheduleO documentId="990O" softwareId="25022248" softwareVersionNum="25.0.1.0">
+      <SupplementalInformationDetail>
+        <FormAndLineReferenceDesc>Form 990-EZ, Part I, Line 10, Grants Paid</FormAndLineReferenceDesc>
+        <ExplanationTxt>Activity GRANTS TO ORG, Grantee DEFENDING OUR VALUES PAC 2345 E THOMAS RD PHOENIX AZ 85016, Cash Grant 50,000, Relationship</ExplanationTxt>
+      </SupplementalInformationDetail>
+      <SupplementalInformationDetail>
+        <FormAndLineReferenceDesc>Form 990-EZ, Part II, Line 26, Liabilities</FormAndLineReferenceDesc>
+        <ExplanationTxt>ACCOUNTS PAYABLE Beginning of year 0, End of year 30,000</ExplanationTxt>
+      </SupplementalInformationDetail>
+      <SupplementalInformationDetail>
+        <FormAndLineReferenceDesc>Form 990-EZ, Part III, Line 28</FormAndLineReferenceDesc>
+        <ExplanationTxt>PUBLIC FIRST ACTION IS A 501C4 ORGANIZATION DEDICATED TO EDUCATING AMERICANS ON KEY AI ISSUES AND ADVANCING AN AI POLICY AGENDA IN WASHINGTON D.C. AND ACROSS THE COUNTRY THAT PRIORITIZES THE PUBLIC INTEREST. PUBLIC FIRST ACTION PRIORITIZES ISSUES INCLUDING SAFEGUARDS FOR CHILDREN, WORKERS, AND THE PUBLIC, STRENGTHENING US EXPORT CONTROLS ON ADVANCED SEMICONDUCTORS, TRANSPARENCY FOR LEADING AI LABS, AND MITIGATING MAJOR AI RISKS. PUBLIC FIRST ACTION STRONGLY SUPPORTS THE WORK OF STATE AND LOCAL LEGISLATURES TO ADDRESS EMERGING AI ISSUES AND OPPOSES FEDERAL EFFORTS TO FREEZE STATE PROGRESS WITHOUT ADEQUATE FEDERAL SAFEGUARDS.</ExplanationTxt>
+      </SupplementalInformationDetail>
+      <SupplementalInformationDetail>
+        <FormAndLineReferenceDesc>Form 990-EZ, Part III, Line 28</FormAndLineReferenceDesc>
+        <ExplanationTxt>PROGRAM CONTINUED THE PUBLIC INTEREST. PUBLIC FIRST ACTION PRIORITIZES ISSUES INCLUDING SAFEGUARDS FOR CHILDREN, WORKERS, AND THE PUBLIC, STRENGTHENING US EXPORT CONTROLS ON ADVANCED SEMICONDUCTORS, TRANSPARENCY FOR LEADING AI LABS, AND MITIGATING MAJOR AI RISKS. PUBLIC FIRST ACTION STRONGLY SUPPORTS THE WORK OF STATE AND LOCAL LEGISLATURES TO ADDRESS EMERGING AI ISSUES AND OPPOSES FEDERAL EFFORTS TO FREEZE STATE PROGRESS WITHOUT ADEQUATE FEDERAL SAFEGUARDS.</ExplanationTxt>
+      </SupplementalInformationDetail>
+    </IRS990ScheduleO>
+  </ReturnData>
+</Return>

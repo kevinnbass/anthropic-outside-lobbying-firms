@@ -1,0 +1,34 @@
+{
+ "sha256": "e4a9565fa7863892dfafd416e103ef74221d47057e20e231f7c25ab6d4af9622",
+ "box": [
+  40,
+  0,
+  1672,
+  696
+ ],
+ "words": "Issues relating to safety, development, economic impact, and use of artificial intelligence. Issues related to biosecurity. Issues related to data centers.",
+ "marks": [
+  [
+   42,
+   50,
+   1519,
+   158
+  ],
+  [
+   42,
+   170,
+   1504,
+   278
+  ],
+  [
+   42,
+   290,
+   526,
+   398
+  ]
+ ],
+ "address": "https://lda.gov/filings/public/filing/c86e7052-21aa-441a-9f1c-5701353eccfe/print/",
+ "page_sha256": "2175c1beac6dd8d3dde85ee34a61532125efe659e3c548712dfa1521a780956e",
+ "seen": "2026-12-24T05:58:54Z",
+ "how": "line 16 of the report, whole, in a narrow window"
+}

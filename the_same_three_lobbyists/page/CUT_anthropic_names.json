@@ -1,0 +1,52 @@
+{
+ "sha256": "13d08c21c97811747264934d4efe161b05ef80efdf7f797cf5e48df9dc5012a6",
+ "box": [
+  40,
+  68,
+  1567,
+  1064
+ ],
+ "words": "Lisa Kountoupes; Leslie Zelenko; MJ Kenny; David Peluso",
+ "marks": [
+  [
+   55,
+   448,
+   305,
+   552
+  ],
+  [
+   805,
+   448,
+   1135,
+   552
+  ],
+  [
+   55,
+   637,
+   193,
+   741
+  ],
+  [
+   805,
+   637,
+   1076,
+   741
+  ],
+  [
+   55,
+   826,
+   305,
+   930
+  ],
+  [
+   805,
+   826,
+   1076,
+   930
+  ]
+ ],
+ "address": "https://lda.gov/filings/public/filing/53c96e3d-6604-4e42-91bb-12f51686106c/print/",
+ "page_sha256": "39a5bd5200e7a10f64c78f7772cc09f04aa92e1846e49321f4fb627f4447c76e",
+ "seen": "2026-12-24T05:58:54Z",
+ "how": "line 18 of the report, the two columns with the names, in a narrow window; the columns to the right are empty"
+}

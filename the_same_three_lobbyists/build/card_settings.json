@@ -1,0 +1,51 @@
+{
+ "card": {
+  "title": [
+   "One firm, two clients,",
+   "the same three lobbyists"
+  ],
+  "under": "",
+  "foot_size": 66,
+  "foot": [
+   "From two reports of the lobbying firm Kountoupes Denham Carr & Reid for July to",
+   "September 2026, filed three minutes apart on October 15, 2026. The firm filed",
+   "67 reports for those months, and only these two have this sentence."
+  ]
+ },
+ "picture": {
+  "kind": "twoforms",
+  "table": "reports",
+  "tables": [
+   "reports"
+  ],
+  "high": 3600,
+  "title_size": 226,
+  "labels": [
+   "What they lobbied on:",
+   "Who did the lobbying:"
+  ],
+  "forms": [
+   {
+    "row": "R1",
+    "name": [
+     "Anthropic"
+    ],
+    "what": "the AI company",
+    "color": "#c96442",
+    "words": "CUT_anthropic_words",
+    "names": "CUT_anthropic_names"
+   },
+   {
+    "row": "R2",
+    "name": [
+     "Americans for",
+     "Responsible Innovation"
+    ],
+    "what": "lobbies for AI rules, run by Brad Carson",
+    "color": "#3b4a5e",
+    "words": "CUT_ari_words",
+    "names": "CUT_ari_names"
+   }
+  ]
+ }
+}

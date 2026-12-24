@@ -1,0 +1,358 @@
+{
+ "card": {
+  "foot": [
+   "From two reports of the lobbying firm Kountoupes Denham Carr & Reid for July to",
+   "September 2026, filed three minutes apart on October 15, 2026. The firm filed",
+   "67 reports for those months, and only these two have this sentence."
+  ],
+  "foot_size": 66,
+  "forms": [
+   {
+    "color": "#c96442",
+    "name": [
+     "Anthropic"
+    ],
+    "names": [
+     "Lisa Kountoupes",
+     "Leslie Zelenko",
+     "MJ Kenny",
+     "David Peluso"
+    ],
+    "prints": [
+     [
+      "CUT_anthropic_words",
+      [
+       [
+        42,
+        50,
+        1519,
+        158
+       ],
+       [
+        42,
+        170,
+        1504,
+        278
+       ],
+       [
+        42,
+        290,
+        526,
+        398
+       ]
+      ]
+     ],
+     [
+      "CUT_anthropic_names",
+      [
+       [
+        55,
+        448,
+        305,
+        552
+       ],
+       [
+        805,
+        448,
+        1135,
+        552
+       ],
+       [
+        55,
+        637,
+        193,
+        741
+       ],
+       [
+        805,
+        637,
+        1076,
+        741
+       ],
+       [
+        55,
+        826,
+        305,
+        930
+       ],
+       [
+        805,
+        826,
+        1076,
+        930
+       ]
+      ]
+     ]
+    ],
+    "said": "Issues relating to safety, development, economic impact, and use of artificial intelligence.",
+    "what": "the AI company"
+   },
+   {
+    "color": "#3b4a5e",
+    "name": [
+     "Americans for",
+     "Responsible Innovation"
+    ],
+    "names": [
+     "Adam Hechavarria",
+     "Leslie Zelenko",
+     "David Peluso",
+     "MJ Kenny",
+     "Denise Northrup"
+    ],
+    "prints": [
+     [
+      "CUT_ari_words",
+      [
+       [
+        42,
+        50,
+        1519,
+        158
+       ],
+       [
+        42,
+        170,
+        1504,
+        278
+       ],
+       [
+        42,
+        290,
+        526,
+        398
+       ]
+      ]
+     ],
+     [
+      "CUT_ari_names",
+      [
+       [
+        55,
+        448,
+        305,
+        552
+       ],
+       [
+        805,
+        448,
+        1135,
+        552
+       ],
+       [
+        55,
+        637,
+        305,
+        741
+       ],
+       [
+        805,
+        637,
+        1076,
+        741
+       ],
+       [
+        55,
+        826,
+        193,
+        930
+       ],
+       [
+        805,
+        826,
+        1076,
+        930
+       ]
+      ]
+     ]
+    ],
+    "said": "Issues relating to safety, development, economic impact, and use of artificial intelligence. Issues related to biosecurity. Issues related to data centers.",
+    "what": "lobbies for AI rules, run by Brad Carson"
+   }
+  ],
+  "high": 3600,
+  "kind": "twoforms",
+  "labels": [
+   "What they lobbied on:",
+   "Who did the lobbying:"
+  ],
+  "same": [
+   "Leslie Zelenko",
+   "MJ Kenny",
+   "David Peluso"
+  ],
+  "title": [
+   "One firm, two clients,",
+   "the same three lobbyists"
+  ],
+  "title_size": 226,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2329,
+    325
+   ],
+   "text": "One firm, two clients,"
+  },
+  {
+   "box": [
+    130,
+    359,
+    2692,
+    571
+   ],
+   "text": "the same three lobbyists"
+  },
+  {
+   "box": [
+    130,
+    3422,
+    2064,
+    3485
+   ],
+   "text": "67 reports for those months, and only these two have this sentence."
+  },
+  {
+   "box": [
+    130,
+    3333,
+    2346,
+    3396
+   ],
+   "text": "September 2026, filed three minutes apart on October 15, 2026. The firm filed"
+  },
+  {
+   "box": [
+    130,
+    3244,
+    2451,
+    3307
+   ],
+   "text": "From two reports of the lobbying firm Kountoupes Denham Carr & Reid for July to"
+  },
+  {
+   "box": [
+    130,
+    751,
+    691,
+    865
+   ],
+   "text": "Anthropic"
+  },
+  {
+   "box": [
+    130,
+    900,
+    661,
+    973
+   ],
+   "text": "the AI company"
+  },
+  {
+   "box": [
+    1550,
+    751,
+    2347,
+    843
+   ],
+   "text": "Americans for"
+  },
+  {
+   "box": [
+    1550,
+    890,
+    2858,
+    1004
+   ],
+   "text": "Responsible Innovation"
+  },
+  {
+   "box": [
+    1550,
+    1039,
+    2864,
+    1112
+   ],
+   "text": "lobbies for AI rules, run by Brad Carson"
+  },
+  {
+   "box": [
+    130,
+    1188,
+    973,
+    1267
+   ],
+   "text": "What they lobbied on:"
+  },
+  {
+   "box": [
+    1550,
+    1188,
+    2393,
+    1267
+   ],
+   "text": "What they lobbied on:"
+  },
+  {
+   "box": [
+    130,
+    1967,
+    969,
+    2047
+   ],
+   "text": "Who did the lobbying:"
+  },
+  {
+   "box": [
+    1550,
+    1967,
+    2389,
+    2047
+   ],
+   "text": "Who did the lobbying:"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    1297,
+    1450,
+    1700
+   ],
+   "name": "the print CUT_anthropic_words"
+  },
+  {
+   "box": [
+    1550,
+    1297,
+    2870,
+    1887
+   ],
+   "name": "the print CUT_ari_words"
+  },
+  {
+   "box": [
+    130,
+    2077,
+    1450,
+    2955
+   ],
+   "name": "the print CUT_anthropic_names"
+  },
+  {
+   "box": [
+    1550,
+    2077,
+    2870,
+    3115
+   ],
+   "name": "the print CUT_ari_names"
+  }
+ ],
+ "size": 1
+}

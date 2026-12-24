@@ -1,0 +1,52 @@
+{
+ "sha256": "c5db67d196c0f6fc7680989cd3ce8b41ec88b1fa8e40f73066b6da23626f3e55",
+ "box": [
+  40,
+  68,
+  1567,
+  1256
+ ],
+ "words": "Adam Hechavarria; Leslie Zelenko; David Peluso; MJ Kenny; Denise Northrup",
+ "marks": [
+  [
+   55,
+   448,
+   305,
+   552
+  ],
+  [
+   805,
+   448,
+   1135,
+   552
+  ],
+  [
+   55,
+   637,
+   305,
+   741
+  ],
+  [
+   805,
+   637,
+   1076,
+   741
+  ],
+  [
+   55,
+   826,
+   193,
+   930
+  ],
+  [
+   805,
+   826,
+   1076,
+   930
+  ]
+ ],
+ "address": "https://lda.gov/filings/public/filing/c86e7052-21aa-441a-9f1c-5701353eccfe/print/",
+ "page_sha256": "2175c1beac6dd8d3dde85ee34a61532125efe659e3c548712dfa1521a780956e",
+ "seen": "2026-12-24T05:58:55Z",
+ "how": "line 18 of the report, the two columns with the names, in a narrow window; the columns to the right are empty"
+}
