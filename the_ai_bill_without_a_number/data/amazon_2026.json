@@ -1,0 +1,323 @@
+{
+ "cut_from": {
+  "address": "https://lda.gov/api/v1/filings/?registrant_name=amazon.com+services&filing_year=2026&ordering=dt_posted&page_size=25",
+  "read_utc": "2026-12-24T06:28:37Z",
+  "bytes": 184191,
+  "sha256": "3dc4d59f4349ee3b7e7ad797a0d9e34fadb972936fa809839fff59b9fd37d1a0"
+ },
+ "count": 3,
+ "results": [
+  {
+   "filing_uuid": "eb88d053-1e97-4089-8e38-d2234c9bb80e",
+   "filing_type_display": "1st Quarter - Report",
+   "filing_year": 2026,
+   "filing_period": "first_quarter",
+   "dt_posted": "2026-04-20T17:25:07-04:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/eb88d053-1e97-4089-8e38-d2234c9bb80e/print/",
+   "registrant": "AMAZON.COM SERVICES LLC",
+   "client": "AMAZON.COM SERVICES LLC",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Intelligence",
+     "description": "Issues related to IT systems improvements and cloud computing technology, including the Intelligence Authorization Act (IAA) for Fiscal Year 2027 (draft bill - no numbers) and implementation of the FY26 National Defense Authorization Act (P.L. 119-60)."
+    },
+    {
+     "general_issue_code_display": "Aviation/Airlines/Airports",
+     "description": "Issues related to drones and air cargo, including implementation of the Federal Aviation Administration Reauthorization Act of 2024 (P.L. 118-63)."
+    },
+    {
+     "general_issue_code_display": "Education",
+     "description": "Issues related to job training in the CHIPS and Science Act of 2022 (P.L. 117-167), and implementation of the National Defense Authorization Act for Fiscal Year 2024 (P.L. 118-31) and the National Defense Authorization Act for Fiscal Year 2025 (P.L. 118-159.)"
+    },
+    {
+     "general_issue_code_display": "Energy/Nuclear",
+     "description": "Issues related to Amazon's Climate Pledge, including development of carbon-free energy sources, renewable energy deployment, grid infrastructure, stability, and storage; energy efficient standards; and the Standardizing Permitting and Expediting Economic Development Act (SPEED Act) (H.R. 4776)."
+    },
+    {
+     "general_issue_code_display": "Telecommunications",
+     "description": "Issues related to broadband access and affordability, satellite communications, space safety, device accessibility, Section 230 reform, content moderation, online video, and the Universal Service Fund (USF)."
+    },
+    {
+     "general_issue_code_display": "Homeland Security",
+     "description": "Issues related to cybersecurity, including critical infrastructure protection, payments security, cloud security, authentication, government procurement, cybersecurity incident reporting, and artificial intelligence, including implementation of the FY26 National Defense Authorization Act (P.L. 119-60), and the Servicemember Quality of Life Improvement and National Defense Authorization Act for Fiscal Year 2025 (P.L. 118-159)."
+    },
+    {
+     "general_issue_code_display": "Postal",
+     "description": "Issues related to postal rates, service performance, and the transportation of hazardous materials."
+    },
+    {
+     "general_issue_code_display": "Copyright/Patent/Trademark",
+     "description": "Issues related to intellectual property, including the NO FAKES Act (S. 1367), counterfeits, music licensing, and issues related to patent reform, International Trade Commission patent investigations, intermediary liability, and patent reform, including the RESTORE Patents Act (H.R. 1574 / S. 708), the Patent Eligibility Restoration (PERA) Act (H.R. 3152 / S. 1546), and the Promoting and Respecting Economically Vital American Innovation Leadership (PREVAIL) Act (H.R. 3160 / S. 1553)."
+    },
+    {
+     "general_issue_code_display": "Taxation/Internal Revenue Code",
+     "description": "Issues related to taxes, digital goods and services, renewable energy tax credits, and international and corporate taxation, including H.R. 1 - To provide for reconciliation pursuant to title II of H. Con. Res. 14. (P.L. 119-21), the United States-Taiwan Expedited Double Tax Relief Act (H.R. 33 / S. 199), and implementation of the Tax Cut and Jobs Act (P.L. 115-97)."
+    },
+    {
+     "general_issue_code_display": "Consumer Issues/Safety/Products",
+     "description": "Issues related to data protection, encryption, data retention, data breach notification, data security, cross border data flows, privacy, law enforcement access, fraud prevention, product safety related to the sale of counterfeit and/or stolen products, including the Combating Organized Retail Crime Act (S. 1404 / H.R. 2853), and cloud computing. Issues related to artificial intelligence safety and research and development, including the CREATE AI Act (H.R. 2385)."
+    },
+    {
+     "general_issue_code_display": "Computer Industry",
+     "description": "Issues related to cybersecurity, cloud security, IT modernization, and government procurement, including implementation of the FY26 National Defense Authorization Act (P.L. 119-60), the Strengthening Agency Management and Oversight of Software Assets Act (H.R. 1695 / S. 931), the Protecting AI and Cloud Competition in Defense Act of 2025 (H.R. 3434 / S. 1775), implementation of the Servicemember Quality of Life Improvement and National Defense Authorization Act for Fiscal Year 2025 (P.L. 118-159), and the Federal Improvement in Technology (FIT) Procurement Act (H.R. 4123)."
+    },
+    {
+     "general_issue_code_display": "Immigration",
+     "description": "Issues related to immigration, high-skilled immigration, and non-immigrant visas, including issues related to employment-based visas, green card backlog, and the STEM visa exemption provision."
+    },
+    {
+     "general_issue_code_display": "Trade (domestic/foreign)",
+     "description": "Issues related to US trade policy, including USMCA, the World Trade Organization, the World Customs Organization, China, country of origin labeling, US customs policy and procedures, US tariffs, foreign direct investment, issues related to domestic semiconductor manufacturing and research, export controls, sanctions, and supply chain, and other trade practices, including the COOL Online Act (S.294), and the ENFORCE Act (draft bill - no numbers)."
+    },
+    {
+     "general_issue_code_display": "Defense",
+     "description": "Issues related to technology, procurement, and space policy, including the National Defense Authorization Act (draft bill - no numbers), and the FoRGED Act (S. 5618), and implementation of the FY26 National Defense Authorization Act (P.L. 119-60)."
+    },
+    {
+     "general_issue_code_display": "Financial Institutions/Investments/Securities",
+     "description": "Issues related to payment processing, corporate governance, debit reforms, financial innovation and technology, lending, gift cards, money transmission licensing, fraud prevention, payment authentication, data security, the CFPB open banking rule, the Credit Card Competition Act (draft bill - no numbers), implementation of the Consolidated Appropriations Act 2026 (P.L. 119-75), and financial inclusion."
+    },
+    {
+     "general_issue_code_display": "Transportation",
+     "description": "Issues related to surface transportation, including autonomous vehicles, community infrastructure investments, hazardous materials, U.S. internal supply chain and goods movement, and maritime transportation; issues related to infrastructure."
+    },
+    {
+     "general_issue_code_display": "Welfare",
+     "description": "Issues related to USDA SNAP online purchasing, including reauthorization of the Agricultural Improvement Act of 2018 (P.L. 115-334), Electronic Benefit Transfer, the Special Supplemental Nutrition Program for Women, Infants, and Children (WIC), and food safety."
+    },
+    {
+     "general_issue_code_display": "Small Business",
+     "description": "Issues related to e-commerce opportunities for small businesses."
+    },
+    {
+     "general_issue_code_display": "Labor Issues/Antitrust/Workplace",
+     "description": "Issues related to veterans hiring and training, employee compensation and benefits, workplace safety, competition, contracting, and minimum wage, including the Warehouse Worker Protection Act (S. 2613)."
+    },
+    {
+     "general_issue_code_display": "Government Issues",
+     "description": "Issues related to IT modernization, cybersecurity, FedRAMP, open data, and government procurement, including implementation of the National Defense Authorization Act for Fiscal Year 2024 (P.L. 118-31, implementation of the Servicemember Quality of Life Improvement and National Defense Authorization Act for Fiscal Year 2025 (P.L. 118-159), implementation of Federal Acquisition Reform; implementation of the Foundations for Evidence-Based Policymaking Act of 2018 (P.L. 115-435), the Continuing Appropriations and Extensions Act of 2025 (H.R. 9747), the Strengthening Agency Management and Oversight of Software Assets Act (H.R. 5457 / S. 1956), implementation of the Federal Information Security Management Act (P.L. 107-347), the Federal Improvement in Technology (FIT) Procurement Act (H.R. 4123), and implementation of the Federal Artificial Intelligence Risk Management Act of 2023 (P.L. 117-263)."
+    },
+    {
+     "general_issue_code_display": "Budget/Appropriations",
+     "description": "Issues related to IT modernization, cloud computing, and IP in general appropriations and the federal budget."
+    },
+    {
+     "general_issue_code_display": "Health Issues",
+     "description": "Issues related to health information technology, Medicare, healthcare, pharmacy policy, and telehealth, the CONNECT for Health Act (S. 1261), and the Telehealth Modernization Act (H.R. 5081 / S. 2709)."
+    },
+    {
+     "general_issue_code_display": "Environment/Superfund",
+     "description": "Issues related to Amazons Climate Pledge, including carbon-free energy development, grid modernization, energy and grid reliability, Standardizing Permitting and Expediting Economic Development Act (SPEED Act) (H.R.4776), and Energy and Water Development and Related Agencies Appropriations Act, 2026 (H.R. 4553/S.3293)"
+    }
+   ]
+  },
+  {
+   "filing_uuid": "10119e1b-77e7-4537-ab88-f4ecb8439048",
+   "filing_type_display": "2nd Quarter - Report",
+   "filing_year": 2026,
+   "filing_period": "second_quarter",
+   "dt_posted": "2026-07-20T17:18:03-04:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/10119e1b-77e7-4537-ab88-f4ecb8439048/print/",
+   "registrant": "AMAZON.COM SERVICES LLC",
+   "client": "AMAZON.COM SERVICES LLC",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Aviation/Airlines/Airports",
+     "description": "Issues related to drones and air cargo, including implementation of the Federal Aviation Administration Reauthorization Act of 2024 (P.L. 118-63)."
+    },
+    {
+     "general_issue_code_display": "Energy/Nuclear",
+     "description": "Issues related to Amazon's Climate Pledge, including development of carbon-free energy sources, renewable energy deployment, grid infrastructure, stability, and storage; energy efficient standards; and the Standardizing Permitting and Expediting Economic Development Act (SPEED Act) (H.R. 4776)."
+    },
+    {
+     "general_issue_code_display": "Taxation/Internal Revenue Code",
+     "description": "Issues related to taxes, digital goods and services, renewable energy tax credits, and international and corporate taxation, including H.R. 1 - To provide for reconciliation pursuant to title II of H. Con. Res. 14. (P.L. 119-21), the United States-Taiwan Expedited Double Tax Relief Act (H.R. 33 / S. 199), and implementation of the Tax Cut and Jobs Act (P.L. 115-97)."
+    },
+    {
+     "general_issue_code_display": "Telecommunications",
+     "description": "Issues related to broadband access and affordability, satellite communications, space safety, device accessibility, Section 230 reform, content moderation, online video, and the Universal Service Fund (USF)."
+    },
+    {
+     "general_issue_code_display": "Copyright/Patent/Trademark",
+     "description": "Issues related to intellectual property, including the NO FAKES Act (S. 1367), counterfeits, music licensing, and issues related to patent reform, International Trade Commission patent investigations, intermediary liability, and patent reform, including the RESTORE Patents Act (H.R. 1574 / S. 708), the Patent Eligibility Restoration (PERA) Act (H.R. 3152 / S. 1546), and the Promoting and Respecting Economically Vital American Innovation Leadership (PREVAIL) Act (H.R. 3160 / S. 1553)."
+    },
+    {
+     "general_issue_code_display": "Consumer Issues/Safety/Products",
+     "description": "Issues related to data protection, encryption, data retention, data breach notification, data security, cross border data flows, privacy, law enforcement access, fraud prevention, product safety related to the sale of counterfeit and/or stolen products, including the Combating Organized Retail Crime Act (S. 1404 / H.R. 2853), and cloud computing. Issues related to artificial intelligence safety and research and development, including the CREATE AI Act (H.R. 2385). Issues related to sports licensing, including the Protect College Sports Act (S. 4668)."
+    },
+    {
+     "general_issue_code_display": "Homeland Security",
+     "description": "Issues related to cybersecurity, including critical infrastructure protection, payments security, cloud security, authentication, government procurement, cybersecurity incident reporting, and artificial intelligence, including the National Defense Authorization Act for Fiscal Year 2027 (H.R. 8800), and implementation of the FY26 National Defense Authorization Act (P.L. 119-60)."
+    },
+    {
+     "general_issue_code_display": "Postal",
+     "description": "Issues related to postal rates, service performance, and the transportation of hazardous materials."
+    },
+    {
+     "general_issue_code_display": "Computer Industry",
+     "description": "Issues related to cybersecurity, cloud security, IT modernization, and government procurement, including the National Defense Authorization Act for Fiscal Year 2027 (H.R. 8800), implementation of the FY26 National Defense Authorization Act (P.L. 119-60), the Strengthening Agency Management and Oversight of Software Assets Act (H.R. 1695 / S. 931), the Protecting AI and Cloud Competition in Defense Act of 2025 (H.R. 3434 / S. 1775), implementation of the Servicemember Quality of Life Improvement and National Defense Authorization Act for Fiscal Year 2025 (P.L. 118-159), and the Federal Improvement in Technology (FIT) Procurement Act (H.R. 4123)."
+    },
+    {
+     "general_issue_code_display": "Immigration",
+     "description": "Issues related to immigration, high-skilled immigration, and non-immigrant visas, including issues related to employment-based visas, green card backlog, and the STEM visa exemption provision."
+    },
+    {
+     "general_issue_code_display": "Trade (domestic/foreign)",
+     "description": "Issues related to US trade policy, including USMCA, the World Trade Organization, the World Customs Organization, China, country of origin labeling, US customs policy and procedures, US tariffs, foreign direct investment, issues related to domestic semiconductor manufacturing and research, export controls, sanctions, and supply chain, and other trade practices, including the COOL Online Act (S.294), and the ENFORCE Act (draft bill - no numbers)."
+    },
+    {
+     "general_issue_code_display": "Defense",
+     "description": "Issues related to technology, procurement, and space policy, including the National Defense Authorization Act for Fiscal Year 2027 (H.R. 8800), the FoRGED Act (S. 5618), and implementation of the FY26 National Defense Authorization Act (P.L. 119-60)."
+    },
+    {
+     "general_issue_code_display": "Intelligence",
+     "description": "Issues related to IT systems improvements and cloud computing technology, including the Intelligence Authorization Act (IAA) for Fiscal Year 2027 (S. 4615) and implementation of the FY26 National Defense Authorization Act (P.L. 119-60)."
+    },
+    {
+     "general_issue_code_display": "Financial Institutions/Investments/Securities",
+     "description": "Issues related to payment processing, corporate governance, debit reforms, financial innovation and technology, lending, gift cards, money transmission licensing, fraud prevention, payment authentication, data security, the CFPB open banking rule, the Credit Card Competition Act (S. 3623 / H.R. 7035), implementation of the Consolidated Appropriations Act 2026 (P.L. 119-75), and financial inclusion."
+    },
+    {
+     "general_issue_code_display": "Transportation",
+     "description": "Issues related to surface transportation, including autonomous vehicles, community infrastructure investments, hazardous materials, U.S. internal supply chain and goods movement, and maritime transportation; issues related to infrastructure."
+    },
+    {
+     "general_issue_code_display": "Welfare",
+     "description": "Issues related to USDA SNAP online purchasing, including reauthorization of the Agricultural Improvement Act of 2018 (P.L. 115-334), Electronic Benefit Transfer, the Special Supplemental Nutrition Program for Women, Infants, and Children (WIC), and food safety."
+    },
+    {
+     "general_issue_code_display": "Small Business",
+     "description": "Issues related to e-commerce opportunities for small businesses."
+    },
+    {
+     "general_issue_code_display": "Labor Issues/Antitrust/Workplace",
+     "description": "Issues related to veterans hiring and training, employee compensation and benefits, workplace safety, competition, contracting, and minimum wage, including the Warehouse Worker Protection Act (S. 2613), and the American Innovation and Choice Online Act (S. 4746)."
+    },
+    {
+     "general_issue_code_display": "Education",
+     "description": "Issues related to job training in the CHIPS and Science Act of 2022 (P.L. 117-167)."
+    },
+    {
+     "general_issue_code_display": "Government Issues",
+     "description": "Issues related to IT modernization, cybersecurity, FedRAMP, open data, and government procurement, including implementation of the National Defense Authorization Act for Fiscal Year 2024 (P.L. 118-31, implementation of the Servicemember Quality of Life Improvement and National Defense Authorization Act for Fiscal Year 2025 (P.L. 118-159), implementation of Federal Acquisition Reform; implementation of the Foundations for Evidence-Based Policymaking Act of 2018 (P.L. 115-435), the Continuing Appropriations and Extensions Act of 2025 (H.R. 9747), the Strengthening Agency Management and Oversight of Software Assets Act (H.R. 5457 / S. 1956), implementation of the Federal Information Security Management Act (P.L. 107-347), the Federal Improvement in Technology (FIT) Procurement Act (H.R. 4123), implementation of the Federal Artificial Intelligence Risk Management Act of 2023 (P.L. 117-263), and the National Defense Authorization Act for Fiscal Year 2027 (H.R. 8800)."
+    },
+    {
+     "general_issue_code_display": "Budget/Appropriations",
+     "description": "Issues related to IT modernization, cloud computing, and IP in general appropriations and the federal budget."
+    },
+    {
+     "general_issue_code_display": "Health Issues",
+     "description": "Issues related to health information technology, Medicare, healthcare, pharmacy policy, and telehealth."
+    },
+    {
+     "general_issue_code_display": "Environment/Superfund",
+     "description": "Issues related to Amazons Climate Pledge, including carbon-free energy development, grid modernization, energy and grid reliability, Standardizing Permitting and Expediting Economic Development Act (SPEED Act) (H.R.4776), and Energy and Water Development and Related Agencies Appropriations Act, 2026 (H.R. 4553/S.3293)"
+    }
+   ]
+  },
+  {
+   "filing_uuid": "f57759bc-7305-428e-83b4-7c4ce6195bbf",
+   "filing_type_display": "3rd Quarter - Report",
+   "filing_year": 2026,
+   "filing_period": "third_quarter",
+   "dt_posted": "2026-10-20T17:24:14-04:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/f57759bc-7305-428e-83b4-7c4ce6195bbf/print/",
+   "registrant": "AMAZON.COM SERVICES LLC",
+   "client": "AMAZON.COM SERVICES LLC",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Education",
+     "description": "Issues related to job training in the CHIPS and Science Act of 2022 (P.L. 117-167)."
+    },
+    {
+     "general_issue_code_display": "Energy/Nuclear",
+     "description": "Issues related to Amazon's Climate Pledge, including development of carbon-free energy sources, renewable energy deployment, grid infrastructure, stability, and storage; energy efficient standards; and the Standardizing Permitting and Expediting Economic Development Act (SPEED Act) (H.R. 4776)."
+    },
+    {
+     "general_issue_code_display": "Telecommunications",
+     "description": "Issues related to broadband access and affordability, satellite communications, and spectrum, including The Satellite and Telecommunications Streamlining Act (S. 3639 / H.R. 8255), space safety, device accessibility, Section 230 reform, content moderation, online video, and the Universal Service Fund (USF)."
+    },
+    {
+     "general_issue_code_display": "Copyright/Patent/Trademark",
+     "description": "Issues related to intellectual property, including the NO FAKES Act (S. 1367), counterfeits, music licensing, and issues related to patent reform, International Trade Commission patent investigations, intermediary liability, and patent reform, including the RESTORE Patents Act (H.R. 1574 / S. 708), the Patent Eligibility Restoration (PERA) Act (H.R. 3152 / S. 1546), and the Promoting and Respecting Economically Vital American Innovation Leadership (PREVAIL) Act (H.R. 3160 / S. 1553)."
+    },
+    {
+     "general_issue_code_display": "Taxation/Internal Revenue Code",
+     "description": "Issues related to taxes, digital goods and services, renewable energy tax credits, and international and corporate taxation, including H.R. 1 - To provide for reconciliation pursuant to title II of H. Con. Res. 14. (P.L. 119-21), the United States-Taiwan Expedited Double Tax Relief Act (H.R. 33 / S. 199), and implementation of the Tax Cut and Jobs Act (P.L. 115-97)."
+    },
+    {
+     "general_issue_code_display": "Consumer Issues/Safety/Products",
+     "description": "Issues related to data protection, encryption, data retention, data breach notification, data security, cross border data flows, privacy, law enforcement access, fraud prevention, product safety related to the sale of counterfeit and/or stolen products, including the Combating Organized Retail Crime Act (S. 1404 / H.R. 2853), and cloud computing. Issues related to artificial intelligence safety and research and development, including the CREATE AI Act (H.R. 2385). Issues related to sports licensing, including the Protect College Sports Act (S. 4668)."
+    },
+    {
+     "general_issue_code_display": "Homeland Security",
+     "description": "Issues related to cybersecurity, including critical infrastructure protection, payments security, cloud security, authentication, government procurement, cybersecurity incident reporting, and artificial intelligence, including the National Defense Authorization Act for Fiscal Year 2027 (H.R. 8800), and implementation of the FY26 National Defense Authorization Act (P.L. 119-60)."
+    },
+    {
+     "general_issue_code_display": "Postal",
+     "description": "Issues related to postal rates, service performance, and the transportation of hazardous materials."
+    },
+    {
+     "general_issue_code_display": "Computer Industry",
+     "description": "Issues related to cybersecurity, cloud security, IT modernization, and government procurement, including the National Defense Authorization Act for Fiscal Year 2027 (H.R. 8800), implementation of the FY26 National Defense Authorization Act (P.L. 119-60), the Strengthening Agency Management and Oversight of Software Assets Act (H.R. 1695 / S. 931), the Protecting AI and Cloud Competition in Defense Act of 2025 (H.R. 3434 / S. 1775), and the Federal Improvement in Technology (FIT) Procurement Act (H.R. 4123)."
+    },
+    {
+     "general_issue_code_display": "Immigration",
+     "description": "Issues related to immigration, high-skilled immigration, and non-immigrant visas, including issues related to employment-based visas, and the green card backlog."
+    },
+    {
+     "general_issue_code_display": "Trade (domestic/foreign)",
+     "description": "Issues related to US trade policy, including USMCA, the World Trade Organization, the World Customs Organization, China, country of origin labeling, US customs policy and procedures, US tariffs, foreign direct investment, issues related to domestic semiconductor manufacturing and research, export controls, sanctions, and supply chain, and other trade practices, including the COOL Online Act (S.294), the Remote Access Security Act (RASA) (H.R. 2683 / S. 3519), the Chip Security Act (H.R. 3447 / S. 1705), AI OVERWATCH Act (H.R. 6875 / S. 4456), MATCH Act (H.R. 8170 / S. 4281), and the ENFORCE Act (draft bill - no numbers)."
+    },
+    {
+     "general_issue_code_display": "Defense",
+     "description": "Issues related to technology, procurement, and space policy, including the National Defense Authorization Act for Fiscal Year 2027 (H.R. 8800 / S. 4784), the Department of Defense Appropriations Act, 2026 (H.R. 4016), the Intelligence Authorization Act for Fiscal Year 2027 (H.R. 9264), the FoRGED Act (S. 5618), and implementation of the FY26 National Defense Authorization Act (P.L. 119-60)."
+    },
+    {
+     "general_issue_code_display": "Intelligence",
+     "description": "Issues related to IT systems improvements and cloud computing technology, including the Intelligence Authorization Act (IAA) for Fiscal Year 2027 (S. 4615) and implementation of the FY26 National Defense Authorization Act (P.L. 119-60)."
+    },
+    {
+     "general_issue_code_display": "Aviation/Airlines/Airports",
+     "description": "Issues related to drones and air cargo, including implementation of the Federal Aviation Administration Reauthorization Act of 2024 (P.L. 118-63)."
+    },
+    {
+     "general_issue_code_display": "Financial Institutions/Investments/Securities",
+     "description": "Issues related to payment processing, corporate governance, debit reforms, financial innovation and technology, lending, gift cards, money transmission licensing, fraud prevention, payment authentication, data security, the CFPB open banking rule, the Credit Card Competition Act (S. 3623 / H.R. 7035), implementation of the Consolidated Appropriations Act 2026 (P.L. 119-75), and financial inclusion."
+    },
+    {
+     "general_issue_code_display": "Transportation",
+     "description": "Issues related to surface transportation, including autonomous vehicles, community infrastructure investments, hazardous materials, U.S. internal supply chain and goods movement, and maritime transportation; issues related to infrastructure."
+    },
+    {
+     "general_issue_code_display": "Welfare",
+     "description": "Issues related to USDA SNAP online purchasing, including reauthorization of the Agricultural Improvement Act of 2018 (P.L. 115-334), Electronic Benefit Transfer, the Special Supplemental Nutrition Program for Women, Infants, and Children (WIC), and food safety."
+    },
+    {
+     "general_issue_code_display": "Small Business",
+     "description": "Issues related to e-commerce opportunities for small businesses."
+    },
+    {
+     "general_issue_code_display": "Labor Issues/Antitrust/Workplace",
+     "description": "Issues related to veterans hiring and training, employee compensation and benefits, workplace safety, competition, contracting, including the Faster Labor Contracts Act (H.R. 5408 / S. 844), Warehouse Worker Protection Act (S. 2613), the Advertising Middlemen Endangering Rigorous Internet Competition Accountability Act (S. 1060), and the American Innovation and Choice Online Act (S. 4746)."
+    },
+    {
+     "general_issue_code_display": "Government Issues",
+     "description": "Issues related to IT modernization, cybersecurity, FedRAMP, open data, and government procurement, including implementation of the Servicemember Quality of Life Improvement and National Defense Authorization Act for Fiscal Year 2025 (P.L. 118-159), implementation of Federal Acquisition Reform; implementation of the Foundations for Evidence-Based Policymaking Act of 2018 (P.L. 115-435), the Continuing Appropriations and Extensions Act of 2025 (H.R. 9747), the Strengthening Agency Management and Oversight of Software Assets Act (H.R. 5457 / S. 1956), implementation of the Federal Information Security Management Act (P.L. 107-347), the Federal Improvement in Technology (FIT) Procurement Act (H.R. 4123), implementation of the Federal Artificial Intelligence Risk Management Act of 2023 (P.L. 117-263), and the National Defense Authorization Act for Fiscal Year 2027 (H.R. 8800)."
+    },
+    {
+     "general_issue_code_display": "Budget/Appropriations",
+     "description": "Issues related to IT modernization, cloud computing, and IP in general appropriations and the federal budget."
+    },
+    {
+     "general_issue_code_display": "Health Issues",
+     "description": "Issues related to health information technology, Medicare, healthcare, pharmacy policy, and telehealth."
+    },
+    {
+     "general_issue_code_display": "Environment/Superfund",
+     "description": "Issues related to Amazons Climate Pledge, including carbon-free energy development, grid modernization, energy and grid reliability, Standardizing Permitting and Expediting Economic Development Act (SPEED Act) (H.R.4776), and Energy and Water Development and Related Agencies Appropriations Act, 2026 (H.R. 4553/S.3293)"
+    }
+   ]
+  }
+ ]
+}

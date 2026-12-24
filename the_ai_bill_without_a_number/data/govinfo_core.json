@@ -1,0 +1,72 @@
+{
+ "asked": {
+  "read_utc": "2026-12-24T06:54:03Z",
+  "query": "\"National Security Safeguards Act\""
+ },
+ "sha256_of_the_answer": "c76ca3d93ea144238abbf3e8e6895921f8dca048d397e852a4f7fb6c4b3d433b",
+ "answer": {
+  "st": "\"National Security Safeguards Act\"",
+  "currentPage": 0,
+  "iTotalCount": 0,
+  "nextPage": 0,
+  "previousPage": 0,
+  "navigators": [
+   {
+    "name": "accodenav",
+    "displayName": "Collection",
+    "customSortName": "count",
+    "type": 0,
+    "tree": false,
+    "selected": false,
+    "collectionSpecific": false,
+    "hasMore": false,
+    "buckets": []
+   },
+   {
+    "name": "publishdatehier",
+    "displayName": "Date Published",
+    "customSortName": "count",
+    "type": 0,
+    "tree": true,
+    "selected": false,
+    "collectionSpecific": false,
+    "hasMore": false,
+    "buckets": []
+   },
+   {
+    "name": "governmentauthornav",
+    "displayName": "Government Author",
+    "customSortName": "count",
+    "type": 0,
+    "tree": false,
+    "selected": false,
+    "collectionSpecific": false,
+    "hasMore": false,
+    "buckets": []
+   },
+   {
+    "name": "companiesnav",
+    "displayName": "Organization",
+    "customSortName": "count",
+    "type": 0,
+    "tree": false,
+    "selected": false,
+    "collectionSpecific": false,
+    "hasMore": false,
+    "buckets": []
+   },
+   {
+    "name": "personnamesnav",
+    "displayName": "Person",
+    "customSortName": "count",
+    "type": 0,
+    "tree": false,
+    "selected": false,
+    "collectionSpecific": false,
+    "hasMore": false,
+    "buckets": []
+   }
+  ],
+  "resultSet": []
+ }
+}

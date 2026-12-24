@@ -1,6 +1,12 @@
 # Anthropic's two outside lobbying firms, from the filings
 
-## Newest: "AI safety" is on Google's, Amazon's and OpenAI's own lobbying reports, and no longer on Anthropic's (Dec. 24, 2026)
+## Newest: Anthropic's last two lobbying reports name an AI bill without a number, and we found no bill of that name (Dec. 24, 2026)
+
+![The numbers of the 18 bills on Anthropic's lobbying report of October 2026, and under them the one that has only a name, cut from the printed form](the_ai_bill_without_a_number/CARD.png)
+
+[What was searched, up to which day, and how other companies write a bill that has no number](the_ai_bill_without_a_number/) · The name is "Artificial Intelligence National Security Safeguards Act". No bill of this Congress has it, by the titles of 17,660 bills, and no other lobbying report of 2026. It may be a draft that nobody has brought in yet, and lobbying on drafts is ordinary and legal.
+
+## "AI safety" is on Google's, Amazon's and OpenAI's own lobbying reports, and no longer on Anthropic's (Dec. 24, 2026)
 
 ![A box for every quarter from 2024 to September 2026 for the lobbying reports of Google, Amazon, OpenAI and Anthropic, filled where the report has the words "AI safety" and open where it doesn't](the_words_ai_safety_on_the_lobbying_forms/CARD.png)
 

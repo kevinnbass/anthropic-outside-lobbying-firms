@@ -1,0 +1,165 @@
+{
+ "asked": {
+  "read_utc": "2026-12-24T06:54:05Z",
+  "query": "\"Secure A.I. Development Act of 2026\""
+ },
+ "sha256_of_the_answer": "2cc4379ddf804bd95543ecfafd268a09d494289534a524bc9ecc6c08545dce0c",
+ "answer": {
+  "st": "\"Secure A.I. Development Act of 2026\"",
+  "currentPage": 0,
+  "iTotalCount": 1,
+  "nextPage": 0,
+  "previousPage": 0,
+  "navigators": [
+   {
+    "name": "accodenav",
+    "displayName": "Collection",
+    "customSortName": "count",
+    "type": 0,
+    "tree": false,
+    "selected": false,
+    "collectionSpecific": false,
+    "hasMore": false,
+    "buckets": [
+     {
+      "value": "BILLS",
+      "displayValue": "Congressional Bills",
+      "selected": false,
+      "count": 1,
+      "valid": true,
+      "totalCount": 1
+     }
+    ]
+   },
+   {
+    "name": "publishdatehier",
+    "displayName": "Date Published",
+    "customSortName": "count",
+    "type": 0,
+    "tree": true,
+    "selected": false,
+    "collectionSpecific": false,
+    "hasMore": false,
+    "buckets": [
+     {
+      "value": "2026",
+      "displayValue": "2026",
+      "selected": false,
+      "count": 1,
+      "valid": true,
+      "treeBuckets": [
+       {
+        "value": "2026/07",
+        "displayValue": "July",
+        "selected": false,
+        "count": 1,
+        "valid": true,
+        "treeBuckets": [
+         {
+          "value": "2026/07/21",
+          "displayValue": "21",
+          "selected": false,
+          "count": 1,
+          "valid": true,
+          "totalCount": 1
+         }
+        ],
+        "totalCount": 2
+       }
+      ],
+      "totalCount": 3
+     }
+    ]
+   },
+   {
+    "name": "governmentauthornav",
+    "displayName": "Government Author",
+    "customSortName": "count",
+    "type": 0,
+    "tree": false,
+    "selected": false,
+    "collectionSpecific": false,
+    "hasMore": false,
+    "buckets": [
+     {
+      "value": "Congress",
+      "displayValue": "Congress",
+      "selected": false,
+      "count": 1,
+      "valid": true,
+      "totalCount": 1
+     },
+     {
+      "value": "Senate",
+      "displayValue": "Senate",
+      "selected": false,
+      "count": 1,
+      "valid": true,
+      "totalCount": 1
+     }
+    ]
+   },
+   {
+    "name": "companiesnav",
+    "displayName": "Organization",
+    "customSortName": "count",
+    "type": 0,
+    "tree": false,
+    "selected": false,
+    "collectionSpecific": false,
+    "hasMore": false,
+    "buckets": [
+     {
+      "value": "Committee on Commerce, Science, and Transportation",
+      "displayValue": "Committee on Commerce, Science, and Transportation",
+      "selected": false,
+      "count": 1,
+      "valid": true,
+      "totalCount": 1
+     }
+    ]
+   },
+   {
+    "name": "personnamesnav",
+    "displayName": "Person",
+    "customSortName": "count",
+    "type": 0,
+    "tree": false,
+    "selected": false,
+    "collectionSpecific": false,
+    "hasMore": false,
+    "buckets": [
+     {
+      "value": "Warner, Mark R.",
+      "displayValue": "Warner, Mark R.",
+      "selected": false,
+      "count": 1,
+      "valid": true,
+      "totalCount": 1
+     }
+    ]
+   }
+  ],
+  "resultSet": [
+   {
+    "index": "1",
+    "line1": "S. 5061 (IS) - Secure Artificial Intelligence Development Act of 2026",
+    "line2": "Congressional Bills. 119th Congress. Introduced in Senate. Tuesday, July 21, 2026.",
+    "fieldMap": {
+     "pdfsize": "308.9 KB",
+     "pdffile": "pdf/BILLS-119s5061is.pdf",
+     "packageid": "BILLS-119s5061is",
+     "htmlfile": "html/BILLS-119s5061is.htm",
+     "other1size": "76.2 KB",
+     "other1file": "xml/BILLS-119s5061is.xml",
+     "htmlsize": "62.7 KB",
+     "collectionCode": "BILLS",
+     "title": "Secure Artificial Intelligence Development Act of 2026; Secure A.I. Development Act of 2026",
+     "other1mime": "text/xml",
+     "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5061is/html/BILLS-119s5061is.htm",
+     "teaser": "... intelligence, and for other purposes. IN THE SENATE OF THE UNITED STATES July 21, 2026 Mr. Warner introduced the following bill; which was read twice and referred to the Committee on Commerce, Science, and Transportation A BILL To improve the tracking and processing of security and safety incidents and risks associated with artificial ..."
+    }
+   }
+  ]
+ }
+}

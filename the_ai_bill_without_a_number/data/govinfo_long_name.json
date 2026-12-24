@@ -1,0 +1,72 @@
+{
+ "asked": {
+  "read_utc": "2026-12-24T06:53:59Z",
+  "query": "\"Artificial Intelligence National Security Safeguards Act\""
+ },
+ "sha256_of_the_answer": "4ad6f3aba2bed3410a372b9bbceda9ab9c5b86b873745e48bcf7d3e275ab8f6d",
+ "answer": {
+  "st": "\"Artificial Intelligence National Security Safeguards Act\"",
+  "currentPage": 0,
+  "iTotalCount": 0,
+  "nextPage": 0,
+  "previousPage": 0,
+  "navigators": [
+   {
+    "name": "accodenav",
+    "displayName": "Collection",
+    "customSortName": "count",
+    "type": 0,
+    "tree": false,
+    "selected": false,
+    "collectionSpecific": false,
+    "hasMore": false,
+    "buckets": []
+   },
+   {
+    "name": "publishdatehier",
+    "displayName": "Date Published",
+    "customSortName": "count",
+    "type": 0,
+    "tree": true,
+    "selected": false,
+    "collectionSpecific": false,
+    "hasMore": false,
+    "buckets": []
+   },
+   {
+    "name": "governmentauthornav",
+    "displayName": "Government Author",
+    "customSortName": "count",
+    "type": 0,
+    "tree": false,
+    "selected": false,
+    "collectionSpecific": false,
+    "hasMore": false,
+    "buckets": []
+   },
+   {
+    "name": "companiesnav",
+    "displayName": "Organization",
+    "customSortName": "count",
+    "type": 0,
+    "tree": false,
+    "selected": false,
+    "collectionSpecific": false,
+    "hasMore": false,
+    "buckets": []
+   },
+   {
+    "name": "personnamesnav",
+    "displayName": "Person",
+    "customSortName": "count",
+    "type": 0,
+    "tree": false,
+    "selected": false,
+    "collectionSpecific": false,
+    "hasMore": false,
+    "buckets": []
+   }
+  ],
+  "resultSet": []
+ }
+}

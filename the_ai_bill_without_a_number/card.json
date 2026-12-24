@@ -1,0 +1,370 @@
+{
+ "card": {
+  "counts": [
+   {
+    "n": "0",
+    "says": [
+     "bills of this Congress have that name."
+    ]
+   },
+   {
+    "n": "0",
+    "says": [
+     "lobbying reports of anybody else in 2026 have it."
+    ]
+   }
+  ],
+  "foot": [
+   "Anthropic’s own report for July to September 2026, lda.gov. We read the titles of",
+   "17,660 bills, to December 20, and searched every report of 2026, to December 24.",
+   "It may be a draft. Lobbying on drafts is legal."
+  ],
+  "high": 3160,
+  "kind": "unnumbered",
+  "marks": [
+   [
+    0,
+    2,
+    2168,
+    88
+   ]
+  ],
+  "numbers": [
+   "H.R.5360",
+   "H.R.6875",
+   "H.R.7688",
+   "H.R.8170",
+   "H.R.8800",
+   "H.R.9340",
+   "H.R.9925",
+   "S.1705",
+   "S.1748",
+   "S.3062",
+   "S.3741",
+   "S.4281",
+   "S.4784",
+   "S.5028",
+   "S.5051",
+   "S.5061",
+   "S.5105",
+   "S.5252"
+  ],
+  "over": "Its October form has 18 bills with a number:",
+  "rows": [
+   [
+    0,
+    0,
+    2176,
+    90
+   ],
+   [
+    0,
+    120,
+    1646,
+    210
+   ]
+  ],
+  "shown": "CUT_name",
+  "then": "And one that has only a name:",
+  "title": [
+   "Anthropic is lobbying on",
+   "a bill you can’t look up."
+  ],
+  "title_size": 214,
+  "under": "",
+  "words": "Artificial Intelligence National Security Safeguards Act; provisions related to Artificial Intelligence"
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2519,
+    327
+   ],
+   "text": "Anthropic is lobbying on"
+  },
+  {
+   "box": [
+    130,
+    361,
+    2340,
+    562
+   ],
+   "text": "a bill you can’t look up."
+  },
+  {
+   "box": [
+    130,
+    2978,
+    1494,
+    3045
+   ],
+   "text": "It may be a draft. Lobbying on drafts is legal."
+  },
+  {
+   "box": [
+    130,
+    2884,
+    2678,
+    2952
+   ],
+   "text": "17,660 bills, to December 20, and searched every report of 2026, to December 24."
+  },
+  {
+   "box": [
+    130,
+    2790,
+    2620,
+    2858
+   ],
+   "text": "Anthropic’s own report for July to September 2026, lda.gov. We read the titles of"
+  },
+  {
+   "box": [
+    130,
+    666,
+    2028,
+    739
+   ],
+   "text": "Its October form has 18 bills with a number:"
+  },
+  {
+   "box": [
+    130,
+    1383,
+    1455,
+    1473
+   ],
+   "text": "And one that has only a name:"
+  },
+  {
+   "box": [
+    130,
+    1956,
+    326,
+    2178
+   ],
+   "text": "0"
+  },
+  {
+   "box": [
+    396,
+    2019,
+    1946,
+    2111
+   ],
+   "text": "bills of this Congress have that name."
+  },
+  {
+   "box": [
+    130,
+    2242,
+    326,
+    2464
+   ],
+   "text": "0"
+  },
+  {
+   "box": [
+    396,
+    2305,
+    2414,
+    2397
+   ],
+   "text": "lobbying reports of anybody else in 2026 have it."
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    783,
+    565,
+    941
+   ],
+   "name": "the plate 1",
+   "number": "H.R.5360"
+  },
+  {
+   "box": [
+    591,
+    783,
+    1026,
+    941
+   ],
+   "name": "the plate 2",
+   "number": "H.R.6875"
+  },
+  {
+   "box": [
+    1052,
+    783,
+    1487,
+    941
+   ],
+   "name": "the plate 3",
+   "number": "H.R.7688"
+  },
+  {
+   "box": [
+    1513,
+    783,
+    1948,
+    941
+   ],
+   "name": "the plate 4",
+   "number": "H.R.8170"
+  },
+  {
+   "box": [
+    1974,
+    783,
+    2409,
+    941
+   ],
+   "name": "the plate 5",
+   "number": "H.R.8800"
+  },
+  {
+   "box": [
+    2435,
+    783,
+    2870,
+    941
+   ],
+   "name": "the plate 6",
+   "number": "H.R.9340"
+  },
+  {
+   "box": [
+    130,
+    967,
+    565,
+    1125
+   ],
+   "name": "the plate 7",
+   "number": "H.R.9925"
+  },
+  {
+   "box": [
+    591,
+    967,
+    1026,
+    1125
+   ],
+   "name": "the plate 8",
+   "number": "S.1705"
+  },
+  {
+   "box": [
+    1052,
+    967,
+    1487,
+    1125
+   ],
+   "name": "the plate 9",
+   "number": "S.1748"
+  },
+  {
+   "box": [
+    1513,
+    967,
+    1948,
+    1125
+   ],
+   "name": "the plate 10",
+   "number": "S.3062"
+  },
+  {
+   "box": [
+    1974,
+    967,
+    2409,
+    1125
+   ],
+   "name": "the plate 11",
+   "number": "S.3741"
+  },
+  {
+   "box": [
+    2435,
+    967,
+    2870,
+    1125
+   ],
+   "name": "the plate 12",
+   "number": "S.4281"
+  },
+  {
+   "box": [
+    130,
+    1151,
+    565,
+    1309
+   ],
+   "name": "the plate 13",
+   "number": "S.4784"
+  },
+  {
+   "box": [
+    591,
+    1151,
+    1026,
+    1309
+   ],
+   "name": "the plate 14",
+   "number": "S.5028"
+  },
+  {
+   "box": [
+    1052,
+    1151,
+    1487,
+    1309
+   ],
+   "name": "the plate 15",
+   "number": "S.5051"
+  },
+  {
+   "box": [
+    1513,
+    1151,
+    1948,
+    1309
+   ],
+   "name": "the plate 16",
+   "number": "S.5061"
+  },
+  {
+   "box": [
+    1974,
+    1151,
+    2409,
+    1309
+   ],
+   "name": "the plate 17",
+   "number": "S.5105"
+  },
+  {
+   "box": [
+    2435,
+    1151,
+    2870,
+    1309
+   ],
+   "name": "the plate 18",
+   "number": "S.5252"
+  },
+  {
+   "box": [
+    130,
+    1507,
+    2870,
+    1860
+   ],
+   "name": "the print"
+  }
+ ],
+ "size": 1
+}

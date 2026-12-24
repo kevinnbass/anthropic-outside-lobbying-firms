@@ -1,0 +1,46 @@
+{
+ "card": {
+  "title": [
+   "Anthropic is lobbying on",
+   "a bill you can't look up."
+  ],
+  "under": "",
+  "foot_size": 66,
+  "foot": [
+   "Anthropic's own report for July to September 2026, lda.gov. We read the titles of",
+   "17,660 bills, to December 20, and searched every report of 2026, to December 24.",
+   "It may be a draft. Lobbying on drafts is legal."
+  ]
+ },
+ "picture": {
+  "kind": "unnumbered",
+  "table": "bills_on_the_form",
+  "tables": [
+   "bills_on_the_form",
+   "searches"
+  ],
+  "found": "searches",
+  "column": "found_outside_anthropics_two_reports",
+  "bare": "no number",
+  "cut": "CUT_name",
+  "high": 3160,
+  "title_size": 214,
+  "plates": true,
+  "over": "Its October form has {n} bills with a number:",
+  "then": "And one that has only a name:",
+  "counts": [
+   {
+    "row": "B1",
+    "says": [
+     "bills of this Congress have that name."
+    ]
+   },
+   {
+    "row": "A2",
+    "says": [
+     "lobbying reports of anybody else in 2026 have it."
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "cut_from": {
+  "address": "https://lda.gov/api/v1/filings/?filing_specific_lobbying_issues=%22Thune%22+%22Klobuchar%22+%22artificial+intelligence%22&filing_year=2026&page=1&page_size=25",
+  "read_utc": "2026-12-24T06:38:34Z",
+  "bytes": 17133,
+  "sha256": "5032e8796d975ca5ef86a69f2627160c58c8604c52182d67f9f01fc578fe6e34"
+ },
+ "count": 3,
+ "results": [
+  {
+   "filing_uuid": "81e83fa3-9a11-4cbd-be37-3032cb4696f4",
+   "filing_type_display": "3rd Quarter - Report",
+   "filing_year": 2026,
+   "filing_period": "third_quarter",
+   "dt_posted": "2026-10-20T17:10:24-04:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/81e83fa3-9a11-4cbd-be37-3032cb4696f4/print/",
+   "registrant": "OPENAI OPCO, LLC",
+   "client": "OPENAI OPCO, LLC",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Computer Industry",
+     "description": "Artiﬁcial intelligence, cloud computing and infrastructure, cybersecurity, copyright Federal AI safety and oversight frameworks, including the Thune-Klobuchar Artificial Intelligence Research, Innovation, and Accountability Act discussion draft Secure Frontier AI Act Frontier-model cybersecurity evaluations, safeguards and incident-related oversight; foreign AI capabilities and national-security risks AI-security collaboration and information-sharing, including proposed antitrust protections"
+    },
+    {
+     "general_issue_code_display": "Copyright/Patent/Trademark",
+     "description": "Artificial intelligence, copyright"
+    },
+    {
+     "general_issue_code_display": "Science/Technology",
+     "description": "Artificial intelligence, cloud computing and infrastructure, cybersecurity, privacy Federal AI safety and oversight frameworks, including the Thune-Klobuchar Artificial Intelligence Research, Innovation, and Accountability Act discussion draft Secure Frontier AI Act Frontier-model cybersecurity evaluations, safeguards and incident-related oversight; foreign AI capabilities and national-security risks AI-security collaboration and information-sharing, including proposed antitrust protections"
+    }
+   ]
+  },
+  {
+   "filing_uuid": "81e83fa3-9a11-4cbd-be37-3032cb4696f4",
+   "filing_type_display": "3rd Quarter - Report",
+   "filing_year": 2026,
+   "filing_period": "third_quarter",
+   "dt_posted": "2026-10-20T17:10:24-04:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/81e83fa3-9a11-4cbd-be37-3032cb4696f4/print/",
+   "registrant": "OPENAI OPCO, LLC",
+   "client": "OPENAI OPCO, LLC",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Computer Industry",
+     "description": "Artiﬁcial intelligence, cloud computing and infrastructure, cybersecurity, copyright Federal AI safety and oversight frameworks, including the Thune-Klobuchar Artificial Intelligence Research, Innovation, and Accountability Act discussion draft Secure Frontier AI Act Frontier-model cybersecurity evaluations, safeguards and incident-related oversight; foreign AI capabilities and national-security risks AI-security collaboration and information-sharing, including proposed antitrust protections"
+    },
+    {
+     "general_issue_code_display": "Copyright/Patent/Trademark",
+     "description": "Artificial intelligence, copyright"
+    },
+    {
+     "general_issue_code_display": "Science/Technology",
+     "description": "Artificial intelligence, cloud computing and infrastructure, cybersecurity, privacy Federal AI safety and oversight frameworks, including the Thune-Klobuchar Artificial Intelligence Research, Innovation, and Accountability Act discussion draft Secure Frontier AI Act Frontier-model cybersecurity evaluations, safeguards and incident-related oversight; foreign AI capabilities and national-security risks AI-security collaboration and information-sharing, including proposed antitrust protections"
+    }
+   ]
+  },
+  {
+   "filing_uuid": "ef0ff9f0-fc3e-4c0e-a9a2-144f507ba576",
+   "filing_type_display": "3rd Quarter - Report",
+   "filing_year": 2026,
+   "filing_period": "third_quarter",
+   "dt_posted": "2026-10-20T19:14:32-04:00",
+   "filing_document_url": "https://lda.gov/filings/public/filing/ef0ff9f0-fc3e-4c0e-a9a2-144f507ba576/print/",
+   "registrant": "SECURE AI PROJECT INC.",
+   "client": "SECURE AI PROJECT INC.",
+   "lobbying_activities": [
+    {
+     "general_issue_code_display": "Computer Industry",
+     "description": "(draft) Senators Thune-Klobuchar AI Safety bill; provisions related to artificial intelligence (AI)"
+    }
+   ]
+  }
+ ]
+}

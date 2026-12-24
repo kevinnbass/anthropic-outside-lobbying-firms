@@ -1,0 +1,42 @@
+{
+ "sha256": "e0d2038052d82b06f45697a21d71d69a74021ae85f92b83de6e4c9281b107b5f",
+ "document": "Anthropic's own lobbying report for July to September 2026, filed October 20, 2026",
+ "box": [
+  72,
+  4864,
+  2248,
+  5074
+ ],
+ "words": "Artificial Intelligence National Security Safeguards Act; provisions related to Artificial Intelligence",
+ "marked_words": "Artificial Intelligence National Security Safeguards Act",
+ "marks": [
+  [
+   0,
+   2,
+   2168,
+   88
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2176,
+   90
+  ],
+  [
+   0,
+   120,
+   1646,
+   210
+  ]
+ ],
+ "row_words": [
+  "Artificial Intelligence National Security Safeguards Act;",
+  "provisions related to Artificial Intelligence"
+ ],
+ "address": "https://lda.gov/filings/public/filing/d0b9f104-2212-4fcc-8304-5c978c366768/print/",
+ "page_sha256": "aed1ed64fc012677ec815509b63b0a13734405e5130c70a7ea72815ba1ff1cbe",
+ "seen": "2026-12-24T06:37:38Z",
+ "how": "whole lines of box 16 of the report, in a narrow window, from the first dot inside the form's frame, nothing set anew"
+}
