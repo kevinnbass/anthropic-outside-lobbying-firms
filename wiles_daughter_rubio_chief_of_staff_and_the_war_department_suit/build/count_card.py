@@ -35,7 +35,7 @@ def card(tables, pictures):
     dollars = lambda n: f"${income[n]:,}"
     return dict(title="Two of Anthropic’s lobbying firms", type=108,
                 firms=[dict(name=FIRMS[0], said=[[["Susie Wiles’s daughter", 1], ["works there.", 0]], [["Marco Rubio’s", 1], [f"former chief of staff is a managing partner, on all {six} reports.", 0]]],
-                            cut=cut("rubio", "Alberto Martinez, on the newest report"), income=income[FIRMS[0]], shown=dollars(FIRMS[0])),
+                            cut=cut("rubio", "Alberto Martinez, July to Sept. 2026 report"), income=income[FIRMS[0]], shown=dollars(FIRMS[0])),
                        dict(name=FIRMS[1], said=[[["Susie Wiles", 1], ["lobbied there, 2017 to 2022.", 0]], [["Registered effective March 9, 2026, the day Anthropic sued the", 0], ["Department of War.", 1]]],
                             cut=cut("procurement", "From its registration for Anthropic"), income=income[FIRMS[1]], shown=dollars(FIRMS[1]))],
                 income="Reported income from Anthropic through Sept. 30, 2026",

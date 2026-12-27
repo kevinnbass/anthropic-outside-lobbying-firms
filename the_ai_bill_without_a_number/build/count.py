@@ -72,8 +72,8 @@ ctl='Thune, Klobuchar and artificial intelligence: 3 lines, 2 reports, OpenAI an
 T['searches']=('id what_was_searched words_or_way papers up_to found_outside_anthropics_two_reports what_was_found control_that_was_found address',[
 ('A1','lobbying register, reports of 2026, description of the work','"National Security Safeguards Act"','every report of 2026, the register gives no total','2026-12-24',0,'6 lines, 2 reports, both Anthropic\'s own',ctl,adr(REG[1])),
 ('A2','lobbying register, reports of 2026, description of the work','"National Security Safeguards"','every report of 2026, the register gives no total','2026-12-24',0,'6 lines, 2 reports, both Anthropic\'s own',ctl,adr(REG[2])),
-('B1','the government\'s record of House and Senate bills of this Congress','every title',len(BI),last,0,'nothing','S.5061, Secure A.I. Development Act of 2026',BULK),
-('B2','the government\'s record of resolutions of this Congress','every title',RES,'2026-12-04',0,'nothing','S.5061, among the bills in the same table',BULK),
+('B1','the government\'s record of House and Senate bills of the 119th Congress','every title',len(BI),last,0,'nothing','S.5061, Secure A.I. Development Act of 2026',BULK),
+('B2','the government\'s record of resolutions of the 119th Congress','every title',RES,'2026-12-04',0,'nothing','S.5061, among the bills in the same table',BULK),
 ('B3','texts of bills and resolutions published December 3 to 23, 2026','whole text',len(TX),'2026-12-23',0,'nothing','S.5953, Frontier Model Visibility Act','https://www.govinfo.gov/bulkdata/BILLS/119/2'),
 ('C1','govinfo.gov, the government\'s own search over bills, the Congressional Record and committee reports',' and '.join(g[0] for g in GZ)+', one after the other','the search gives no total','2026-12-24',sum(g[1] for g in GZ),'nothing','S. 5061, by its exact title',WSS),
 ('D1','Senate Amendment 6561, which stands beside the name on the form','whole text',1,'2026-07-13',0,'nothing, it is on another subject','its own heading','https://www.govinfo.gov/content/pkg/CREC-2026-07-13/html/CREC-2026-07-13-pt1-PgS3749-2.htm'),
@@ -117,7 +117,7 @@ T['../sources']=('source_id what address day_read sha256 file_in_data what_was_k
 # ---- the pages
 jl,oc=JUL['filing_document_url'],OCT['filing_document_url']; lk=lambda x:x['filing_document_url']
 PIC='PICTURE_LINE_HERE'
-README=f'''# Anthropic's last two lobbying reports name an "{LONG}" without a number, and we found no bill of that name in this Congress and no other lobbying report of 2026 with it
+README=f'''# Anthropic's last two lobbying reports name an "{LONG}" without a number, and we found no bill of that name in the 119th Congress and no other lobbying report of 2026 with it
 
 {PIC}
 
@@ -126,8 +126,8 @@ A company that lobbies Congress files a report every three months and names the 
 | What was searched | How many papers | Up to | Found | The control that was found |
 |---|---|---|---|---|
 | **Lobbying reports of 2026**, the words "National Security Safeguards" in the description of the work, [lda.gov]({adr(REG[2])}) | every report of 2026 (the register gives no total) | December 24, 2026 | {len(uniq(REG[2]))} reports, both Anthropic's own. **Others: {len(reg[REG[2]][3])}** | the draft of Senators Thune and Klobuchar, on the reports of OpenAI and Secure AI Project |
-| **Bills of this Congress**, every title in the government's record, [govinfo.gov]({BULK}) | {nb} bills | bills brought in up to {day(last)} | **0** | S.5061, Secure A.I. Development Act of 2026 |
-| **Resolutions of this Congress**, every title, same record | {nr} | December 4, 2026 | **0** | same table |
+| **Bills of the 119th Congress**, every title in the government's record, [govinfo.gov]({BULK}) | {nb} bills | bills brought in up to {day(last)} | **0** | S.5061, Secure A.I. Development Act of 2026 |
+| **Resolutions of the 119th Congress**, every title, same record | {nr} | December 4, 2026 | **0** | same table |
 | **New texts of bills and resolutions**, whole text, [govinfo.gov](https://www.govinfo.gov/bulkdata/BILLS/119/2) | {nt} texts | published December 3 to 23, 2026 | **0** | S.5953, Frontier Model Visibility Act |
 | **Bills, Congressional Record, committee reports**, the government's own search on [govinfo.gov](https://www.govinfo.gov), {N[len(GZ)]} wordings | the search gives no total | December 24, 2026 | **0** | S.5061, found by its title |
 

@@ -16,13 +16,13 @@
 
 ![The numbers of the 18 bills on Anthropic's lobbying report of October 2026, and under them the one that has only a name, cut from the printed form](the_ai_bill_without_a_number/CARD.png)
 
-[What was searched, up to which day, and how other companies write a bill that has no number](the_ai_bill_without_a_number/) · The name is "Artificial Intelligence National Security Safeguards Act". No bill of this Congress has it, by the titles of 17,660 bills, and no other lobbying report of 2026. It may be a draft that nobody has brought in yet, and lobbying on drafts is ordinary and legal.
+[What was searched, up to which day, and how other companies write a bill that has no number](the_ai_bill_without_a_number/) · The name is "Artificial Intelligence National Security Safeguards Act". No bill of the 119th Congress has it, by the titles of 17,660 bills, and no other lobbying report of 2026. It may be a draft that nobody has brought in yet, and lobbying on drafts is ordinary and legal.
 
 ## "AI safety" is on Google's, Amazon's and OpenAI's own lobbying reports, and no longer on Anthropic's (Dec. 24, 2026)
 
 ![A box for every quarter from 2024 to September 2026 for the lobbying reports of Google, Amazon, OpenAI and Anthropic, filled where the report has the words "AI safety" and open where it doesn't](the_words_ai_safety_on_the_lobbying_forms/CARD.png)
 
-[Every report of seven companies since 2023, 90 in all, with the exact words](the_words_ai_safety_on_the_lobbying_forms/) · "Artificial Intelligence Safety and Governance" is on seven of Anthropic's own eight reports for 2024 and 2025 and on none of three in 2026. "National Security" is on none of the four for 2024 and on all seven since. Three firms that Anthropic hired last winter write "safety" on every report. A form gives a subject and no reason, and what else speaks against a big reading stands on the page.
+[Every report of seven companies since 2023, 90 in all, with the exact words](the_words_ai_safety_on_the_lobbying_forms/) · "Artificial Intelligence Safety and Governance" is on seven of Anthropic's own eight reports for 2024 and 2025 and on none of three in 2026. "National Security" is on none of the four for 2024 and on all seven since. Three firms that Anthropic hired in the winter of 2025 to 2026 write "safety" on every report. A form gives a subject and no reason, and what else speaks against a big reading stands on the page.
 
 ## Anthropic and the group that asks Congress for AI rules have the same three lobbyists (Dec. 24, 2026)
 

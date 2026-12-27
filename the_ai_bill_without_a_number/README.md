@@ -1,14 +1,14 @@
-# Anthropic's last two lobbying reports name an "Artificial Intelligence National Security Safeguards Act" without a number, and we found no bill of that name in this Congress and no other lobbying report of 2026 with it
+# Anthropic's last two lobbying reports name an "Artificial Intelligence National Security Safeguards Act" without a number, and we found no bill of that name in the 119th Congress and no other lobbying report of 2026 with it
 
-![Eighteen plates with the numbers of the bills on Anthropic's lobbying report of October 2026, over the one entry of the report that has a name and no number, and two zeros: no bill of this Congress has the name, and no lobbying report of anybody else in 2026](CARD.png)
+![Eighteen plates with the numbers of the bills on Anthropic's lobbying report of October 2026, over the one entry of the report that has a name and no number, and two zeros: no bill of the 119th Congress has the name, and no lobbying report of anybody else in 2026](CARD.png)
 
 A company that lobbies Congress files a report every three months and names the bills it worked on. Anthropic filed one on [July 20, 2026](https://lda.gov/filings/public/filing/812e5787-90df-48ef-a801-500468d63047/print/), for April to June, and one on [October 20, 2026](https://lda.gov/filings/public/filing/d0b9f104-2212-4fcc-8304-5c978c366768/print/), for July to September. The October report has 18 bills with their numbers, one amendment with its number, and this one name with no number. The July report has the name in a shorter form, "AI National Security Safeguards Act".
 
 | What was searched | How many papers | Up to | Found | The control that was found |
 |---|---|---|---|---|
 | **Lobbying reports of 2026**, the words "National Security Safeguards" in the description of the work, [lda.gov](https://lda.gov/api/v1/filings/?filing_specific_lobbying_issues=%22National+Security+Safeguards%22&filing_year=2026&page=1&page_size=25) | every report of 2026 (the register gives no total) | December 24, 2026 | 2 reports, both Anthropic's own. **Others: 0** | the draft of Senators Thune and Klobuchar, on the reports of OpenAI and Secure AI Project |
-| **Bills of this Congress**, every title in the government's record, [govinfo.gov](https://www.govinfo.gov/bulkdata/BILLSTATUS/119) | 17,660 bills | bills brought in up to December 20, 2026 | **0** | S.5061, Secure A.I. Development Act of 2026 |
-| **Resolutions of this Congress**, every title, same record | 3,286 | December 4, 2026 | **0** | same table |
+| **Bills of the 119th Congress**, every title in the government's record, [govinfo.gov](https://www.govinfo.gov/bulkdata/BILLSTATUS/119) | 17,660 bills | bills brought in up to December 20, 2026 | **0** | S.5061, Secure A.I. Development Act of 2026 |
+| **Resolutions of the 119th Congress**, every title, same record | 3,286 | December 4, 2026 | **0** | same table |
 | **New texts of bills and resolutions**, whole text, [govinfo.gov](https://www.govinfo.gov/bulkdata/BILLS/119/2) | 1,085 texts | published December 3 to 23, 2026 | **0** | S.5953, Frontier Model Visibility Act |
 | **Bills, Congressional Record, committee reports**, the government's own search on [govinfo.gov](https://www.govinfo.gov), three wordings | the search gives no total | December 24, 2026 | **0** | S.5061, found by its title |
 

@@ -3,7 +3,7 @@
   "beside": true,
   "foot": [
    "The companies’ own quarterly reports to Congress, lda.gov, to September 2026.",
-   "Microsoft, Meta and Nvidia don’t have the words this year, either."
+   "Microsoft, Meta and Nvidia don’t have the words in 2026, either."
   ],
   "foot_size": 66,
   "high": 3060,
@@ -194,18 +194,18 @@
   {
    "box": [
     130,
-    2883,
-    1964,
+    2887,
+    1944,
     2945
    ],
-   "text": "Microsoft, Meta and Nvidia don’t have the words this year, either."
+   "text": "Microsoft, Meta and Nvidia don’t have the words in 2026, either."
   },
   {
    "box": [
     130,
-    2794,
+    2798,
     2413,
-    2857
+    2861
    ],
    "text": "The companies’ own quarterly reports to Congress, lda.gov, to September 2026."
   },
