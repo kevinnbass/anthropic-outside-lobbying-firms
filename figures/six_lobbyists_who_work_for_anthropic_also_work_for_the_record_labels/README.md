@@ -2,6 +2,12 @@
 
 ![Panel 1, the name lists of three lobbying reports for January to March 2026, for the RIAA, Anthropic and the News/Media Alliance, with a line from each of the six names to the same name on the next list. Panel 2, three passages of three briefs against Anthropic, one from 2024 and two of one day in 2026. Panel 3, seven lobbyists and whose report each was on, from the RIAA form of 2004 to September 2026. Panel 4, the firm's promise to clients and the two logos of its client page.](CARD.png)
 
+**A second card, one point only:**
+
+![The record labels' lobby compares Anthropic to Napster. They share six lobbyists](CARD__v2.png)
+
+[That card in words](ALT__v2.txt). Draw it again: `python build/bigcard.py build/card_v2.json CARD__v2.png`.
+
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [430 px](preview430.png) · [1000 px](preview1000.png)
 
 The Washington firm Fierce Government Relations lobbies for Anthropic, the company behind Claude. It also lobbies for the RIAA, the record labels' lobby, and for the News/Media Alliance, the news publishers' lobby. Both have filed briefs against Anthropic in a lawsuit over song lyrics. On the firm's reports for January to March 2026 the same six lobbyists are named for all three.
