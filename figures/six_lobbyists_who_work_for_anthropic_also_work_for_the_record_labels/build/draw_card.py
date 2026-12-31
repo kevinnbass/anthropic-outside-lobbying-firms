@@ -148,7 +148,7 @@ def draw():
     t(L, y, 'Aug. 5, 2024, both on one brief, on Anthropic’s argument:', 54, 640)
     t(L, y+98, '“'+said('napster', 'made by other mass infringers such as Napster and Grokster in their heyday')+'”', 100, 600, RUST, serif=True, width=RR-L)
     y = paste('napster', L, y+130, RR-L-44, ((.0277, .1748), (.2935, .4407), (.5593, .7065), (.8252, .9723)), ((1, .3504, .9992), (2, .0012, .5582), (2, .5728, .999), (3, .0012, .2941)))
-    t(L, y+62, 'COP is a tech group that sided with Anthropic. The nine groups on the brief backed the music publishers who sued.', 50, 500, SEC)
+    t(L, y+62, 'COP is two tech groups that sided with Anthropic. The nine groups on the brief backed the music publishers who sued.', 50, 500, SEC)
     for key, when, short, tops, marks in (
             ('inexcusable', 'March 30, 2026, the RIAA’s brief, on AI developers:', 'both inexcusable and harmful', ((.0554, .4132), (.5868, .9446)), ((0, .8536, .9992), (1, .0012, .96))),
             ('massive', 'The same day, the news publishers’ brief, on Anthropic:', 'infringement on a massive scale', ((.0628, .3342), (.6658, .9372)), ((0, .4779, .9986), (1, .0014, .3576)))):
